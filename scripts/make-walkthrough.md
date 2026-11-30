@@ -85,6 +85,7 @@ fields), and link the raytha.com copy from the example's README.
 | Halflight | [walkthrough.json](../podcast-magazine-halflight/walkthrough.json) | [use case page](https://raytha.com/use-cases/halflight-magazine#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/MafyEFgnzU6C-jWgmYdqfA_halflight_magazine_walkthrough.mp4) |
 | Merriwold Dental | [walkthrough.json](../dental-office-merriwold/walkthrough.json) | [use case page](https://raytha.com/use-cases/merriwold-dental#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/an5zVTDQ7UGMPhaA648vuA_merriwold_dental_walkthrough.mp4) |
 | Wyndleford Parish Church | [walkthrough.json](../church-wyndleford/walkthrough.json) | [use case page](https://raytha.com/use-cases/wyndleford-parish-church#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/NqYWLpm2eUWg2TJT1m61gA_wyndleford_parish_church_walkthrough.mp4) |
+| Visit Tessaly Bend | [walkthrough.json](../tourism-tessaly-bend/walkthrough.json) | [use case page](https://raytha.com/use-cases/visit-tessaly-bend#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/V5cvGLoHck-HW8sx0y-cqA_visit_tessaly_bend_walkthrough.mp4) |
 
 ## Shot list
 

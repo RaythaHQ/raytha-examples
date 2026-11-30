@@ -1,0 +1,24 @@
+{
+ "slug": "visit-tessaly-bend",
+ "name": "Visit Tessaly Bend",
+ "base": "http://localhost:5428",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Visit Tessaly Bend", "subheading": "A tourism website for a visitor bureau: what is open right now, neighborhoods as guidebook tabs, itineraries, events, places to stay, and a members-only partner portal and media room.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/visit-tessaly-bend", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: right now in Tessaly Bend, worked out on the server from the clock and each place's weekly hours",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 720, "dur": 1.3}, {"hold": 1.0}]},
+  {"url": "/places?open=1", "caption": "Things to do, filtered to what is open now", "actions": [{"hold": 0.6}, {"scroll": 300, "dur": 0.9}, {"hold": 0.9}]},
+  {"url": "/neighborhoods/sawgrass-flats", "caption": "Each neighborhood is a guidebook tab, with its own color on every page", "actions": [{"hold": 1.0}, {"scroll": 420, "dur": 1.0}, {"hold": 0.6}]},
+  {"url": "/itineraries/first-weekend-in-tessaly-bend", "caption": "Itineraries drawn as day rulers from each stop's time and minutes", "actions": [{"hold": 0.5}, {"scroll": 250, "dur": 0.9}, {"hold": 1.2}]},
+  {"url": "/events", "caption": "Signature festivals placed on a twelve-month band by their dates", "actions": [{"scroll": 250, "dur": 0.8}, {"hold": 1.2}]},
+  {"url": "/partners", "caption": "Signed out, the partner portal stays on the server", "actions": [{"hold": 1.1}]},
+  {"url": "/partners", "signin": true, "caption": "Signed in as a partner: visitor numbers, co-op deadlines and bulletins",
+   "actions": [{"hold": 0.8}, {"scroll": 220, "dur": 0.9}, {"hold": 1.0}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1300, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

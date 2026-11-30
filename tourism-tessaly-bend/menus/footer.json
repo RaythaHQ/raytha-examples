@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Partner portal",
+   "link": "/partners"
+  },
+  {
+   "label": "Visitor numbers",
+   "link": "/partners/numbers"
+  },
+  {
+   "label": "Media room",
+   "link": "/media"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

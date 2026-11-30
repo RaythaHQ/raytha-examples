@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Neighborhoods",
+   "link": "/neighborhoods"
+  },
+  {
+   "label": "Things to do",
+   "link": "/places"
+  },
+  {
+   "label": "Events",
+   "link": "/events"
+  },
+  {
+   "label": "Itineraries",
+   "link": "/itineraries"
+  },
+  {
+   "label": "Where to stay",
+   "link": "/stay"
+  },
+  {
+   "label": "Guides",
+   "link": "/guides"
+  },
+  {
+   "label": "Plan your trip",
+   "link": "/plan"
+  }
+ ]
+}

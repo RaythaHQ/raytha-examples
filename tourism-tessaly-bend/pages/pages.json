@@ -1,0 +1,21 @@
+[
+ {
+  "title": "Visit Tessaly Bend",
+  "routePath": "home",
+  "template": "tb_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Plan your trip",
+  "routePath": "plan",
+  "template": "tb_plan",
+  "sections": "pages/plan.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "tb_search",
+  "sections": "pages/search.json"
+ }
+]

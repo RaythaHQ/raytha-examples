@@ -1,0 +1,36 @@
+{
+ "name": "Visit Tessaly Bend",
+ "theme": "tessaly",
+ "types": [
+  "neighborhoods",
+  "places",
+  "events",
+  "itineraries",
+  "stays",
+  "guides",
+  "press",
+  "bulletins",
+  "stats"
+ ],
+ "detailTemplates": {
+  "neighborhoods": "tb_detail_neighborhoods",
+  "places": "tb_detail_places",
+  "events": "tb_detail_events",
+  "itineraries": "tb_detail_itineraries",
+  "stays": "tb_detail_stays",
+  "guides": "tb_detail_guides",
+  "press": "tb_detail_press",
+  "bulletins": "tb_detail_bulletins",
+  "stats": "tb_detail_stats"
+ },
+ "groups": [
+  {
+   "developerName": "partners",
+   "label": "Tessaly Bend industry partners"
+  },
+  {
+   "developerName": "media",
+   "label": "Accredited media"
+  }
+ ]
+}
