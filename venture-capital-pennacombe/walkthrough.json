@@ -1,0 +1,24 @@
+{
+ "slug": "pennacombe-ventures",
+ "name": "Pennacombe Ventures",
+ "base": "http://localhost:5429",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Pennacombe Ventures", "subheading": "A venture capital firm website: four funds drawn as rings, a portfolio with round ladders, published memos, fund history and a members-only LP portal.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/pennacombe-ventures", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: four funds as rings, every company a dot placed on the server by fund and sector",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 880, "dur": 1.3}, {"hold": 1.0}]},
+  {"url": "/portfolio/sluicegate", "caption": "Each company's rounds as a ladder, with our first check marked", "actions": [{"hold": 0.6}, {"scroll": 220, "dur": 0.9}, {"hold": 1.0}]},
+  {"url": "/funds", "caption": "Fund history: investment periods, first checks and today on one timeline", "actions": [{"hold": 0.5}, {"scroll": 260, "dur": 0.9}, {"hold": 1.0}]},
+  {"url": "/memos/why-we-led-rookerys-seed", "caption": "Investment memos published as memos", "actions": [{"scroll": 260, "dur": 0.9}, {"hold": 1.0}]},
+  {"url": "/approach", "caption": "First meeting to term sheet in 21 days", "actions": [{"scroll": 250, "dur": 0.8}, {"hold": 1.0}]},
+  {"url": "/lp", "caption": "Signed out, the LP portal stays on the server", "actions": [{"hold": 1.1}]},
+  {"url": "/lp", "signin": true, "caption": "Signed in as a limited partner: their own capital account, TVPI, DPI and J-curve",
+   "actions": [{"hold": 0.8}, {"scroll": 640, "dur": 1.1}, {"hold": 1.2}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1300, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "Pennacombe Ventures",
+ "theme": "pennacombe",
+ "types": [
+  "companies",
+  "people",
+  "funds",
+  "memos",
+  "letters",
+  "accounts",
+  "notices",
+  "resources"
+ ],
+ "detailTemplates": {
+  "companies": "pv_detail_companies",
+  "people": "pv_detail_people",
+  "funds": "pv_detail_funds",
+  "memos": "pv_detail_memos",
+  "letters": "pv_detail_letters",
+  "accounts": "pv_detail_accounts",
+  "notices": "pv_detail_notices",
+  "resources": "pv_detail_resources"
+ },
+ "groups": [
+  {
+   "developerName": "lps",
+   "label": "Limited partners"
+  },
+  {
+   "developerName": "founders",
+   "label": "Portfolio founders"
+  }
+ ]
+}

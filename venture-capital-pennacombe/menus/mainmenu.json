@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Portfolio",
+   "link": "/portfolio"
+  },
+  {
+   "label": "Funds",
+   "link": "/funds"
+  },
+  {
+   "label": "Team",
+   "link": "/team"
+  },
+  {
+   "label": "Memos",
+   "link": "/memos"
+  },
+  {
+   "label": "How we invest",
+   "link": "/approach"
+  },
+  {
+   "label": "For founders",
+   "link": "/founders"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "LP portal",
+   "link": "/lp"
+  },
+  {
+   "label": "Capital account",
+   "link": "/lp/accounts"
+  },
+  {
+   "label": "Founder library",
+   "link": "/founders"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}
