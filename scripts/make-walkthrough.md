@@ -87,6 +87,7 @@ fields), and link the raytha.com copy from the example's README.
 | Wyndleford Parish Church | [walkthrough.json](../church-wyndleford/walkthrough.json) | [use case page](https://raytha.com/use-cases/wyndleford-parish-church#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/NqYWLpm2eUWg2TJT1m61gA_wyndleford_parish_church_walkthrough.mp4) |
 | Visit Tessaly Bend | [walkthrough.json](../tourism-tessaly-bend/walkthrough.json) | [use case page](https://raytha.com/use-cases/visit-tessaly-bend#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/V5cvGLoHck-HW8sx0y-cqA_visit_tessaly_bend_walkthrough.mp4) |
 | Pennacombe Ventures | [walkthrough.json](../venture-capital-pennacombe/walkthrough.json) | [use case page](https://raytha.com/use-cases/pennacombe-ventures#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/otoveuvEq060lUfLOmTaWA_pennacombe_ventures_walkthrough.mp4) |
+| Quoinfield Design-Build | [walkthrough.json](../architecture-construction-quoinfield/walkthrough.json) | [use case page](https://raytha.com/use-cases/quoinfield-design-build#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/RLgFeFX-gkSQp1ufi_H-JA_quoinfield_design_build_walkthrough.mp4) |
 
 ## Shot list
 

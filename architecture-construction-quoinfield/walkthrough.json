@@ -1,0 +1,24 @@
+{
+ "slug": "quoinfield-design-build",
+ "name": "Quoinfield Design-Build",
+ "base": "http://localhost:5430",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Quoinfield Design-Build", "subheading": "An architecture and construction firm website: every project on a server-drawn skyline, job-site sign progress, a safety record, a bid room and a members-only client portal.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/quoinfield-design-build", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: every project drawn as a building, sites under construction built up to today's percent complete",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 720, "dur": 1.3}, {"hold": 1.0}]},
+  {"url": "/", "caption": "The safety record, worked out from monthly rows", "actions": [{"scroll": 1330, "dur": 0.1}, {"hold": 1.4}]},
+  {"url": "/projects/ferncastle-branch-library", "caption": "A project: materials, energy target and a schedule with a today line", "actions": [{"hold": 0.5}, {"scroll": 1060, "dur": 1.2}, {"hold": 1.0}]},
+  {"url": "/bids", "caption": "Bid room: due dates count down; scopes and addenda are for trade partners", "actions": [{"scroll": 200, "dur": 0.8}, {"hold": 1.0}]},
+  {"url": "/portal", "caption": "Signed out, the client portal stays on the server", "actions": [{"hold": 1.1}]},
+  {"url": "/portal", "signin": true, "caption": "Signed in as a client: their own weekly site reports and what is waiting on them",
+   "actions": [{"hold": 0.6}, {"scroll": 300, "dur": 1.0}, {"hold": 1.1}]},
+  {"url": "/portal/decisions", "signin": true, "caption": "Owner decisions with cost and schedule effect for each option", "actions": [{"scroll": 300, "dur": 0.8}, {"hold": 1.1}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1300, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Client portal",
+   "link": "/portal"
+  },
+  {
+   "label": "Drawing register",
+   "link": "/portal/drawings"
+  },
+  {
+   "label": "Owner decisions",
+   "link": "/portal/decisions"
+  },
+  {
+   "label": "Bid room",
+   "link": "/bids"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

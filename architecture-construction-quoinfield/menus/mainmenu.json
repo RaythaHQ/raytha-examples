@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Projects",
+   "link": "/projects"
+  },
+  {
+   "label": "How we deliver",
+   "link": "/approach"
+  },
+  {
+   "label": "Studio and field",
+   "link": "/people"
+  },
+  {
+   "label": "Safety",
+   "link": "/safety"
+  },
+  {
+   "label": "Journal",
+   "link": "/journal"
+  },
+  {
+   "label": "Bid room",
+   "link": "/bids"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "Quoinfield Design-Build",
+ "theme": "quoinfield",
+ "types": [
+  "projects",
+  "people",
+  "journal",
+  "safety",
+  "reports",
+  "drawings",
+  "decisions",
+  "bids"
+ ],
+ "detailTemplates": {
+  "projects": "qf_detail_projects",
+  "people": "qf_detail_people",
+  "journal": "qf_detail_journal",
+  "safety": "qf_detail_safety",
+  "reports": "qf_detail_reports",
+  "drawings": "qf_detail_drawings",
+  "decisions": "qf_detail_decisions",
+  "bids": "qf_detail_bids"
+ },
+ "groups": [
+  {
+   "developerName": "clients",
+   "label": "Clients"
+  },
+  {
+   "developerName": "trades",
+   "label": "Trade partners"
+  }
+ ]
+}

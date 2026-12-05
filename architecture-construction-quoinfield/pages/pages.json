@@ -1,0 +1,21 @@
+[
+ {
+  "title": "Quoinfield Design-Build",
+  "routePath": "home",
+  "template": "qf_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "How we deliver",
+  "routePath": "approach",
+  "template": "qf_approach",
+  "sections": "pages/approach.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "qf_search",
+  "sections": "pages/search.json"
+ }
+]
