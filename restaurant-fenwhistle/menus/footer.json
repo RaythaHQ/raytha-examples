@@ -1,0 +1,26 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Regulars' Table",
+   "link": "/regulars"
+  },
+  {
+   "label": "Staff line-up",
+   "link": "/staff"
+  },
+  {
+   "label": "Team",
+   "link": "/team"
+  },
+  {
+   "label": "Allergen guide",
+   "link": "/menu?view=allergens"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

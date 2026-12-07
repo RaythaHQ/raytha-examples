@@ -1,0 +1,23 @@
+{
+ "slug": "fenwhistle-restaurant",
+ "name": "Fenwhistle",
+ "base": "http://localhost:5431",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Fenwhistle", "subheading": "A restaurant website: an open-now sign from the hours, a printed menu with allergen filters, a market board of what is in season, food miles, a cellar wall and members-only areas for regulars and staff.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/fenwhistle-restaurant", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: the open-now sign and this week's menu card, both worked out on the server",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 990, "dur": 1.3}, {"hold": 1.2}]},
+  {"url": "/", "caption": "The mile line: every farm by distance, and the share of tonight's produce from within 100 miles", "actions": [{"scroll": 1950, "dur": 0.1}, {"hold": 1.6}]},
+  {"url": "/menu?m=dinner&avoid=gluten&d=", "caption": "Avoiding gluten: the menu hides those dishes on the server", "actions": [{"hold": 0.5}, {"scroll": 330, "dur": 1.0}, {"hold": 1.2}]},
+  {"url": "/wine", "caption": "The cellar wall: one dot per bottle left, low bins flagged", "actions": [{"scroll": 380, "dur": 0.9}, {"hold": 1.3}]},
+  {"url": "/regulars", "caption": "Signed out, the Regulars' Table stays on the server", "actions": [{"hold": 1.1}]},
+  {"url": "/staff", "signin": true, "caption": "Signed in as staff: the line-up for the next service, picked from today's date",
+   "actions": [{"hold": 0.6}, {"scroll": 330, "dur": 1.0}, {"hold": 1.4}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1300, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

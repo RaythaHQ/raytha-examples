@@ -1,0 +1,30 @@
+{"name": "Oyster mushrooms", "kind": "veg", "farm": "Ostrowski Mushroom Cellar", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "10|11|12|1|2", "summary": "Grown indoors all year; they fruit best in cold months.", "sort_order": 1}
+{"name": "Celeriac", "kind": "veg", "farm": "Pell Creek Farm", "months": "9|10|11|12|1|2|3", "peak": "11|12", "summary": "Pulled in October and kept in the root cellar. Cooked whole in the ashes.", "sort_order": 2}
+{"name": "Parsnips", "kind": "veg", "farm": "Pell Creek Farm", "months": "10|11|12|1|2|3|4", "peak": "12|1|2", "summary": "Sweeter after the first hard frost, and sweeter still from the cellar.", "sort_order": 3}
+{"name": "Sunchokes", "kind": "veg", "farm": "Pell Creek Farm", "months": "10|11|12|1|2|3", "peak": "11|12|3", "summary": "Dug in fall and again in early spring when the ground thaws.", "sort_order": 4}
+{"name": "Delicata squash", "kind": "veg", "farm": "Pell Creek Farm", "months": "8|9|10|11|12|1", "peak": "10|11", "summary": "Cured for two weeks, then roasted in the wood oven.", "sort_order": 5}
+{"name": "Beets", "kind": "veg", "farm": "Pell Creek Farm", "months": "6|7|8|9|10|11|12|1|2|3", "peak": "9|10", "summary": "Fresh in summer, from the cellar all winter.", "sort_order": 6}
+{"name": "Savoy cabbage", "kind": "veg", "farm": "Pell Creek Farm", "months": "9|10|11|12|1|2", "peak": "11|12", "summary": "Frost makes the leaves tender enough to wrap sausage.", "sort_order": 7}
+{"name": "Storage onions and shallots", "kind": "veg", "farm": "Pell Creek Farm", "months": "8|9|10|11|12|1|2|3|4", "peak": "9|10", "summary": "Cured in the barn loft and used until April.", "sort_order": 8}
+{"name": "Lacinato kale", "kind": "veg", "farm": "Fallow Lane Greens", "months": "6|7|8|9|10|11|12|1", "peak": "10|11|12", "summary": "Hoop-house kale that keeps going until mid-January.", "sort_order": 9}
+{"name": "Sage and thyme", "kind": "herb", "farm": "Fallow Lane Greens", "months": "5|6|7|8|9|10|11|12", "peak": "6|7|8", "summary": "Fresh until December, dried by us for the rest of winter.", "sort_order": 10}
+{"name": "Honeycrisp apples", "kind": "fruit", "farm": "Pell Creek Farm", "months": "9|10|11|12|1|2|3", "peak": "9|10|11", "summary": "Picked in September and kept in cold storage.", "sort_order": 11}
+{"name": "Bosc pears", "kind": "fruit", "farm": "Pell Creek Farm", "months": "9|10|11|12|1", "peak": "10|11", "summary": "Ripened in our walk-in a few at a time.", "sort_order": 12}
+{"name": "Cranberries", "kind": "fruit", "farm": "Bog Road Cranberry", "months": "9|10|11|12|1", "peak": "10|11", "summary": "Dry-harvested and frozen to carry us through January.", "sort_order": 13}
+{"name": "Hen eggs", "kind": "dairy", "farm": "Weisz Family Farm", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "4|5|6", "summary": "Hens lay less in winter; spring yolks are the brightest.", "sort_order": 14}
+{"name": "Chicken", "kind": "meat", "farm": "Weisz Family Farm", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "6|7|8|9", "summary": "Pastured birds, slaughtered on the farm every other week.", "sort_order": 15}
+{"name": "Duck", "kind": "meat", "farm": "Weisz Family Farm", "months": "10|11|12|1|2", "peak": "11|12", "summary": "Every duck the Weisz family raises in the cold months.", "sort_order": 16}
+{"name": "Butter and cream", "kind": "dairy", "farm": "Brennecke Dairy", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "5|6|7", "summary": "Pasture butter in summer is yellow; winter butter is pale and firm.", "sort_order": 17}
+{"name": "Aged cheddar", "kind": "dairy", "farm": "Brennecke Dairy", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "", "summary": "Two years in the farm's cave. The same all year.", "sort_order": 18}
+{"name": "Lake whitefish", "kind": "fish", "farm": "Sjoberg Fish Company", "months": "4|5|6|7|8|9|10|11|12", "peak": "10|11|12", "summary": "Fattest in late fall, before the lake freezes.", "sort_order": 19}
+{"name": "Lake trout", "kind": "fish", "farm": "Sjoberg Fish Company", "months": "5|6|7|8|9|10", "peak": "6|7", "summary": "Summer fish. Off the menu from November.", "sort_order": 20}
+{"name": "Pork", "kind": "meat", "farm": "Marrin Hollow Pork", "months": "10|11|12|1|2|3|4", "peak": "11|12|1", "summary": "Acorn-finished pigs from October to April.", "sort_order": 21}
+{"name": "Lamb", "kind": "meat", "farm": "Ridgeback Lamb", "months": "4|5|6|7|8|9|10|11|12", "peak": "5|6", "summary": "Spring lamb is the tenderest; winter shoulder goes in the smoker.", "sort_order": 22}
+{"name": "Rye flour", "kind": "grain", "farm": "Tamarack Mill", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "", "summary": "Stone-milled every Monday.", "sort_order": 23}
+{"name": "Buckwheat", "kind": "grain", "farm": "Tamarack Mill", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "9|10", "summary": "Freshest just after the September harvest.", "sort_order": 24}
+{"name": "Honey", "kind": "dairy", "farm": "Seven Hives Apiary", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "7|8", "summary": "Light wildflower in summer, dark buckwheat in fall.", "sort_order": 25}
+{"name": "Wild rice", "kind": "grain", "farm": "Perch Lake Wild Rice", "months": "1|2|3|4|5|6|7|8|9|10|11|12", "peak": "9|10", "summary": "Harvested in late August, parched and stored.", "sort_order": 26}
+{"name": "Ramps", "kind": "veg", "farm": "Fallow Lane Greens", "months": "4|5", "peak": "5", "summary": "Two weeks a year, foraged from the Fallows' woodlot.", "sort_order": 27}
+{"name": "Strawberries", "kind": "fruit", "farm": "Pell Creek Farm", "months": "6|7", "peak": "6", "summary": "June only. We do not buy them any other month.", "sort_order": 28}
+{"name": "Sweet corn", "kind": "veg", "farm": "Pell Creek Farm", "months": "7|8|9", "peak": "8", "summary": "Picked in the morning, on the grill that night.", "sort_order": 29}
+{"name": "Tomatoes", "kind": "veg", "farm": "Pell Creek Farm", "months": "7|8|9|10", "peak": "8|9", "summary": "Field tomatoes only, which means August and September.", "sort_order": 30}

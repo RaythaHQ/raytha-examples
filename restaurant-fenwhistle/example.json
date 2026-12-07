@@ -1,0 +1,36 @@
+{
+ "name": "Fenwhistle",
+ "theme": "fenwhistle",
+ "types": [
+  "dishes",
+  "produce",
+  "farms",
+  "wines",
+  "team",
+  "hours",
+  "events",
+  "allocations",
+  "lineup"
+ ],
+ "detailTemplates": {
+  "dishes": "fw_detail_dishes",
+  "produce": "fw_detail_produce",
+  "farms": "fw_detail_farms",
+  "wines": "fw_detail_wines",
+  "team": "fw_detail_team",
+  "hours": "fw_detail_hours",
+  "events": "fw_detail_events",
+  "allocations": "fw_detail_allocations",
+  "lineup": "fw_detail_lineup"
+ },
+ "groups": [
+  {
+   "developerName": "regulars",
+   "label": "Regulars"
+  },
+  {
+   "developerName": "staff",
+   "label": "Staff"
+  }
+ ]
+}

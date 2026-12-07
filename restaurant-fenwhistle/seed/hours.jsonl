@@ -1,0 +1,7 @@
+{"day": "Sunday", "dow": 0, "open": 1600, "close": 2100, "kitchen": 2030, "service": "Sunday supper", "note": "Family-style supper, one seating at 5 and one at 7:30", "sort_order": 1}
+{"day": "Monday", "dow": 1, "open": 0, "close": 0, "kitchen": 0, "service": "Closed", "note": "Closed. The kitchen writes the new menu.", "sort_order": 2}
+{"day": "Tuesday", "dow": 2, "open": 1700, "close": 2200, "kitchen": 2130, "service": "Dinner", "note": "", "sort_order": 3}
+{"day": "Wednesday", "dow": 3, "open": 1700, "close": 2200, "kitchen": 2130, "service": "Dinner", "note": "", "sort_order": 4}
+{"day": "Thursday", "dow": 4, "open": 1700, "close": 2200, "kitchen": 2130, "service": "Dinner", "note": "Whitefish night: Thursday fish from Two Rivers", "sort_order": 5}
+{"day": "Friday", "dow": 5, "open": 1700, "close": 2300, "kitchen": 2215, "service": "Dinner and late bar", "note": "Bar open until midnight", "sort_order": 6}
+{"day": "Saturday", "dow": 6, "open": 1700, "close": 2300, "kitchen": 2215, "service": "Dinner and late bar", "note": "Bar open until midnight", "sort_order": 7}

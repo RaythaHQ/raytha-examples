@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Menu",
+   "link": "/menu"
+  },
+  {
+   "label": "Market board",
+   "link": "/market"
+  },
+  {
+   "label": "Farms",
+   "link": "/farms"
+  },
+  {
+   "label": "Wine",
+   "link": "/wine"
+  },
+  {
+   "label": "Suppers",
+   "link": "/events"
+  },
+  {
+   "label": "Private dining",
+   "link": "/private-dining"
+  },
+  {
+   "label": "Hours",
+   "link": "/hours"
+  }
+ ]
+}

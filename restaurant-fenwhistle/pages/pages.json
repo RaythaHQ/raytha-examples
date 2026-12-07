@@ -1,0 +1,21 @@
+[
+ {
+  "title": "Fenwhistle",
+  "routePath": "home",
+  "template": "fw_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Private dining",
+  "routePath": "private-dining",
+  "template": "fw_private",
+  "sections": "pages/private-dining.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "fw_search",
+  "sections": "pages/search.json"
+ }
+]
