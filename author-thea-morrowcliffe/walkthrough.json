@@ -1,0 +1,23 @@
+{
+ "slug": "thea-morrowcliffe-author-website",
+ "name": "Thea Morrowcliffe",
+ "base": "http://localhost:5433",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Thea Morrowcliffe", "subheading": "An author website: a shelf of every book, bestseller runs counted from weekly rows, a writing meter for the book in progress, tour countdowns, and members-only areas for the Readers' Circle and advance reviewers.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/thea-morrowcliffe-author-website", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: the new book, and where it sits on this week's bestseller list",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 830, "dur": 1.3}, {"hold": 1.3}]},
+  {"url": "/", "caption": "The desk: the manuscript meter adds up the writing log and projects the finish date", "actions": [{"scroll": 1580, "dur": 0.1}, {"hold": 1.7}]},
+  {"url": "/books/where-the-fog-signals", "caption": "Each book: the first page, and its run on the list week by week", "actions": [{"hold": 0.6}, {"scroll": 1330, "dur": 1.4}, {"hold": 1.2}]},
+  {"url": "/characters", "caption": "Kettle Harbor: who appears in which book, drawn from each character's list", "actions": [{"scroll": 520, "dur": 0.9}, {"hold": 1.2}]},
+  {"url": "/circle", "caption": "Signed out, the Readers' Circle stays on the server", "actions": [{"hold": 1.1}]},
+  {"url": "/arc", "signin": true, "caption": "Signed in as a reviewer: your galleys, review dates and embargo countdowns",
+   "actions": [{"hold": 0.6}, {"scroll": 300, "dur": 1.0}, {"hold": 1.4}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1500, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

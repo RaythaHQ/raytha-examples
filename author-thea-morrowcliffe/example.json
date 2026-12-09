@@ -1,0 +1,34 @@
+{
+ "name": "Thea Morrowcliffe",
+ "theme": "morrowcliffe",
+ "types": [
+  "books",
+  "listweeks",
+  "characters",
+  "tour",
+  "praise",
+  "notes",
+  "desklog",
+  "galleys"
+ ],
+ "detailTemplates": {
+  "books": "tm_detail_books",
+  "listweeks": "tm_detail_listweeks",
+  "characters": "tm_detail_characters",
+  "tour": "tm_detail_tour",
+  "praise": "tm_detail_praise",
+  "notes": "tm_detail_notes",
+  "desklog": "tm_detail_desklog",
+  "galleys": "tm_detail_galleys"
+ },
+ "groups": [
+  {
+   "developerName": "circle",
+   "label": "Readers' Circle"
+  },
+  {
+   "developerName": "arc",
+   "label": "ARC readers and press"
+  }
+ ]
+}

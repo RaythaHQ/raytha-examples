@@ -1,0 +1,33 @@
+[
+ {
+  "title": "Thea Morrowcliffe",
+  "routePath": "home",
+  "template": "tm_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "About Thea",
+  "routePath": "about",
+  "template": "tm_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "Press kit",
+  "routePath": "press",
+  "template": "tm_press",
+  "sections": "pages/press.json"
+ },
+ {
+  "title": "Readers' Circle",
+  "routePath": "circle",
+  "template": "tm_circle",
+  "sections": "pages/circle.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "tm_search",
+  "sections": "pages/search.json"
+ }
+]

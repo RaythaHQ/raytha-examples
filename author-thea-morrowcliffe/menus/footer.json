@@ -1,0 +1,26 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Readers' Circle",
+   "link": "/circle"
+  },
+  {
+   "label": "ARC room",
+   "link": "/arc"
+  },
+  {
+   "label": "Bestseller weeks",
+   "link": "/bestseller-weeks"
+  },
+  {
+   "label": "Praise",
+   "link": "/praise"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Books",
+   "link": "/books"
+  },
+  {
+   "label": "Kettle Harbor",
+   "link": "/characters"
+  },
+  {
+   "label": "On tour",
+   "link": "/tour"
+  },
+  {
+   "label": "Notes",
+   "link": "/notes"
+  },
+  {
+   "label": "The desk",
+   "link": "/desk"
+  },
+  {
+   "label": "About",
+   "link": "/about"
+  },
+  {
+   "label": "Press",
+   "link": "/press"
+  }
+ ]
+}

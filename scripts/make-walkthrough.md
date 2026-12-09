@@ -89,6 +89,7 @@ fields), and link the raytha.com copy from the example's README.
 | Pennacombe Ventures | [walkthrough.json](../venture-capital-pennacombe/walkthrough.json) | [use case page](https://raytha.com/use-cases/pennacombe-ventures#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/otoveuvEq060lUfLOmTaWA_pennacombe_ventures_walkthrough.mp4) |
 | Quoinfield Design-Build | [walkthrough.json](../architecture-construction-quoinfield/walkthrough.json) | [use case page](https://raytha.com/use-cases/quoinfield-design-build#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/RLgFeFX-gkSQp1ufi_H-JA_quoinfield_design_build_walkthrough.mp4) |
 | Fenwhistle | [walkthrough.json](../restaurant-fenwhistle/walkthrough.json) | [use case page](https://raytha.com/use-cases/fenwhistle-restaurant#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/w2mlQ1xHj0SHi69lmxwBBg_fenwhistle_restaurant_walkthrough.mp4) |
+| Thea Morrowcliffe | [walkthrough.json](../author-thea-morrowcliffe/walkthrough.json) | [use case page](https://raytha.com/use-cases/thea-morrowcliffe-author-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/Pw3HOAv9yUuffV3r64MseQ_thea_morrowcliffe_author_website_walkthrough.mp4) |
 
 ## Shot list
 
