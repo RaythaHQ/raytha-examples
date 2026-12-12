@@ -1,0 +1,9 @@
+{
+ "label": "Monthly return list",
+ "isBaseLayout": false,
+ "parent": "raytha_html_base_layout",
+ "allowAccessForNewContentTypes": false,
+ "contentTypes": [
+  "returns"
+ ]
+}

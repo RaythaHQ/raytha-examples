@@ -1,0 +1,36 @@
+{
+ "name": "Hallowfirth Capital",
+ "theme": "hallowfirth",
+ "types": [
+  "visits",
+  "notes",
+  "people",
+  "roles",
+  "returns",
+  "documents",
+  "notices",
+  "dealing",
+  "ddq"
+ ],
+ "detailTemplates": {
+  "visits": "hf_detail_visits",
+  "notes": "hf_detail_notes",
+  "people": "hf_detail_people",
+  "roles": "hf_detail_roles",
+  "returns": "hf_detail_returns",
+  "documents": "hf_detail_documents",
+  "notices": "hf_detail_notices",
+  "dealing": "hf_detail_dealing",
+  "ddq": "hf_detail_ddq"
+ },
+ "groups": [
+  {
+   "developerName": "investors",
+   "label": "Investors"
+  },
+  {
+   "developerName": "diligence",
+   "label": "Data room (allocators and consultants)"
+  }
+ ]
+}

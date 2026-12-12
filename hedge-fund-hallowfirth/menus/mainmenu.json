@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Approach",
+   "link": "/approach"
+  },
+  {
+   "label": "Field ledger",
+   "link": "/field-ledger"
+  },
+  {
+   "label": "Notes",
+   "link": "/notes"
+  },
+  {
+   "label": "People",
+   "link": "/people"
+  },
+  {
+   "label": "The firm",
+   "link": "/firm"
+  },
+  {
+   "label": "Careers",
+   "link": "/careers"
+  }
+ ]
+}

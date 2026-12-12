@@ -1,0 +1,1472 @@
+{
+ "schemaVersion": 1,
+ "contentTypes": [
+  {
+   "developerName": "visits",
+   "labelPlural": "Field ledger",
+   "labelSingular": "Site visit",
+   "description": "Every research trip: the plant, port, show or distributor counter, where it is, the sector, the miles driven and what the team saw. The road map and the twelve-month counts are worked out from these rows",
+   "defaultRouteTemplate": "field-ledger/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Date (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "place",
+     "label": "Place (city)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "region",
+     "label": "State or province",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "lat",
+     "label": "Latitude",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "lon",
+     "label": "Longitude",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sector",
+     "label": "Sector",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "rail",
+       "label": "Rail and freight",
+       "disabled": false
+      },
+      {
+       "developerName": "ports",
+       "label": "Ports and logistics",
+       "disabled": false
+      },
+      {
+       "developerName": "packaging",
+       "label": "Packaging",
+       "disabled": false
+      },
+      {
+       "developerName": "chem",
+       "label": "Specialty chemicals",
+       "disabled": false
+      },
+      {
+       "developerName": "power",
+       "label": "Power equipment",
+       "disabled": false
+      },
+      {
+       "developerName": "water",
+       "label": "Water and pipes",
+       "disabled": false
+      },
+      {
+       "developerName": "aero",
+       "label": "Aerospace parts",
+       "disabled": false
+      },
+      {
+       "developerName": "dist",
+       "label": "Industrial distribution",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind of visit",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "plant",
+       "label": "Plant walk",
+       "disabled": false
+      },
+      {
+       "developerName": "port",
+       "label": "Port and yard",
+       "disabled": false
+      },
+      {
+       "developerName": "show",
+       "label": "Trade show",
+       "disabled": false
+      },
+      {
+       "developerName": "dist",
+       "label": "Distributor counter",
+       "disabled": false
+      },
+      {
+       "developerName": "customer",
+       "label": "Customer interviews",
+       "disabled": false
+      },
+      {
+       "developerName": "supplier",
+       "label": "Supplier visit",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "miles",
+     "label": "Miles on the road",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "hours",
+     "label": "Hours on site",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "who",
+     "label": "Who went",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "What we saw (one line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Field notes",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "visits",
+     "label": "Field ledger",
+     "description": "",
+     "isPublished": true,
+     "routePath": "field-ledger",
+     "template": "hf_list_visits",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "date",
+       "direction": "desc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "notes",
+   "labelPlural": "Notes",
+   "labelSingular": "Note",
+   "description": "Public field notes and essays, firm news, and for investors: quarterly letters and monthly commentary",
+   "defaultRouteTemplate": "notes/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "field",
+       "label": "Field note",
+       "disabled": false
+      },
+      {
+       "developerName": "essay",
+       "label": "Essay",
+       "disabled": false
+      },
+      {
+       "developerName": "letter",
+       "label": "Quarterly letter",
+       "disabled": false
+      },
+      {
+       "developerName": "monthly",
+       "label": "Monthly commentary",
+       "disabled": false
+      },
+      {
+       "developerName": "news",
+       "label": "Firm news",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Date (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "author",
+     "label": "Author",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sector",
+     "label": "Sector (optional)",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "rail",
+       "label": "Rail and freight",
+       "disabled": false
+      },
+      {
+       "developerName": "ports",
+       "label": "Ports and logistics",
+       "disabled": false
+      },
+      {
+       "developerName": "packaging",
+       "label": "Packaging",
+       "disabled": false
+      },
+      {
+       "developerName": "chem",
+       "label": "Specialty chemicals",
+       "disabled": false
+      },
+      {
+       "developerName": "power",
+       "label": "Power equipment",
+       "disabled": false
+      },
+      {
+       "developerName": "water",
+       "label": "Water and pipes",
+       "disabled": false
+      },
+      {
+       "developerName": "aero",
+       "label": "Aerospace parts",
+       "disabled": false
+      },
+      {
+       "developerName": "dist",
+       "label": "Industrial distribution",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "minutes",
+     "label": "Reading time (minutes)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Audience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "public",
+       "label": "Everyone",
+       "disabled": false
+      },
+      {
+       "developerName": "investors",
+       "label": "Investors",
+       "disabled": false
+      },
+      {
+       "developerName": "diligence",
+       "label": "Data room",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Body",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "notes",
+     "label": "Notes",
+     "description": "",
+     "isPublished": true,
+     "routePath": "notes",
+     "template": "hf_list_notes",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "date",
+       "direction": "desc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "people",
+   "labelPlural": "People",
+   "labelSingular": "Person",
+   "description": "The team, with the year each person joined. Tenure bars on the people page are counted from the join year",
+   "defaultRouteTemplate": "people/{PrimaryField}",
+   "primaryField": "name",
+   "fields": [
+    {
+     "developerName": "name",
+     "label": "Name",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "role",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "team",
+     "label": "Team",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "invest",
+       "label": "Investment team",
+       "disabled": false
+      },
+      {
+       "developerName": "risk",
+       "label": "Risk and trading",
+       "disabled": false
+      },
+      {
+       "developerName": "ops",
+       "label": "Operations and compliance",
+       "disabled": false
+      },
+      {
+       "developerName": "ir",
+       "label": "Investor relations",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "joined",
+     "label": "Year joined",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "career_start",
+     "label": "First year in the industry",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "prior",
+     "label": "Before Hallowfirth",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "focus",
+     "label": "Coverage or focus",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short bio",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Bio",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "people",
+     "label": "People",
+     "description": "",
+     "isPublished": true,
+     "routePath": "people",
+     "template": "hf_list_people",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "roles",
+   "labelPlural": "Careers",
+   "labelSingular": "Open role",
+   "description": "Open roles. Applications go by email; there is no application form on the site",
+   "defaultRouteTemplate": "careers/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "team",
+     "label": "Team",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "invest",
+       "label": "Investment team",
+       "disabled": false
+      },
+      {
+       "developerName": "risk",
+       "label": "Risk and trading",
+       "disabled": false
+      },
+      {
+       "developerName": "ops",
+       "label": "Operations and compliance",
+       "disabled": false
+      },
+      {
+       "developerName": "ir",
+       "label": "Investor relations",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "location",
+     "label": "Location",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "posted",
+     "label": "Posted (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Details",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "roles",
+     "label": "Careers",
+     "description": "",
+     "isPublished": true,
+     "routePath": "careers",
+     "template": "hf_list_roles",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "posted",
+       "direction": "desc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "returns",
+   "labelPlural": "Monthly returns",
+   "labelSingular": "Monthly return",
+   "description": "One row per month for the fund (Class A, net of fees): the net return in basis points and the month-end gross long and short exposure. The calendar, year-to-date and since-inception figures are compounded from these rows. Investors only",
+   "defaultRouteTemplate": "investors/returns/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "month",
+     "label": "Month (YYYY-MM-01)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "net_bps",
+     "label": "Net return (basis points)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "long_pct",
+     "label": "Gross long exposure (% of NAV)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "short_pct",
+     "label": "Gross short exposure (% of NAV)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "names",
+     "label": "Positions held",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "note",
+     "label": "Month note",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "returns",
+     "label": "Monthly returns",
+     "description": "",
+     "isPublished": true,
+     "routePath": "investors/returns",
+     "template": "hf_list_returns",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "month",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "documents",
+   "labelPlural": "Documents",
+   "labelSingular": "Document",
+   "description": "Tear sheets, audited financials, tax notices, offering documents and policies, for investors or for the data room",
+   "defaultRouteTemplate": "investors/documents/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "tear",
+       "label": "Monthly tear sheet",
+       "disabled": false
+      },
+      {
+       "developerName": "audit",
+       "label": "Audited financials",
+       "disabled": false
+      },
+      {
+       "developerName": "tax",
+       "label": "Tax and K-1",
+       "disabled": false
+      },
+      {
+       "developerName": "offering",
+       "label": "Offering documents",
+       "disabled": false
+      },
+      {
+       "developerName": "policy",
+       "label": "Policies",
+       "disabled": false
+      },
+      {
+       "developerName": "adv",
+       "label": "Regulatory filings",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Date (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "period",
+     "label": "Period covered",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "pages",
+     "label": "Pages",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Audience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "public",
+       "label": "Everyone",
+       "disabled": false
+      },
+      {
+       "developerName": "investors",
+       "label": "Investors",
+       "disabled": false
+      },
+      {
+       "developerName": "diligence",
+       "label": "Data room",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Contents",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "documents",
+     "label": "Documents",
+     "description": "",
+     "isPublished": true,
+     "routePath": "investors/documents",
+     "template": "hf_list_documents",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "date",
+       "direction": "desc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "notices",
+   "labelPlural": "Capital account notices",
+   "labelSingular": "Notice",
+   "description": "Subscription confirmations, quarterly capital statements and redemption confirmations. Each row carries the investor's email, and each investor sees only their own",
+   "defaultRouteTemplate": "investors/notices/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "investor",
+     "label": "Investor email",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "account",
+     "label": "Account name",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "sub",
+       "label": "Subscription confirmation",
+       "disabled": false
+      },
+      {
+       "developerName": "stmt",
+       "label": "Quarterly capital statement",
+       "disabled": false
+      },
+      {
+       "developerName": "red",
+       "label": "Redemption confirmation",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Statement date (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "period",
+     "label": "Period",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "opening",
+     "label": "Opening balance (USD)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "contrib",
+     "label": "Subscriptions (USD)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "redeem",
+     "label": "Redemptions (USD)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "pnl",
+     "label": "Net gain or loss (USD)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "closing",
+     "label": "Closing balance (USD)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Audience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "public",
+       "label": "Everyone",
+       "disabled": false
+      },
+      {
+       "developerName": "investors",
+       "label": "Investors",
+       "disabled": false
+      },
+      {
+       "developerName": "diligence",
+       "label": "Data room",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Note",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "notices",
+     "label": "Capital account notices",
+     "description": "",
+     "isPublished": true,
+     "routePath": "investors/notices",
+     "template": "hf_list_notices",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "date",
+       "direction": "desc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "dealing",
+   "labelPlural": "Dealing calendar",
+   "labelSingular": "Dealing date",
+   "description": "Subscription and redemption days with their notice periods. The notice deadlines and countdowns are worked out from the date and the notice days",
+   "defaultRouteTemplate": "investors/dealing/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Dealing date (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "sub",
+       "label": "Subscription day",
+       "disabled": false
+      },
+      {
+       "developerName": "red",
+       "label": "Redemption day",
+       "disabled": false
+      },
+      {
+       "developerName": "nav",
+       "label": "Year-end audit NAV",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "notice_days",
+     "label": "Notice required (days before)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Audience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "public",
+       "label": "Everyone",
+       "disabled": false
+      },
+      {
+       "developerName": "investors",
+       "label": "Investors",
+       "disabled": false
+      },
+      {
+       "developerName": "diligence",
+       "label": "Data room",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Note",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "dealing",
+     "label": "Dealing calendar",
+     "description": "",
+     "isPublished": true,
+     "routePath": "investors/dealing",
+     "template": "hf_list_dealing",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "date",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "ddq",
+   "labelPlural": "Due diligence questionnaire",
+   "labelSingular": "DDQ answer",
+   "description": "Answers to the questions allocators and consultants ask, by section, with an owner and the date each answer was last reviewed. Answers not reviewed in twelve months are flagged",
+   "defaultRouteTemplate": "data-room/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Question",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "section",
+     "label": "Section",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "firm",
+       "label": "Firm and ownership",
+       "disabled": false
+      },
+      {
+       "developerName": "strategy",
+       "label": "Strategy and process",
+       "disabled": false
+      },
+      {
+       "developerName": "risk",
+       "label": "Risk management",
+       "disabled": false
+      },
+      {
+       "developerName": "ops",
+       "label": "Operations and valuation",
+       "disabled": false
+      },
+      {
+       "developerName": "compliance",
+       "label": "Compliance",
+       "disabled": false
+      },
+      {
+       "developerName": "cyber",
+       "label": "Technology and cyber",
+       "disabled": false
+      },
+      {
+       "developerName": "providers",
+       "label": "Service providers",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "qno",
+     "label": "Question number",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "owner",
+     "label": "Owner",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "reviewed",
+     "label": "Last reviewed (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Audience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "public",
+       "label": "Everyone",
+       "disabled": false
+      },
+      {
+       "developerName": "investors",
+       "label": "Investors",
+       "disabled": false
+      },
+      {
+       "developerName": "diligence",
+       "label": "Data room",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short answer",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Answer",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "ddq",
+     "label": "Due diligence questionnaire",
+     "description": "",
+     "isPublished": true,
+     "routePath": "data-room",
+     "template": "hf_list_ddq",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  }
+ ]
+}

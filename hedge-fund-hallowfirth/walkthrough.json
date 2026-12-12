@@ -1,0 +1,23 @@
+{
+ "slug": "hallowfirth-capital-hedge-fund-website",
+ "name": "Hallowfirth Capital",
+ "base": "http://localhost:5434",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Hallowfirth Capital", "subheading": "A hedge fund website: a field ledger and road map of site visits, public field notes, and members-only areas for investors and allocators, with letters, returns, capital statements and a due diligence data room.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/hallowfirth-capital-hedge-fund-website", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: every site visit on a road map, with twelve-month counts worked out from the ledger rows",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 880, "dur": 1.3}, {"hold": 1.2}]},
+  {"url": "/field-ledger", "caption": "The field ledger: visits by month, sector and kind, counted on the server", "actions": [{"scroll": 250, "dur": 0.8}, {"hold": 1.3}]},
+  {"url": "/investors", "caption": "Signed out, the investor portal stays on the server", "actions": [{"hold": 1.1}]},
+  {"url": "/investors", "signin": true, "caption": "Signed in as an investor: their own capital account, dealing deadlines and the latest letters",
+   "actions": [{"hold": 1.4}, {"scroll": 760, "dur": 1.2}, {"hold": 1.3}]},
+  {"url": "/investors/notices/larkspur-family-office-capital-statement-q3-2026", "caption": "A quarterly capital statement that checks its own arithmetic", "actions": [{"scroll": 200, "dur": 0.6}, {"hold": 1.4}]},
+  {"url": "/investors/dealing", "caption": "Dealing calendar: notice deadlines counted down from each dealing date", "actions": [{"scroll": 250, "dur": 0.8}, {"hold": 1.2}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1500, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

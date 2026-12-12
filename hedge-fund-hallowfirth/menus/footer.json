@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Investor portal",
+   "link": "/investors"
+  },
+  {
+   "label": "Data room",
+   "link": "/data-room"
+  },
+  {
+   "label": "Important information",
+   "link": "/important-information"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

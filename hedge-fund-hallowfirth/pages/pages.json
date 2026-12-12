@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Hallowfirth Capital",
+  "routePath": "home",
+  "template": "hf_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Approach",
+  "routePath": "approach",
+  "template": "hf_approach",
+  "sections": "pages/approach.json"
+ },
+ {
+  "title": "The firm",
+  "routePath": "firm",
+  "template": "hf_firm",
+  "sections": "pages/firm.json"
+ },
+ {
+  "title": "Investor portal",
+  "routePath": "investors",
+  "template": "hf_portal",
+  "sections": "pages/investors.json"
+ },
+ {
+  "title": "Important information",
+  "routePath": "important-information",
+  "template": "hf_info",
+  "sections": "pages/important-information.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "hf_search",
+  "sections": "pages/search.json"
+ }
+]
