@@ -1,0 +1,36 @@
+{
+ "name": "Tellwater Lamplighters",
+ "theme": "tellwater",
+ "types": [
+  "games",
+  "goals",
+  "players",
+  "clubs",
+  "news",
+  "accounts",
+  "windows",
+  "events",
+  "docs"
+ ],
+ "detailTemplates": {
+  "games": "tl_detail_games",
+  "goals": "tl_detail_goals",
+  "players": "tl_detail_players",
+  "clubs": "tl_detail_clubs",
+  "news": "tl_detail_news",
+  "accounts": "tl_detail_accounts",
+  "windows": "tl_detail_windows",
+  "events": "tl_detail_events",
+  "docs": "tl_detail_docs"
+ },
+ "groups": [
+  {
+   "developerName": "members",
+   "label": "Season-ticket members"
+  },
+  {
+   "developerName": "press",
+   "label": "Accredited press"
+  }
+ ]
+}

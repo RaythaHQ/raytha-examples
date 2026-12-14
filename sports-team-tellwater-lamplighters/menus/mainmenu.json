@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Schedule",
+   "link": "/schedule"
+  },
+  {
+   "label": "Standings",
+   "link": "/standings"
+  },
+  {
+   "label": "Roster",
+   "link": "/roster"
+  },
+  {
+   "label": "Rink sheet",
+   "link": "/goals"
+  },
+  {
+   "label": "News",
+   "link": "/news"
+  },
+  {
+   "label": "Arena",
+   "link": "/arena"
+  },
+  {
+   "label": "Season tickets",
+   "link": "/season-tickets"
+  }
+ ]
+}

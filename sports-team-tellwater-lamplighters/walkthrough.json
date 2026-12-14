@@ -1,0 +1,23 @@
+{
+ "slug": "tellwater-lamplighters-sports-team-website",
+ "name": "Tellwater Lamplighters",
+ "base": "http://localhost:5436",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Tellwater Lamplighters", "subheading": "A professional sports team website: schedule and results, standings and stats counted from the game rows, every goal on a rink chart, and a members-only hub for season-ticket members.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/tellwater-lamplighters-sports-team-website", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: the next game as a ticket stub, the last result on the lamp board, and the season strip",
+   "actions": [{"hold": 1.8, "poster": true}, {"scroll": 930, "dur": 1.3}, {"hold": 1.2}]},
+  {"url": "/", "caption": "Standings sorted on the server, and every goal plotted on the rink from its row", "actions": [{"scroll": 1640, "dur": 0.1}, {"hold": 0.9}, {"scroll": 2200, "dur": 1.0}, {"hold": 1.2}]},
+  {"url": "/schedule/game-17-vs-brindle-point-ironworks", "caption": "A box score: goals by period, the scoring summary and the rink, counted from the goal rows", "actions": [{"hold": 1.0}, {"scroll": 420, "dur": 0.9}, {"hold": 1.3}]},
+  {"url": "/roster", "caption": "The roster: goals, assists and goalie records worked out, not typed in", "actions": [{"scroll": 560, "dur": 0.9}, {"hold": 1.2}]},
+  {"url": "/members", "caption": "Signed out, the member hub stays on the server", "actions": [{"hold": 1.0}]},
+  {"url": "/members", "signin": true, "caption": "Signed in as a season-ticket member: their seats lit on the arena map, their season and their priority dates",
+   "actions": [{"hold": 1.3}, {"scroll": 330, "dur": 0.9}, {"hold": 1.2}, {"scroll": 1000, "dur": 0.9}, {"hold": 1.1}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1500, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

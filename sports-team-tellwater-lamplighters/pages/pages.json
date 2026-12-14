@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Tellwater Lamplighters",
+  "routePath": "home",
+  "template": "tl_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Breakwater Arena",
+  "routePath": "arena",
+  "template": "tl_arena",
+  "sections": "pages/arena.json"
+ },
+ {
+  "title": "Season tickets",
+  "routePath": "season-tickets",
+  "template": "tl_tickets",
+  "sections": "pages/season-tickets.json"
+ },
+ {
+  "title": "Member hub",
+  "routePath": "members",
+  "template": "tl_hub",
+  "sections": "pages/members.json"
+ },
+ {
+  "title": "Press room",
+  "routePath": "press",
+  "template": "tl_press",
+  "sections": "pages/press.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "tl_search",
+  "sections": "pages/search.json"
+ }
+]

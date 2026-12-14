@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Member hub",
+   "link": "/members"
+  },
+  {
+   "label": "Events",
+   "link": "/events"
+  },
+  {
+   "label": "Press room",
+   "link": "/press"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}
