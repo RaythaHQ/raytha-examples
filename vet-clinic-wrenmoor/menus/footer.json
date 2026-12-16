@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Pet owner portal",
+   "link": "/portal"
+  },
+  {
+   "label": "Team board",
+   "link": "/staff"
+  },
+  {
+   "label": "Care milestones",
+   "link": "/care"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

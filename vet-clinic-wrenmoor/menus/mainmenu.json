@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Species",
+   "link": "/species"
+  },
+  {
+   "label": "Services",
+   "link": "/services"
+  },
+  {
+   "label": "Poison check",
+   "link": "/poison-check"
+  },
+  {
+   "label": "Team",
+   "link": "/team"
+  },
+  {
+   "label": "Your visit",
+   "link": "/visit"
+  },
+  {
+   "label": "Adopt",
+   "link": "/adopt"
+  },
+  {
+   "label": "Advice",
+   "link": "/advice"
+  }
+ ]
+}

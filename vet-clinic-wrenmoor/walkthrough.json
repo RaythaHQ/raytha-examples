@@ -1,0 +1,24 @@
+{
+ "slug": "wrenmoor-animal-hospital-veterinary-clinic-website",
+ "name": "Wrenmoor Animal Hospital",
+ "base": "http://localhost:5437",
+ "viewport": [1440, 810],
+ "output": [1920, 1080],
+ "colorScheme": "light",
+ "login": {"path": "/account/login", "emailEnv": "SITE_USER_EMAIL", "passwordEnv": "SITE_USER_PASSWORD"},
+ "title": {"kicker": "Raytha use case", "heading": "Wrenmoor Animal Hospital", "subheading": "A veterinary clinic website an agency can build and self-host: a life-stage care ruler for every species, a poison check, a clinic floor plan, and a members-only pet owner portal.", "hold": 1.3},
+ "end": {"heading": "Built with Raytha", "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.", "url": "raytha.com/use-cases/wrenmoor-animal-hospital-veterinary-clinic-website", "hold": 2.3},
+ "scenes": [
+  {"url": "/", "caption": "Home: who is visiting, open-now hours and the six species the clinic sees",
+   "actions": [{"hold": 1.6, "poster": true}, {"scroll": 749, "dur": 1.3}, {"hold": 1.4}]},
+  {"url": "/?s=rabbit", "caption": "The life-stage ruler: every vaccine, treatment and screening placed by age, switched per species on the server", "actions": [{"scroll": 749, "dur": 0.1}, {"hold": 1.6}]},
+  {"url": "/poison-check?q=chocolate", "caption": "Poison check: hazards filtered on the server, with severity, signs and what to do", "actions": [{"hold": 1.5}]},
+  {"url": "/visit", "caption": "A floor plan with separate dog and cat routes", "actions": [{"scroll": 400, "dur": 0.9}, {"hold": 1.2}]},
+  {"url": "/portal", "caption": "Signed out, the pet owner portal stays on the server", "actions": [{"hold": 1.0}]},
+  {"url": "/portal", "signin": true, "caption": "Signed in as a client: their own pets, weight trends and due dates worked out from the records",
+   "actions": [{"hold": 1.3}, {"scroll": 380, "dur": 0.9}, {"hold": 1.6}]},
+  {"url": "/portal/pets/otto", "caption": "A pet chart: weight over time, the due list and where the pet sits on its species ruler", "actions": [{"scroll": 300, "dur": 0.6}, {"hold": 1.0}, {"scroll": 1400, "dur": 1.0}, {"hold": 1.2}]},
+  {"url": "/", "phone": true, "phoneCaption": {"kicker": "Responsive", "text": "The same pages on a phone"},
+   "actions": [{"hold": 0.5}, {"scroll": 1500, "dur": 2.0}, {"hold": 0.4}]}
+ ]
+}

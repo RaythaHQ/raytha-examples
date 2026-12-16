@@ -1,0 +1,42 @@
+{
+ "name": "Wrenmoor Animal Hospital",
+ "theme": "wrenmoor",
+ "types": [
+  "species",
+  "care",
+  "services",
+  "team",
+  "hazards",
+  "adoptables",
+  "articles",
+  "owners",
+  "pets",
+  "records",
+  "appointments",
+  "kennels"
+ ],
+ "detailTemplates": {
+  "species": "wm_detail_species",
+  "care": "wm_detail_care",
+  "services": "wm_detail_services",
+  "team": "wm_detail_team",
+  "hazards": "wm_detail_hazards",
+  "adoptables": "wm_detail_adoptables",
+  "articles": "wm_detail_articles",
+  "owners": "wm_detail_owners",
+  "pets": "wm_detail_pets",
+  "records": "wm_detail_records",
+  "appointments": "wm_detail_appointments",
+  "kennels": "wm_detail_kennels"
+ },
+ "groups": [
+  {
+   "developerName": "owners",
+   "label": "Pet owners"
+  },
+  {
+   "developerName": "staff",
+   "label": "Clinic team"
+  }
+ ]
+}

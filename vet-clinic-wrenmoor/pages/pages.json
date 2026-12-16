@@ -1,0 +1,33 @@
+[
+ {
+  "title": "Wrenmoor Animal Hospital",
+  "routePath": "home",
+  "template": "wm_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Your visit",
+  "routePath": "visit",
+  "template": "wm_visit",
+  "sections": "pages/visit.json"
+ },
+ {
+  "title": "Pet owner portal",
+  "routePath": "portal",
+  "template": "wm_portal",
+  "sections": "pages/portal.json"
+ },
+ {
+  "title": "Team board",
+  "routePath": "staff",
+  "template": "wm_staff",
+  "sections": "pages/staff.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "wm_search",
+  "sections": "pages/search.json"
+ }
+]
