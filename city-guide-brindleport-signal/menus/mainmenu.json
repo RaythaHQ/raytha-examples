@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Places",
+   "link": "/places"
+  },
+  {
+   "label": "Neighborhoods",
+   "link": "/neighborhoods"
+  },
+  {
+   "label": "Events",
+   "link": "/events"
+  },
+  {
+   "label": "Routes",
+   "link": "/routes"
+  },
+  {
+   "label": "Dispatches",
+   "link": "/dispatches"
+  },
+  {
+   "label": "Writers",
+   "link": "/writers"
+  },
+  {
+   "label": "About",
+   "link": "/about"
+  }
+ ]
+}

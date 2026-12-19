@@ -1,0 +1,147 @@
+[
+  {
+    "name": "01-home-hero.png",
+    "path": "/",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "02-home-full.png",
+    "path": "/",
+    "device": "desktop",
+    "full_page": true
+  },
+  {
+    "name": "03-home-map.png",
+    "path": "/",
+    "device": "desktop",
+    "full_page": false,
+    "scroll": 640
+  },
+  {
+    "name": "04-places.png",
+    "path": "/places",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "05-places-open.png",
+    "path": "/places?open=1",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "06-place-detail-anon.png",
+    "path": "/places/tidehouse-oyster-hearth",
+    "device": "desktop",
+    "full_page": true
+  },
+  {
+    "name": "07-place-detail-insider.png",
+    "path": "/places/tidehouse-oyster-hearth",
+    "device": "desktop",
+    "full_page": true,
+    "login": true,
+    "who": "insiders"
+  },
+  {
+    "name": "08-neighborhoods.png",
+    "path": "/neighborhoods",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "09-neighborhood-cannery.png",
+    "path": "/neighborhoods/the-cannery-wharf",
+    "device": "desktop",
+    "full_page": true
+  },
+  {
+    "name": "10-events-weekend.png",
+    "path": "/events?when=weekend",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "11-routes.png",
+    "path": "/routes",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "12-route-detail.png",
+    "path": "/routes/salt-air-sourdough-a-cannery-wharf-morning",
+    "device": "desktop",
+    "full_page": true
+  },
+  {
+    "name": "13-dispatches.png",
+    "path": "/dispatches",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "14-insider-locked.png",
+    "path": "/insider",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "15-insider-hub.png",
+    "path": "/insider",
+    "device": "desktop",
+    "full_page": false,
+    "login": true,
+    "who": "insiders"
+  },
+  {
+    "name": "16-insider-perks.png",
+    "path": "/insider/perks",
+    "device": "desktop",
+    "full_page": false,
+    "login": true,
+    "who": "insiders"
+  },
+  {
+    "name": "17-desk-hub.png",
+    "path": "/desk",
+    "device": "desktop",
+    "full_page": false,
+    "login": true,
+    "who": "editors,insiders"
+  },
+  {
+    "name": "18-search.png",
+    "path": "/search?q=oysters",
+    "device": "desktop",
+    "full_page": false
+  },
+  {
+    "name": "19-mobile-home.png",
+    "path": "/",
+    "device": "mobile",
+    "full_page": false
+  },
+  {
+    "name": "20-mobile-places.png",
+    "path": "/places?open=1",
+    "device": "mobile",
+    "full_page": false
+  },
+  {
+    "name": "21-mobile-insider.png",
+    "path": "/insider",
+    "device": "mobile",
+    "full_page": false,
+    "login": true,
+    "who": "insiders"
+  },
+  {
+    "name": "22-mobile-desk.png",
+    "path": "/desk",
+    "device": "mobile",
+    "full_page": false,
+    "login": true,
+    "who": "editors,insiders"
+  }
+]

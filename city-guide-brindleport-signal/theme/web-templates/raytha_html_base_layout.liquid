@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{%- capture mau -%}{{ Target.PublishedContent.audience }}{%- endcapture -%}{%- capture _rp0 -%}/{{ Target.RoutePath }}{%- endcapture -%}{%- assign priv = false -%}{% if mau == "insiders" or mau == "editors" %}{%- assign priv = true -%}{% endif %}{% if _rp0 contains "/insider" or _rp0 contains "/desk" %}{%- assign priv = true -%}{% endif %}
+<title>{% if priv %}Members only | {% elsif Target.PrimaryField %}{{ Target.PrimaryField }} | {% elsif Target.Label %}{{ Target.Label }} | {% elsif Target.Title and Target.Title != "The Brindleport Signal" %}{{ Target.Title }} | {% endif %}The Brindleport Signal — Independent Local City Guide</title>
+<meta name="description" content="{% if priv %}A members-only page on The Brindleport Signal (fictional). Sign in to read.{% elsif Target.PublishedContent.summary %}{{ Target.PublishedContent.summary | strip_html | truncate: 160 }}{% else %}The Brindleport Signal (fictional) is an independent local city guide with neighborhood directories, live open-now hours, a weekend events board, curated walking routes, editorial dispatches, and members-only Local Insider and Editors' Desk areas. Built on Raytha, an open-source self-hosted .NET CMS.{% endif %}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>:root{
+  --paper:#FAF7F0; --card:#FFFFFF; --ink:#171614; --muted:#57524A; --line:#DDD5C7;
+  --red:#C83E2B; --blue:#1D4E7A; --green:#2E6B4F; --brass:#8A6D2F; --plum:#6E3B52;
+  --serif:'Newsreader',Georgia,serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:12px;top:12px}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+
+.top{background:var(--paper);border-bottom:2px solid var(--ink);position:sticky;top:0;z-index:40}
+.util{background:var(--ink);color:#EAE4D8;font-size:.82rem;padding:7px 0}
+.util .w{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.util a{color:#EAE4D8;text-decoration:none;margin-left:16px;font-weight:500}
+.util a:hover{color:#fff;text-decoration:underline}
+.live{color:#8CE0B3;font-weight:600}
+.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4DD68E;margin-right:6px;vertical-align:0}
+.mast{padding:14px 0}
+.mast .w{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+.brand b{display:block;font-family:var(--serif);font-size:clamp(1.12rem,2.4vw,1.38rem);font-weight:700;line-height:1.05;letter-spacing:-0.015em}
+.brand small{display:block;font-size:.73rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-top:2px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.93rem;padding:4px 0}
+.nav a:hover{color:var(--red)}
+.srch{color:var(--ink);display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid var(--line);border-radius:6px;background:var(--card);flex-shrink:0}
+.srch:hover{border-color:var(--ink);color:var(--red)}
+
+h1,h2,h3,h4{font-family:var(--serif);margin:0 0 12px;line-height:1.14;letter-spacing:-0.015em;font-weight:600;color:var(--ink)}
+h1{font-size:clamp(2rem,3.6vw,3rem)}
+h2{font-size:clamp(1.5rem,2.4vw,2.05rem)}
+h3{font-size:1.25rem}
+.kick{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:var(--red);margin:0 0 8px;font-weight:500}
+.lede{font-size:1.12rem;color:var(--muted);max-width:68ch;margin:0 0 18px;line-height:1.55}
+.sec{padding:44px 0;border-bottom:1px solid var(--line)}
+.sec.tight{padding:32px 0}
+.sec.alt{background:#F3EEE2}
+.sec.ink{background:var(--ink);color:#F3EEE2}
+.sec.ink h2,.sec.ink h3,.sec.ink a{color:#FAF7F0}
+.sec.ink .kick{color:#F29F8F}
+.sec.ink .muted{color:#C8C0B2}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:22px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sh h2{margin:0}
+.more{font-size:.9rem;font-weight:600;text-decoration:none;color:var(--blue)}
+.more:hover{color:var(--red)}
+
+.phead{padding:34px 0 28px;border-bottom:1px solid var(--line);background:#F5F0E4}
+.phead.insider{background:#F3EFE4;border-bottom:2px solid var(--brass)}
+.phead.desk{background:#EFECE6;border-bottom:2px solid var(--ink)}
+.crumbs{list-style:none;padding:0;margin:0 0 10px;display:flex;gap:8px;font-size:.82rem;color:var(--muted);font-family:var(--mono)}
+.crumbs li+li::before{content:"/";margin-right:8px;color:#A89F91}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--red)}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:5px;font-weight:600;font-size:.92rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:var(--sans)}
+.btn.dark{background:var(--ink);color:#FAF7F0}
+.btn.dark:hover{background:var(--red);color:#fff}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{background:#A72E1D;color:#fff}
+.btn.line{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#FAF7F0}
+.btn.sm{padding:6px 12px;font-size:.84rem}
+
+.badge{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:3px;font-family:var(--mono);font-size:.73rem;font-weight:500;letter-spacing:.02em;border:1px solid transparent}
+.badge.open{background:#E3F3EA;color:#1D5C3E;border-color:#B7DFC8}
+.badge.closed{background:#F1ECE3;color:#6E665C;border-color:#DDD5C7}
+.badge.hood{background:#EFEBE0;color:var(--ink);border-color:var(--line)}
+.badge.cat{background:#EBF1F7;color:var(--blue);border-color:#CBD9E8}
+.badge.insider{background:#F7F0DC;color:#72571A;border-color:#E2CFA0}
+.badge.editors{background:#EFE7EC;color:var(--plum);border-color:#D8C0CE}
+.badge.red{background:#FBE9E6;color:var(--red);border-color:#F0C5BC}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+
+.hero{padding:32px 0 38px;border-bottom:2px solid var(--ink);background:var(--paper)}
+.front{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:start}
+.lead{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--red);padding:26px 28px;border-radius:4px}
+.lead h1{font-size:clamp(1.9rem,3.1vw,2.65rem);margin:6px 0 12px}
+.lead .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.84rem;color:var(--muted);font-family:var(--mono);margin-bottom:14px}
+.rail{display:flex;flex-direction:column;gap:16px}
+.railbox{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.railbox h3{font-size:1.12rem;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.rlist{list-style:none;margin:0;padding:0}
+.rlist li{padding:9px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.rlist li:last-child{border-bottom:0;padding-bottom:0}
+.rlist a{font-weight:600;color:var(--ink);text-decoration:none}
+.rlist a:hover{color:var(--red)}
+.rsub{display:block;font-size:.82rem;color:var(--muted);margin-top:2px}
+
+.fstrip{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:16px 18px;margin-bottom:24px}
+.frow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.frow select,.frow input[type=text],.frow input[type=search]{padding:9px 12px;border:1px solid #C9BFB0;border-radius:4px;background:var(--paper);font-family:var(--sans);font-size:.9rem;color:var(--ink)}
+.frow input[type=text],.frow input[type=search]{flex:1;min-width:180px}
+.pillbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:.84rem;font-weight:500;text-decoration:none}
+.pill:hover,.pill.on{background:var(--ink);color:#FAF7F0;border-color:var(--ink)}
+
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:#B5AA98}
+.card h3{margin:2px 0 4px;font-size:1.22rem}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--red)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.cmeta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cfoot{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);font-family:var(--mono)}
+.pick{background:#FAF5E8;border-left:3px solid var(--brass);padding:8px 11px;font-size:.86rem;color:var(--ink);margin-top:4px}
+
+.mapwrap{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.citymap{width:100%;height:auto;display:block}
+.mlbl{font-family:var(--mono);font-size:11px;letter-spacing:.12em;fill:#5D7B91;font-weight:500}
+.mlbl.ferry{fill:#1D4E7A;letter-spacing:.05em}
+.mlbl.rail{fill:#6E665C;letter-spacing:.05em}
+.mnum{font-family:var(--mono);font-size:13px;font-weight:600;fill:#FAF7F0}
+.mname{font-family:var(--sans);font-size:12px;font-weight:600;fill:#FAF7F0}
+.mcomp{font-family:var(--mono);font-size:11px;font-weight:700;fill:#171614}
+.mpin{cursor:pointer}
+.mpin:hover circle{stroke:#171614;stroke-width:3.5}
+.mapkey{padding:11px 18px;background:#F5F0E4;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+
+.stops{list-style:none;margin:16px 0 0;padding:0;border-left:2px solid var(--red);margin-left:10px}
+.stops li{position:relative;padding:0 0 18px 22px}
+.stops li:last-child{padding-bottom:0}
+.stops li::before{content:"";position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid var(--paper)}
+.stime{font-family:var(--mono);font-size:.8rem;color:var(--red);font-weight:500}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:24px 26px}
+.panel.tip{background:#FBF7EA;border-color:#DFCCA0;border-left:4px solid var(--brass)}
+.panel.locked{background:#F4F0E6;border:1px dashed #BDB3A2}
+.prose{max-width:70ch;font-size:1.05rem;line-height:1.72}
+.prose p{margin:0 0 16px}
+.prose h3{margin:24px 0 10px;font-size:1.35rem}
+.prose ul{padding-left:20px;margin:0 0 16px}
+.prose li{margin-bottom:8px}
+.tbl{width:100%;border-collapse:collapse;font-size:.92rem}
+.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);background:#F6F2E8}
+.searchbar{display:flex;gap:10px;max-width:620px;margin-top:16px}
+.searchbar input{flex:1;padding:11px 14px;border:1.5px solid var(--ink);border-radius:5px;font-size:1rem;background:var(--card);font-family:var(--sans)}
+label{display:block;font-size:.86rem;font-weight:600;margin-bottom:5px}
+input[type=email],input[type=password]{width:100%;padding:11px 13px;border:1px solid #BDB3A2;border-radius:5px;font-size:1rem;font-family:var(--sans);background:var(--paper)}
+.alert{background:#FBE9E6;border:1px solid #E5A59A;color:#8E2416;padding:12px 14px;border-radius:5px;margin-bottom:16px;font-size:.92rem}
+
+.lockp{max-width:680px;margin:12px auto;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--ink);border-radius:5px;padding:34px 36px;text-align:left}
+.seal{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#F3EEE2;color:var(--ink);margin-bottom:12px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:16px 18px}
+.stat b{display:block;font-family:var(--serif);font-size:1.95rem;line-height:1.1;color:var(--ink)}
+.stat span{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+.foot{background:var(--ink);color:#D5CEC0;padding:44px 0 32px;font-size:.92rem}
+.foot a{color:#FAF7F0;text-decoration:none}
+.foot a:hover{color:#F29F8F;text-decoration:underline}
+.fg{display:grid;grid-template-columns:1.5fr 1.2fr .9fr;gap:32px;padding-bottom:28px;border-bottom:1px solid #32302B}
+.fname{font-family:var(--serif);font-size:1.35rem;font-weight:700;color:#FAF7F0;margin:0 0 10px}
+.fh{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:#A89F91;margin:0 0 8px}
+.fx{margin:20px 0 0;font-size:.82rem;color:#9B9386}
+
+@media (max-width:960px){
+  .front,.g3,.g4,.stats,.fg,.g2{grid-template-columns:1fr}
+  .mast .w{flex-wrap:wrap;gap:12px}
+  .nav{order:3;width:100%;overflow-x:auto;padding-bottom:2px}
+  .nav ul{flex-wrap:nowrap;gap:14px;white-space:nowrap}
+}
+@media (max-width:600px){
+  .w{padding:0 16px}
+  .util{font-size:.76rem}
+  .util .w{gap:6px}
+  .util a{margin-left:10px}
+  .lead{padding:20px}
+  .lockp{padding:24px 20px}
+  .searchbar{flex-direction:column}
+}
+</style>{%- assign today = "now" | organization_time: "%Y-%m-%d" -%}{%- assign today_lbl = "now" | organization_time: "%A, %b %-d, %Y" -%}{%- assign today_hm = "now" | organization_time: "%-I:%M %p" -%}{%- assign todays = today | date: "%s" | plus: 0 -%}{%- assign yr = "now" | organization_time: "%Y" | plus: 0 -%}{%- assign _dow = "now" | organization_time: "%u" | plus: 0 -%}{%- assign _hm = "now" | organization_time: "%H%M" | plus: 0 -%}{%- assign _allpl = get_content_items(ContentType="places", OrderBy="sort_order asc", PageSize=100) -%}{%- assign open_cnt = 0 -%}{%- for _p in _allpl.Items -%}{% if _dow <= 5 %}{%- capture _po -%}{{ _p.PublishedContent.wk_open }}{%- endcapture -%}{%- capture _pc -%}{{ _p.PublishedContent.wk_close }}{%- endcapture -%}{% elsif _dow == 6 %}{%- capture _po -%}{{ _p.PublishedContent.sat_open }}{%- endcapture -%}{%- capture _pc -%}{{ _p.PublishedContent.sat_close }}{%- endcapture -%}{% else %}{%- capture _po -%}{{ _p.PublishedContent.sun_open }}{%- endcapture -%}{%- capture _pc -%}{{ _p.PublishedContent.sun_close }}{%- endcapture -%}{% endif %}{%- assign _pon = _po | plus: 0 -%}{%- assign _pcn = _pc | plus: 0 -%}{% if _hm >= _pon and _hm < _pcn %}{%- assign open_cnt = open_cnt | plus: 1 -%}{% endif %}{%- endfor -%}{%- assign in_ins = false -%}{%- assign in_ed = false -%}{%- for g in CurrentUser.UserGroups -%}{%- if g == "insiders" -%}{%- assign in_ins = true -%}{%- endif -%}{%- if g == "editors" -%}{%- assign in_ed = true -%}{%- endif -%}{%- endfor -%}{%- if CurrentUser.IsAdmin -%}{%- assign in_ed = true -%}{%- assign in_ins = true -%}{%- endif -%}{%- if in_ed -%}{%- assign in_ins = true -%}{%- endif -%}</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="util"><div class="w">
+    <span class="ut"><b class="live"><i></i>{{ open_cnt }} of {{ _allpl.TotalCount }} places open now</b> · {{ today_lbl }} · {{ today_hm }} · Issue 142</span>
+    <span class="ulinks">
+      <a href="{{ PathBase }}/insider">Local Insider</a>
+      <a href="{{ PathBase }}/desk">Editors' Desk</a>
+      {% if CurrentUser.IsAuthenticated %}<a href="{{ PathBase }}/account/logout">Sign out {{ CurrentUser.FirstName }}</a>{% else %}<a href="{{ PathBase }}/account/login?returnUrl=/insider">Sign in</a>{% endif %}
+    </span>
+  </div></div>
+  <div class="mast"><div class="w">
+    <a class="brand" href="{{ PathBase }}/" aria-label="The Brindleport Signal, home"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="4" fill="#171614"/><path d="M9 27V11h5l5 7 5-7h5v16h-4V17l-6 8-6-8v10z" fill="#FAF7F0" opacity="0.18"/><circle cx="19" cy="14" r="4.5" fill="#C83E2B"/><path d="M10 25c3-3.5 15-3.5 18 0" fill="none" stroke="#FAF7F0" stroke-width="2.2" stroke-linecap="round"/><path d="M13 29c2.2-2.2 9.8-2.2 12 0" fill="none" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/></svg><span><b>The Brindleport Signal</b><small>Independent Local City Guide · Est. 2021</small></span></a>
+    <nav class="nav" aria-label="Main"><ul>{%- assign menu = get_main_menu() -%}{% for mi in menu.MenuItems %}<li><a href="{{ mi.Url }}">{{ mi.Label }}</a></li>{% endfor %}</ul></nav>
+    <a class="srch" href="{{ PathBase }}/search" aria-label="Search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+  </div></div>
+</header>
+<main id="main">{% renderbody %}</main>
+<footer class="foot"><div class="w"><div class="fg">
+  <div>
+    <p class="fname">The Brindleport Signal</p>
+    <p>An independent local city guide to eating, wandering, and living well across Brindleport's six districts. Every listing is visited anonymously, paid for out of pocket, and verified for winter hours.</p>
+    <p class="mono" style="font-size:.82rem;opacity:.75">Newsroom: 24 Foundry Arcade, Brindleport · tips@brindleportsignal.example</p>
+  </div>
+  <div>
+    <p class="fh">Explore Brindleport</p>
+    <p>{%- assign menu2 = get_main_menu() -%}{% for mi in menu2.MenuItems %}<a href="{{ mi.Url }}">{{ mi.Label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+    <p class="fh" style="margin-top:18px">Six Districts</p>
+    <p><a href="{{ PathBase }}/places?hood=cannery">Cannery Wharf</a> · <a href="{{ PathBase }}/places?hood=belltower">Belltower Hill</a> · <a href="{{ PathBase }}/places?hood=lockside">Lockside Market</a> · <a href="{{ PathBase }}/places?hood=railyard">East Railyard</a> · <a href="{{ PathBase }}/places?hood=alder">Alder Flats</a> · <a href="{{ PathBase }}/places?hood=foundry">Old Foundry</a></p>
+  </div>
+  <div>
+    <p class="fh">Members &amp; Newsroom</p>
+    <p>{%- assign fm = get_menu("footer") -%}{% for mi in fm.MenuItems %}<a href="{{ mi.Url }}">{{ mi.Label }}</a><br>{% endfor %}</p>
+  </div>
+</div>
+<p class="fx">The Brindleport Signal, Brindleport, its neighborhoods, venues, writers and every listing on this site are fictional. A Raytha showcase of an open-source, self-hosted .NET CMS for local city guides, with no registration or payment forms · © {{ yr }}</p>
+</div></footer></body></html>

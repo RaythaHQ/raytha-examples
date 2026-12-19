@@ -1,0 +1,9 @@
+{
+ "label": "Verification Queue list",
+ "isBaseLayout": false,
+ "parent": "raytha_html_base_layout",
+ "allowAccessForNewContentTypes": false,
+ "contentTypes": [
+  "fact_checks"
+ ]
+}

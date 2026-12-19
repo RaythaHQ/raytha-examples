@@ -93,6 +93,7 @@ fields), and link the raytha.com copy from the example's README.
 | Hallowfirth Capital | [walkthrough.json](../hedge-fund-hallowfirth/walkthrough.json) | [use case page](https://raytha.com/use-cases/hallowfirth-capital-hedge-fund-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/eCj7Losk2kKts0H_r0tpWw_hallowfirth_capital_hedge_fund_website_walkthrough.mp4) |
 | Tellwater Lamplighters | [walkthrough.json](../sports-team-tellwater-lamplighters/walkthrough.json) | [use case page](https://raytha.com/use-cases/tellwater-lamplighters-sports-team-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/NTWshO4xlUG9t1b_Gh-4Ag_tellwater_lamplighters_sports_team_website_walkthrough.mp4) |
 | Wrenmoor Animal Hospital | [walkthrough.json](../vet-clinic-wrenmoor/walkthrough.json) | [use case page](https://raytha.com/use-cases/wrenmoor-animal-hospital-veterinary-clinic-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/rGtJvVdBk0iTMQjjZsjV-w_wrenmoor_animal_hospital_veterinary_clinic_website_walkthrough.mp4) |
+| The Brindleport Signal | [walkthrough.json](../city-guide-brindleport-signal/walkthrough.json) | [use case page](https://raytha.com/use-cases/brindleport-signal-local-city-guide-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/5SwdfwJMFU2tigKuCpSoxA_brindleport_signal_local_city_guide_website_walkthrough.mp4) |
 
 ## Shot list
 

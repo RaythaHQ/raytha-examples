@@ -1,0 +1,153 @@
+{
+  "slug": "brindleport-signal-local-city-guide-website",
+  "name": "The Brindleport Signal",
+  "base": "http://localhost:5438",
+  "viewport": [
+    1440,
+    810
+  ],
+  "output": [
+    1920,
+    1080
+  ],
+  "colorScheme": "light",
+  "login": {
+    "path": "/account/login",
+    "emailEnv": "SITE_USER_EMAIL",
+    "passwordEnv": "SITE_USER_PASSWORD"
+  },
+  "title": {
+    "kicker": "Raytha use case",
+    "heading": "The Brindleport Signal",
+    "subheading": "A self-hosted .NET CMS local city guide: live open-now hours, an interactive neighborhood map, weekend events, walking routes, and members-only Local Insider & Editors' Desk areas.",
+    "hold": 1.4
+  },
+  "end": {
+    "heading": "Built with Raytha",
+    "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.",
+    "url": "raytha.com/use-cases/brindleport-signal-local-city-guide-website",
+    "hold": 2.2
+  },
+  "scenes": [
+    {
+      "url": "/",
+      "caption": "Broadsheet front page: lead dispatch, live Open Right Now rail, and weekend events",
+      "actions": [
+        {
+          "hold": 1.6,
+          "poster": true
+        },
+        {
+          "scroll": 640,
+          "dur": 1.3
+        },
+        {
+          "hold": 1.4
+        }
+      ]
+    },
+    {
+      "url": "/places?open=1",
+      "caption": "Verified directory: server-side GET filters by neighborhood, category, price, and Open Now",
+      "actions": [
+        {
+          "hold": 1.6
+        },
+        {
+          "scroll": 420,
+          "dur": 1
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/events?when=weekend",
+      "caption": "Events board: server-computed Today, This Weekend, and Next 14 Days windows",
+      "actions": [
+        {
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "url": "/routes/salt-air-sourdough-a-cannery-wharf-morning",
+      "caption": "Curated walking routes built from linked stops and walking times",
+      "actions": [
+        {
+          "hold": 1
+        },
+        {
+          "scroll": 500,
+          "dur": 1
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/insider",
+      "caption": "Signed out, Local Insider perks and off-menu tips stay on the server",
+      "actions": [
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/insider",
+      "signin": true,
+      "caption": "Signed in as a Local Insider: off-menu partner perks, cheat-sheet lists, and subscriber briefings",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 450,
+          "dur": 1
+        },
+        {
+          "hold": 1.4
+        }
+      ]
+    },
+    {
+      "url": "/desk",
+      "caption": "Editors' Desk: editorial calendar pipeline and venue hours verification queue",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 420,
+          "dur": 0.9
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/",
+      "phone": true,
+      "phoneCaption": {
+        "kicker": "Responsive",
+        "text": "The same broadsheet guide on a phone"
+      },
+      "actions": [
+        {
+          "hold": 0.5
+        },
+        {
+          "scroll": 1400,
+          "dur": 2
+        },
+        {
+          "hold": 0.4
+        }
+      ]
+    }
+  ]
+}

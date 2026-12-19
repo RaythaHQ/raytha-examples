@@ -1,0 +1,40 @@
+{
+ "name": "The Brindleport Signal",
+ "theme": "signal",
+ "types": [
+  "neighborhoods",
+  "places",
+  "events",
+  "routes",
+  "route_stops",
+  "dispatches",
+  "writers",
+  "perks",
+  "insider_lists",
+  "pitches",
+  "fact_checks"
+ ],
+ "detailTemplates": {
+  "neighborhoods": "bs_detail_neighborhoods",
+  "places": "bs_detail_places",
+  "events": "bs_detail_events",
+  "routes": "bs_detail_routes",
+  "route_stops": "bs_detail_route_stops",
+  "dispatches": "bs_detail_dispatches",
+  "writers": "bs_detail_writers",
+  "perks": "bs_detail_perks",
+  "insider_lists": "bs_detail_insider_lists",
+  "pitches": "bs_detail_pitches",
+  "fact_checks": "bs_detail_fact_checks"
+ },
+ "groups": [
+  {
+   "developerName": "insiders",
+   "label": "Local Insiders"
+  },
+  {
+   "developerName": "editors",
+   "label": "Editors & Contributors"
+  }
+ ]
+}

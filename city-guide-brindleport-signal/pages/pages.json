@@ -1,0 +1,33 @@
+[
+ {
+  "title": "The Brindleport Signal",
+  "routePath": "home",
+  "template": "bs_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Local Insider",
+  "routePath": "insider",
+  "template": "bs_insider",
+  "sections": "pages/insider.json"
+ },
+ {
+  "title": "Editors' Desk",
+  "routePath": "desk",
+  "template": "bs_desk",
+  "sections": "pages/desk.json"
+ },
+ {
+  "title": "About The Signal",
+  "routePath": "about",
+  "template": "bs_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "bs_search",
+  "sections": "pages/search.json"
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Local Insider",
+   "link": "/insider"
+  },
+  {
+   "label": "Off-Menu Perks",
+   "link": "/insider/perks"
+  },
+  {
+   "label": "Editors' Desk",
+   "link": "/desk"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}
