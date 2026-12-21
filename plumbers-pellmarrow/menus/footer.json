@@ -1,0 +1,26 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Home Care Plan Member Hub",
+   "link": "/care"
+  },
+  {
+   "label": "Property Manager Portal",
+   "link": "/portal"
+  },
+  {
+   "label": "Field Dispatch Desk",
+   "link": "/dispatch"
+  },
+  {
+   "label": "Service Advisories",
+   "link": "/advisories"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

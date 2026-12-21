@@ -1,0 +1,162 @@
+{
+  "slug": "pellmarrow-plumbing-drain-plumbers-website",
+  "name": "Pellmarrow Plumbing & Drain",
+  "base": "http://localhost:5200",
+  "viewport": [
+    1440,
+    810
+  ],
+  "output": [
+    1920,
+    1080
+  ],
+  "colorScheme": "light",
+  "login": {
+    "path": "/account/login",
+    "emailEnv": "SITE_USER_EMAIL",
+    "passwordEnv": "SITE_USER_PASSWORD"
+  },
+  "title": {
+    "kicker": "Raytha use case",
+    "heading": "Pellmarrow Plumbing & Drain",
+    "subheading": "A self-hosted .NET CMS plumbers website: house-riser diagram, flat-rate price book, dispatch zones, job logs, and members-only Care Plan, Property Manager, and Dispatch Desk areas.",
+    "hold": 1.4
+  },
+  "end": {
+    "heading": "Built with Raytha",
+    "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.",
+    "url": "raytha.com/use-cases/pellmarrow-plumbing-drain-plumbers-website",
+    "hold": 2.2
+  },
+  "scenes": [
+    {
+      "url": "/",
+      "caption": "Home: house-riser diagram, live service advisories, and work-order service tickets",
+      "actions": [
+        {
+          "hold": 1.6,
+          "poster": true
+        },
+        {
+          "scroll": 700,
+          "dur": 1.3
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/services?a=emergency",
+      "caption": "Services filtered server-side to Emergency & 24/7",
+      "actions": [
+        {
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "url": "/pricing?a=residential&c=drains",
+      "caption": "Published flat-rate price book with Home Care Plan member prices",
+      "actions": [
+        {
+          "hold": 1.4
+        },
+        {
+          "scroll": 420,
+          "dur": 1
+        },
+        {
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "url": "/service-areas",
+      "caption": "Six dispatch zones across the Ostwick valley with response targets",
+      "actions": [
+        {
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "url": "/jobs/burst-copper-line-behind-a-cinderbank-kitchen-wall",
+      "caption": "Job log: the call, the diagnosis, and the fix",
+      "actions": [
+        {
+          "hold": 1.1
+        },
+        {
+          "scroll": 450,
+          "dur": 1
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/care",
+      "caption": "Signed out, the Home Care Plan Member Hub stays on the server",
+      "actions": [
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/care",
+      "signin": true,
+      "caption": "Signed in as a Care Plan member: inspection checklists and member pricing",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 520,
+          "dur": 1
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/dispatch",
+      "caption": "Field Dispatch Desk: tickets by day, zone, priority, and status",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 420,
+          "dur": 0.9
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/",
+      "phone": true,
+      "phoneCaption": {
+        "kicker": "Responsive",
+        "text": "The same plumbing site on a phone"
+      },
+      "actions": [
+        {
+          "hold": 0.5
+        },
+        {
+          "scroll": 1400,
+          "dur": 2
+        },
+        {
+          "hold": 0.4
+        }
+      ]
+    }
+  ]
+}

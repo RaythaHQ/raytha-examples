@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{%- capture mau -%}{{ Target.PublishedContent.audience }}{%- endcapture -%}{%- capture _rp0 -%}/{{ Target.RoutePath }}{%- endcapture -%}{%- assign priv = false -%}{% if mau == "care" or mau == "portal" or mau == "crew" %}{%- assign priv = true -%}{% endif %}{% if _rp0 contains "/care" or _rp0 contains "/portal" or _rp0 contains "/dispatch" %}{%- assign priv = true -%}{% endif %}
+<title>{% if priv %}Members only | {% elsif Target.PrimaryField %}{{ Target.PrimaryField }} | {% elsif Target.Label %}{{ Target.Label }} | {% elsif Target.Title and Target.Title != "Pellmarrow Plumbing & Drain" %}{{ Target.Title }} | {% endif %}Pellmarrow Plumbing &amp; Drain — Ostwick Valley Plumbers</title>
+<meta name="description" content="{% if priv %}A members-only page on the Pellmarrow Plumbing &amp; Drain site (fictional). Sign in to view.{% elsif Target.PublishedContent.summary %}{{ Target.PublishedContent.summary | strip_html | truncate: 160 }}{% else %}Pellmarrow Plumbing &amp; Drain (fictional) is a licensed plumbing company serving the Ostwick valley, with flat-rate pricing, service-area dispatch zones, recent job logs, seasonal guides, live service advisories, and members-only Home Care Plan and Property Manager portals. Built on Raytha, an open-source self-hosted .NET CMS.{% endif %}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"><style>:root{
+  --enamel:#F2F5F4; --card:#FFFFFF; --ink:#14262B; --muted:#4F6168; --line:#D3DEDC; --line2:#E5ECEB;
+  --copper:#B5622E; --copper-d:#8E4A1F; --pipe:#1C6E8C; --pipe-d:#12485C; --navy:#0F2A33;
+  --amber:#E8A317; --red:#B3372B; --green:#2F7D5A; --ticket:#FFFDF6;
+  --head:'Lexend',system-ui,-apple-system,sans-serif;
+  --sans:'Source Sans 3',system-ui,-apple-system,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--enamel);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.58;-webkit-font-smoothing:antialiased}
+a{color:var(--pipe-d);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--copper)}
+img,svg{max-width:100%}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:12px;top:12px}
+.w{max-width:1220px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+h1,h2,h3,h4{font-family:var(--head);margin:0 0 12px;line-height:1.18;letter-spacing:-0.01em;font-weight:600;color:var(--ink)}
+h1{font-size:clamp(2rem,3.5vw,2.9rem)}
+h2{font-size:clamp(1.45rem,2.3vw,1.95rem)}
+h3{font-size:1.18rem;line-height:1.3}
+p{margin:0 0 14px}
+.kick{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:var(--copper-d);margin:0 0 8px;font-weight:500}
+.lede{font-size:1.14rem;color:var(--muted);max-width:66ch;margin:0 0 18px;line-height:1.55}
+
+/* header */
+.advbar{background:var(--navy);color:#DDE9EA;font-size:.88rem}
+.advbar .w{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+.advbar a{color:#fff;text-decoration:none}
+.advbar a:hover{text-decoration:underline}
+.adv-t{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.adv-t b{font-weight:600}
+.sevdot{width:9px;height:9px;border-radius:50%;background:var(--amber);flex-shrink:0;box-shadow:0 0 0 3px rgba(232,163,23,.25)}
+.sevdot.urgent{background:#F0645A;box-shadow:0 0 0 3px rgba(240,100,90,.25)}
+.sevdot.info{background:#6FC3E0;box-shadow:0 0 0 3px rgba(111,195,224,.22)}
+.advbar .em{font-family:var(--mono);font-weight:500;color:#FFD27A}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.mast{padding:12px 0}
+.mast .w{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+.brand b{display:block;font-family:var(--head);font-size:1.22rem;font-weight:600;line-height:1.05;letter-spacing:-0.01em}
+.brand small{display:block;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;margin-top:3px}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:4px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--copper);border-bottom-color:var(--copper)}
+.hact{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.srch{color:var(--ink);display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);border-radius:8px;background:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1.5px solid transparent;font-size:.97rem;line-height:1.2;cursor:pointer;font-family:var(--sans)}
+.btn.pri{background:var(--copper);color:#fff;border-color:var(--copper)}
+.btn.pri:hover{background:var(--copper-d);color:#fff}
+.btn.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.dark:hover{background:var(--pipe-d);color:#fff}
+.btn.line{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.line:hover{border-color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{border-color:#fff;color:#fff}
+.btn.sm{padding:7px 12px;font-size:.9rem}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
+
+/* sections */
+.sec{padding:52px 0;border-bottom:1px solid var(--line)}
+.sec.tight{padding:36px 0}
+.sec.alt{background:#E8EFEE}
+.sec.dark{background:var(--navy);color:#E3EDEE;border-bottom:0}
+.sec.dark h2,.sec.dark h3{color:#fff}
+.sec.dark .muted{color:#B9CCCF}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sh p{margin:0}
+.more{font-weight:600;text-decoration:none;white-space:nowrap}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+
+/* hero: the house riser */
+.hero{background:linear-gradient(180deg,#fff 0%,#EAF1F0 100%);border-bottom:1px solid var(--line);padding:48px 0 44px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,3.9vw,3.15rem);margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0;padding:0;list-style:none}
+.trust li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.9rem;font-weight:600}
+.trust li b{color:var(--copper-d)}
+.riser{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 10px;box-shadow:0 14px 34px -22px rgba(15,42,51,.45)}
+.riser svg{display:block;width:100%;height:auto}
+.riser .cap{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--muted);padding:6px 6px 2px;font-family:var(--mono)}
+.rl{font-family:var(--sans);font-size:13px;font-weight:600;fill:#14262B}
+.rl2{font-family:var(--mono);font-size:10.5px;fill:#4F6168}
+.floor{font-family:var(--mono);font-size:10px;fill:#7C8E93;letter-spacing:.08em}
+
+/* ticket cards */
+.ticket{position:relative;background:var(--ticket);border:1px solid #E4DCC6;border-radius:6px;padding:18px 18px 16px 26px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 0 #E4DCC6}
+.ticket:before{content:"";position:absolute;left:10px;top:0;bottom:0;border-left:2px dashed #D9CBA6}
+.ticket .tn{display:flex;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.ticket h3{margin:0}
+.ticket h3 a{color:var(--ink);text-decoration:none}
+.ticket h3 a:hover{color:var(--copper)}
+.ticket p{margin:0;color:var(--muted);font-size:.97rem}
+.ticket .tf{margin-top:auto;padding-top:10px;border-top:1px dashed #D9CBA6;display:flex;justify-content:between;justify-content:space-between;gap:10px;align-items:baseline;font-size:.92rem}
+.price{font-family:var(--mono);font-weight:600;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--copper)}
+.card p{margin:0;color:var(--muted)}
+.cmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.cfoot{margin-top:auto;padding-top:10px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;gap:10px;font-size:.9rem;color:var(--muted);flex-wrap:wrap}
+.cfoot a{font-weight:600;text-decoration:none}
+
+/* badges */
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:.76rem;font-weight:600;padding:3px 9px;border-radius:999px;background:#E6EEF0;color:var(--pipe-d);white-space:nowrap;line-height:1.4}
+.badge.residential{background:#E3EFF3;color:#14506A}
+.badge.commercial{background:#EFE7DD;color:#7A4A1E}
+.badge.emergency{background:#F8E3E0;color:#8E2A20}
+.badge.watch{background:#FBEFD2;color:#7A5606}
+.badge.urgent{background:#F8E3E0;color:#8E2A20}
+.badge.info{background:#E3EFF3;color:#14506A}
+.badge.ok,.badge.current,.badge.done,.badge.resolved{background:#E0F0E8;color:#1F5E42}
+.badge.due,.badge.queued,.badge.followup{background:#FBEFD2;color:#7A5606}
+.badge.overdue{background:#F8E3E0;color:#8E2A20}
+.badge.enroute,.badge.onsite{background:#E3EFF3;color:#14506A}
+.badge.member{background:#F3E7DC;color:#8E4A1F}
+.badge.zone{background:#EEF2F1;color:#3D5058}
+
+/* page heads */
+.phead{background:#fff;border-bottom:1px solid var(--line);padding:30px 0 28px}
+.phead.dark{background:var(--navy);color:#E3EDEE;border-bottom:0}
+.phead.dark h1{color:#fff}
+.phead.dark .lede{color:#B9CCCF}
+.phead.dark .kick{color:#FFD27A}
+.phead.member{background:linear-gradient(180deg,#FFF9F1,#F6EBDD)}
+.crumbs{list-style:none;display:flex;gap:8px;flex-wrap:wrap;padding:0;margin:0 0 12px;font-size:.86rem;color:var(--muted)}
+.crumbs li+li:before{content:"/";margin-right:8px;color:#9AABAD}
+.crumbs a{color:var(--muted)}
+.phead.dark .crumbs,.phead.dark .crumbs a{color:#B9CCCF}
+
+/* filters */
+.fstrip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:22px}
+.frow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.frow input[type=search],.frow select,input[type=email],input[type=password]{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-width:0}
+.frow input[type=search]{flex:1 1 240px}
+label{display:block;font-weight:600;margin-bottom:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 20px;padding:0;list-style:none}
+.tabs a{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;text-decoration:none;color:var(--ink);font-weight:600;font-size:.93rem}
+.tabs a.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.count{font-family:var(--mono);font-size:.86rem;color:var(--muted);margin:0 0 14px}
+
+/* tables */
+.tblwrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+table.tbl{width:100%;border-collapse:collapse;font-size:.96rem}
+.tbl th{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);background:#F6F9F8;font-weight:500;white-space:nowrap}
+.tbl td{padding:12px 14px;border-bottom:1px solid var(--line2);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.num,.tbl th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tbl .code{font-family:var(--mono);font-size:.84rem;color:var(--muted);white-space:nowrap}
+.tbl a{font-weight:600;text-decoration:none}
+
+/* log rows */
+.log{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.log article{display:grid;grid-template-columns:120px minmax(0,1fr) 200px;gap:18px;padding:18px 20px;border-bottom:1px solid var(--line2);align-items:start}
+.log article:last-child{border-bottom:0}
+.log .ld{font-family:var(--mono);font-size:.84rem;color:var(--muted)}
+.log .ld b{display:block;color:var(--ink);font-size:.95rem}
+.log h3{margin:6px 0}
+.log h3 a{color:var(--ink);text-decoration:none}
+.log h3 a:hover{color:var(--copper)}
+.log p{margin:0;color:var(--muted);font-size:.96rem}
+.log .lm{font-size:.9rem;color:var(--muted)}
+.log .lm b{color:var(--ink);display:block}
+
+/* zone map */
+.mapwrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
+.mapwrap svg{display:block;width:100%;height:auto}
+.zl{font-family:var(--sans);font-size:13px;font-weight:700;fill:#14262B}
+.zr{font-family:var(--mono);font-size:11px;fill:#fff;font-weight:600}
+.zw{font-family:var(--mono);font-size:12px;fill:#5B8FA3;letter-spacing:.18em}
+.zonecards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.zc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;border-top:4px solid var(--pipe)}
+.zc h3{margin:0 0 4px}
+.zc h3 a{text-decoration:none;color:var(--ink)}
+.zc p{margin:0 0 8px;color:var(--muted);font-size:.94rem}
+.zmeta{display:flex;gap:14px;font-family:var(--mono);font-size:.82rem;flex-wrap:wrap}
+.zmeta b{color:var(--copper-d)}
+
+/* detail */
+.detail{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}
+.prose{max-width:72ch}
+.prose h2{margin-top:26px}
+.prose ul,.prose ol{padding-left:22px}
+.side{display:flex;flex-direction:column;gap:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.panel h3,.panel h2{font-size:1.05rem}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:.95rem}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:600;text-align:right}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{position:relative;padding:5px 0 5px 26px;border-bottom:1px dashed var(--line2)}
+.ticks li:last-child{border-bottom:0}
+.ticks li:before{content:"";position:absolute;left:2px;top:11px;width:12px;height:7px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+.checks{list-style:none;padding:0;margin:0;counter-reset:ck}
+.checks li{counter-increment:ck;position:relative;padding:8px 0 8px 38px;border-bottom:1px dashed var(--line)}
+.checks li:before{content:counter(ck);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:6px;border:1.5px solid var(--copper);color:var(--copper-d);font-family:var(--mono);font-size:.82rem;display:flex;align-items:center;justify-content:center}
+
+/* callouts */
+.adv{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.adv.urgent{border-left-color:var(--red)}
+.adv.info{border-left-color:var(--pipe)}
+.adv.resolved{opacity:.8;border-left-color:#9AABAD}
+.adv h3{margin:4px 0}
+.adv h3 a{color:var(--ink);text-decoration:none}
+.adv p{margin:0;color:var(--muted);font-size:.96rem}
+.adv .when{font-family:var(--mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.portal{background:var(--navy);color:#E3EDEE;border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:8px}
+.portal.warm{background:#7A431D}
+.portal h3{color:#fff;font-size:1.35rem}
+.portal p{color:#D7E3E5;margin:0}
+.portal.warm p{color:#F6E6D8}
+.portal .kick{color:#FFD27A}
+.portal .cta{margin-top:auto;padding-top:12px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:st}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;counter-increment:st}
+.step:before{content:"0" counter(st);font-family:var(--mono);color:var(--copper);font-weight:600;display:block;margin-bottom:6px}
+.step h3{font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tech .av{width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:600;font-size:1.25rem;border:3px solid #E9C9B1}
+.tech .lic{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+
+/* lock */
+.lockp{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:34px 36px;text-align:center}
+.lockp p{color:var(--muted)}
+.lockp .cta{justify-content:center}
+.seal{display:inline-flex;width:54px;height:54px;border-radius:50%;align-items:center;justify-content:center;background:#F3E7DC;color:var(--copper-d);margin-bottom:12px}
+.locknote{background:#FFF6EA;border:1px solid #EBD3B8;border-radius:10px;padding:12px 16px;font-size:.95rem}
+
+/* faq */
+details.faq{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+details.faq summary{cursor:pointer;font-weight:600;font-family:var(--head);font-size:1.05rem}
+details.faq div{margin-top:10px;color:var(--muted)}
+
+/* search */
+.searchbar{display:flex;gap:10px;max-width:640px;margin-top:10px}
+.searchbar input{flex:1;font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:8px}
+.alert{background:#F8E3E0;color:#8E2A20;border-radius:8px;padding:10px 14px;margin-bottom:14px}
+
+/* footer */
+.foot{background:var(--navy);color:#C9D8DB;padding:44px 0 24px;font-size:.95rem}
+.foot a{color:#EAF2F3;text-decoration:none}
+.foot a:hover{color:#FFD27A}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.fname{font-family:var(--head);color:#fff;font-size:1.2rem;font-weight:600;margin-bottom:8px}
+.fh{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.09em;color:#FFD27A;margin:0 0 8px}
+.foot p{margin:0 0 10px}
+.fx{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:16px;font-size:.84rem;color:#9FB4B8}
+
+@media (max-width:1000px){
+  .g3,.zonecards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g4,.team,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero .w,.detail{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}
+  .nav ul{gap:14px}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  .w{padding:0 18px}
+  .mast .w{flex-wrap:wrap;gap:10px}
+  .nav{order:3;width:100%;overflow-x:auto}
+  .nav ul{flex-wrap:nowrap;gap:16px;padding-bottom:4px}
+  .nav a{white-space:nowrap}
+  .g2,.g3,.g4,.zonecards,.team,.steps,.split{grid-template-columns:1fr}
+  .log article{grid-template-columns:1fr;gap:6px}
+  .adv{grid-template-columns:auto minmax(0,1fr)}
+  .adv .when{grid-column:2}
+  .fg{grid-template-columns:1fr}
+  .hero{padding:32px 0}
+  .sec{padding:38px 0}
+  .lockp{padding:26px 20px}
+  .advbar .em{display:none}
+}
+.riser .cap .legend{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.riser .cap .legend i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-left:5px}
+.riser .cap span:first-child{white-space:nowrap}
+@media (max-width:720px){.brand small{font-size:.66rem;letter-spacing:.06em}.hact{margin-left:auto}.riser .cap span:first-child{white-space:normal}}
+.detail .log article{grid-template-columns:110px minmax(0,1fr)}
+.detail .log .lm{grid-column:2}
+</style>{%- assign today = "now" | organization_time: "%Y-%m-%d" -%}{%- assign today_lbl = "now" | organization_time: "%A, %b %-d" -%}{%- assign yr = "now" | organization_time: "%Y" | plus: 0 -%}{%- assign _ADV = get_content_items(ContentType="advisories", OrderBy="starts desc", PageSize=20) -%}{%- assign adv_active = 0 -%}{%- assign top_adv = "" -%}{%- assign top_sev = "info" -%}{%- for _a in _ADV.Items -%}{%- capture _ast -%}{{ _a.PublishedContent.status }}{%- endcapture -%}{% if _ast == "active" %}{%- assign adv_active = adv_active | plus: 1 -%}{% if top_adv == "" %}{%- assign top_adv = _a.PrimaryField -%}{%- assign top_adv_route = _a.RoutePath -%}{%- capture top_sev -%}{{ _a.PublishedContent.severity }}{%- endcapture -%}{% endif %}{% endif %}{%- endfor -%}{%- assign in_care = false -%}{%- assign in_pm = false -%}{%- assign in_crew = false -%}{%- for g in CurrentUser.UserGroups -%}{%- if g == "care_members" -%}{%- assign in_care = true -%}{%- endif -%}{%- if g == "property_managers" -%}{%- assign in_pm = true -%}{%- endif -%}{%- if g == "dispatch_crew" -%}{%- assign in_crew = true -%}{%- endif -%}{%- endfor -%}{%- if CurrentUser.IsAdmin -%}{%- assign in_care = true -%}{%- assign in_pm = true -%}{%- assign in_crew = true -%}{%- endif -%}</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="advbar"><div class="w">
+  <span class="adv-t">{% if adv_active > 0 %}<i class="sevdot {{ top_sev }}"></i><span><b>{{ adv_active }} active service {% if adv_active == 1 %}advisory{% else %}advisories{% endif %}:</b> <a href="{{ PathBase }}/{{ top_adv_route }}">{{ top_adv }}</a></span>{% else %}<i class="sevdot info"></i><span>No active service advisories · {{ today_lbl }}</span>{% endif %}</span>
+  <span><span class="em">24/7 emergency line (555) 014-PIPE</span> &nbsp; <a href="{{ PathBase }}/advisories">All advisories</a></span>
+</div></div>
+<header class="top">
+  <div class="mast"><div class="w">
+    <a class="brand" href="{{ PathBase }}/" aria-label="Pellmarrow Plumbing and Drain, home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="9" fill="#0F2A33"/><path d="M12 9v9a6 6 0 0 0 6 6h10" fill="none" stroke="#D98A55" stroke-width="5" stroke-linecap="round"/><path d="M12 9v9a6 6 0 0 0 6 6h10" fill="none" stroke="#F2C7A6" stroke-width="1.6" stroke-linecap="round"/><rect x="8.5" y="6" width="7" height="4" rx="1" fill="#D98A55"/><rect x="27" y="20.5" width="4" height="7" rx="1" fill="#D98A55"/><path d="M14 31.5c0 0-3 3.4-3 5a3 3 0 0 0 6 0c0-1.6-3-5-3-5z" fill="#5FB4D4"/></svg><span><b>Pellmarrow Plumbing &amp; Drain</b><small>Licensed Ostwick Valley Plumbers · Since 1987</small></span></a>
+    <nav class="nav" aria-label="Main"><ul>{%- assign menu = get_main_menu() -%}{% for mi in menu.MenuItems %}<li><a href="{{ mi.Url }}">{{ mi.Label }}</a></li>{% endfor %}</ul></nav>
+    <div class="hact"><a class="srch" href="{{ PathBase }}/search" aria-label="Search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+    <a class="btn pri sm" href="{{ PathBase }}/pricing">Flat-rate prices</a></div>
+  </div></div>
+</header>
+<main id="main">{% renderbody %}</main>
+<footer class="foot"><div class="w"><div class="fg">
+  <div>
+    <p class="fname">Pellmarrow Plumbing &amp; Drain</p>
+    <p>Family-owned licensed plumbers serving homes, landlords and businesses across the Ostwick valley since 1987. Upfront flat-rate pricing on every job.</p>
+    <p class="mono" style="font-size:.82rem;opacity:.8">418 Foundry Street, Ostwick · (555) 014-7473 · 24/7 emergencies</p>
+  </div>
+  <div>
+    <p class="fh">Explore</p>
+    <p>{%- assign menu2 = get_main_menu() -%}{% for mi in menu2.MenuItems %}<a href="{{ mi.Url }}">{{ mi.Label }}</a><br>{% endfor %}</p>
+  </div>
+  <div>
+    <p class="fh">Service areas</p>
+    <p><a href="{{ PathBase }}/service-areas">Millrace &amp; Old Town</a><br><a href="{{ PathBase }}/service-areas">Cinderbank</a><br><a href="{{ PathBase }}/service-areas">Lantern Row</a><br><a href="{{ PathBase }}/service-areas">High Orchard</a><br><a href="{{ PathBase }}/service-areas">West Sluice</a><br><a href="{{ PathBase }}/service-areas">Station Yard</a></p>
+  </div>
+  <div>
+    <p class="fh">Members &amp; crew</p>
+    <p>{%- assign fm = get_menu("footer") -%}{% for mi in fm.MenuItems %}<a href="{{ mi.Url }}">{{ mi.Label }}</a><br>{% endfor %}</p>
+    <p style="margin-top:10px">{% if CurrentUser.IsAuthenticated %}<a href="{{ PathBase }}/account/logout">Sign out {{ CurrentUser.FirstName }}</a>{% else %}<a href="{{ PathBase }}/account/login">Member sign in</a>{% endif %}</p>
+  </div>
+</div>
+<p class="fx">Pellmarrow Plumbing &amp; Drain, Ostwick, its neighborhoods, technicians, prices, jobs and customers are fictional. A Raytha showcase of an open-source, self-hosted .NET CMS for plumbing and home-services websites, with no registration or payment forms · © {{ yr }}</p>
+</div></footer></body></html>

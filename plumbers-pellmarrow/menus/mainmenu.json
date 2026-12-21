@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Services",
+   "link": "/services"
+  },
+  {
+   "label": "Flat-Rate Pricing",
+   "link": "/pricing"
+  },
+  {
+   "label": "Service Areas",
+   "link": "/service-areas"
+  },
+  {
+   "label": "Recent Jobs",
+   "link": "/jobs"
+  },
+  {
+   "label": "Guides & FAQ",
+   "link": "/guides"
+  },
+  {
+   "label": "Team",
+   "link": "/team"
+  },
+  {
+   "label": "About",
+   "link": "/about"
+  }
+ ]
+}

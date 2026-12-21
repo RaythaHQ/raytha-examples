@@ -1,0 +1,42 @@
+{
+ "name": "Pellmarrow Plumbing & Drain",
+ "theme": "pellmarrow",
+ "types": [
+  "services",
+  "zones",
+  "prices",
+  "jobs",
+  "technicians",
+  "guides",
+  "advisories",
+  "checklists",
+  "compliance",
+  "tickets"
+ ],
+ "detailTemplates": {
+  "services": "pm_detail_services",
+  "zones": "pm_detail_zones",
+  "prices": "pm_detail_prices",
+  "jobs": "pm_detail_jobs",
+  "technicians": "pm_detail_technicians",
+  "guides": "pm_detail_guides",
+  "advisories": "pm_detail_advisories",
+  "checklists": "pm_detail_checklists",
+  "compliance": "pm_detail_compliance",
+  "tickets": "pm_detail_tickets"
+ },
+ "groups": [
+  {
+   "developerName": "care_members",
+   "label": "Home Care Plan Members"
+  },
+  {
+   "developerName": "property_managers",
+   "label": "Commercial & Property Managers"
+  },
+  {
+   "developerName": "dispatch_crew",
+   "label": "Field Dispatch Crew"
+  }
+ ]
+}

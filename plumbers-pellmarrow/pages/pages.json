@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Pellmarrow Plumbing & Drain",
+  "routePath": "home",
+  "template": "pm_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Home Care Plan Member Hub",
+  "routePath": "care",
+  "template": "pm_care",
+  "sections": "pages/care.json"
+ },
+ {
+  "title": "Property Manager Portal",
+  "routePath": "portal",
+  "template": "pm_portal",
+  "sections": "pages/portal.json"
+ },
+ {
+  "title": "Field Dispatch Desk",
+  "routePath": "dispatch",
+  "template": "pm_dispatch",
+  "sections": "pages/dispatch.json"
+ },
+ {
+  "title": "About Pellmarrow",
+  "routePath": "about",
+  "template": "pm_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "pm_search",
+  "sections": "pages/search.json"
+ }
+]
