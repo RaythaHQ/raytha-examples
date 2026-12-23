@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Orrelwick House",
+  "routePath": "home",
+  "template": "oh_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Lamplighter Circle",
+  "routePath": "circle",
+  "template": "oh_circle",
+  "sections": "pages/circle.json"
+ },
+ {
+  "title": "Trade Partners",
+  "routePath": "trade",
+  "template": "oh_trade",
+  "sections": "pages/trade.json"
+ },
+ {
+  "title": "Housekeeping Board",
+  "routePath": "staff",
+  "template": "oh_staff",
+  "sections": "pages/staff.json"
+ },
+ {
+  "title": "The House",
+  "routePath": "the-house",
+  "template": "oh_house",
+  "sections": "pages/the-house.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "oh_search",
+  "sections": "pages/search.json"
+ }
+]

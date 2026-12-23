@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Lamplighter Circle",
+   "link": "/circle"
+  },
+  {
+   "label": "Trade Partners",
+   "link": "/trade"
+  },
+  {
+   "label": "Housekeeping Board",
+   "link": "/staff"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

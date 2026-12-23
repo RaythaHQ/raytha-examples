@@ -1,0 +1,40 @@
+{
+ "name": "Orrelwick House",
+ "theme": "orrelwick",
+ "types": [
+  "rooms",
+  "rates",
+  "experiences",
+  "places",
+  "gatherings",
+  "journal",
+  "offers",
+  "trade",
+  "housekeeping"
+ ],
+ "detailTemplates": {
+  "rooms": "oh_detail_rooms",
+  "rates": "oh_detail_rates",
+  "experiences": "oh_detail_experiences",
+  "places": "oh_detail_places",
+  "gatherings": "oh_detail_gatherings",
+  "journal": "oh_detail_journal",
+  "offers": "oh_detail_offers",
+  "trade": "oh_detail_trade",
+  "housekeeping": "oh_detail_housekeeping"
+ },
+ "groups": [
+  {
+   "developerName": "circle_members",
+   "label": "Lamplighter Circle Members"
+  },
+  {
+   "developerName": "trade_partners",
+   "label": "Travel Agents & Group Planners"
+  },
+  {
+   "developerName": "house_staff",
+   "label": "House Staff"
+  }
+ ]
+}

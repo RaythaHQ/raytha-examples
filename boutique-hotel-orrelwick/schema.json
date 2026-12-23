@@ -1,0 +1,1543 @@
+{
+ "schemaVersion": 1,
+ "contentTypes": [
+  {
+   "developerName": "rooms",
+   "labelPlural": "Rooms & Suites",
+   "labelSingular": "Room",
+   "description": "The eighteen rooms of Orrelwick House by type, with floor and wing, bed, view, size, occupancy and nightly rate from",
+   "defaultRouteTemplate": "rooms/{PrimaryField}",
+   "primaryField": "name",
+   "fields": [
+    {
+     "developerName": "name",
+     "label": "Room name",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "room_no",
+     "label": "Room number(s)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "cat",
+     "label": "Room type",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "classic",
+       "label": "Classic rooms",
+       "disabled": false
+      },
+      {
+       "developerName": "harbour",
+       "label": "Harbour-view rooms",
+       "disabled": false
+      },
+      {
+       "developerName": "suite",
+       "label": "Suites",
+       "disabled": false
+      },
+      {
+       "developerName": "cottage",
+       "label": "Garden cottage",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "floor",
+     "label": "Floor (0 ground, 1 first, 2 second, 3 attic)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "wing",
+     "label": "Wing (harbour, garden, cottage)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "bed",
+     "label": "Bed",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "king",
+       "label": "King bed",
+       "disabled": false
+      },
+      {
+       "developerName": "queen",
+       "label": "Queen bed",
+       "disabled": false
+      },
+      {
+       "developerName": "twin",
+       "label": "Twin beds",
+       "disabled": false
+      },
+      {
+       "developerName": "king_sofa",
+       "label": "King bed & sofa bed",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "view",
+     "label": "View",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "harbour",
+       "label": "Harbour & quay",
+       "disabled": false
+      },
+      {
+       "developerName": "garden",
+       "label": "Walled garden",
+       "disabled": false
+      },
+      {
+       "developerName": "street",
+       "label": "Rope Walk street",
+       "disabled": false
+      },
+      {
+       "developerName": "courtyard",
+       "label": "Inner courtyard",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sqm",
+     "label": "Size (m2)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sleeps",
+     "label": "Sleeps",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "rate_from",
+     "label": "Nightly rate from ($)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "features",
+     "label": "In the room (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Room description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "rooms",
+     "label": "Rooms & Suites",
+     "description": "",
+     "isPublished": true,
+     "routePath": "rooms",
+     "template": "oh_list_rooms",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "rates",
+   "labelPlural": "Seasonal Rate Card",
+   "labelSingular": "Rate Row",
+   "description": "Published nightly rates by room type and season, with minimum stay and Circle member rate",
+   "defaultRouteTemplate": "rates/{PrimaryField}",
+   "primaryField": "label",
+   "fields": [
+    {
+     "developerName": "label",
+     "label": "Rate row label",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "cat",
+     "label": "Room type",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "classic",
+       "label": "Classic rooms",
+       "disabled": false
+      },
+      {
+       "developerName": "harbour",
+       "label": "Harbour-view rooms",
+       "disabled": false
+      },
+      {
+       "developerName": "suite",
+       "label": "Suites",
+       "disabled": false
+      },
+      {
+       "developerName": "cottage",
+       "label": "Garden cottage",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "season",
+     "label": "Season",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "low",
+       "label": "Low season",
+       "disabled": false
+      },
+      {
+       "developerName": "shoulder",
+       "label": "Shoulder season",
+       "disabled": false
+      },
+      {
+       "developerName": "peak",
+       "label": "Peak season",
+       "disabled": false
+      },
+      {
+       "developerName": "festive",
+       "label": "Festive season",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "dates",
+     "label": "Season dates",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "nightly",
+     "label": "Nightly rate, room only ($)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "breakfast",
+     "label": "Nightly rate with breakfast ($)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "circle",
+     "label": "Lamplighter Circle rate ($)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "min_stay",
+     "label": "Minimum stay (nights)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "notes",
+     "label": "Notes",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "rates",
+     "label": "Seasonal Rate Card",
+     "description": "",
+     "isPublished": true,
+     "routePath": "rates",
+     "template": "oh_list_rates",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "experiences",
+   "labelPlural": "Harbour Calendar",
+   "labelSingular": "Experience",
+   "description": "Recurring tastings, walks, sails, shared tables, workshops and music in the house calendar",
+   "defaultRouteTemplate": "calendar/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Experience",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "tasting",
+       "label": "Tasting",
+       "disabled": false
+      },
+      {
+       "developerName": "walk",
+       "label": "Guided walk",
+       "disabled": false
+      },
+      {
+       "developerName": "sail",
+       "label": "Sail",
+       "disabled": false
+      },
+      {
+       "developerName": "table",
+       "label": "Shared table",
+       "disabled": false
+      },
+      {
+       "developerName": "workshop",
+       "label": "Workshop",
+       "disabled": false
+      },
+      {
+       "developerName": "music",
+       "label": "Music",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "days",
+     "label": "Days (weekday names, comma separated, or Daily)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "time",
+     "label": "Start time (HH:MM)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "duration",
+     "label": "Duration",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "venue",
+     "label": "Meets at",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "parlour",
+       "label": "The Front Parlour",
+       "disabled": false
+      },
+      {
+       "developerName": "orangery",
+       "label": "The Orangery",
+       "disabled": false
+      },
+      {
+       "developerName": "cellar",
+       "label": "The Chart Cellar",
+       "disabled": false
+      },
+      {
+       "developerName": "terrace",
+       "label": "Harbour Terrace",
+       "disabled": false
+      },
+      {
+       "developerName": "quay",
+       "label": "Meet at the quay",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "price",
+     "label": "Price per guest",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "host",
+     "label": "Host",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "capacity",
+     "label": "Places",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Audience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "public",
+       "label": "Public",
+       "disabled": false
+      },
+      {
+       "developerName": "circle",
+       "label": "Lamplighter Circle",
+       "disabled": false
+      },
+      {
+       "developerName": "partners",
+       "label": "Trade partners",
+       "disabled": false
+      },
+      {
+       "developerName": "staff",
+       "label": "Staff",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Details",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "experiences",
+     "label": "Harbour Calendar",
+     "description": "",
+     "isPublished": true,
+     "routePath": "calendar",
+     "template": "oh_list_experiences",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "places",
+   "labelPlural": "Harbour Walks & Places",
+   "labelSingular": "Place",
+   "description": "The concierge's neighbourhood guide: walks, places to eat, makers, sights and outdoors around the harbour",
+   "defaultRouteTemplate": "neighbourhood/{PrimaryField}",
+   "primaryField": "name",
+   "fields": [
+    {
+     "developerName": "name",
+     "label": "Place",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "walk",
+       "label": "Walk",
+       "disabled": false
+      },
+      {
+       "developerName": "eat",
+       "label": "Eat & drink",
+       "disabled": false
+      },
+      {
+       "developerName": "shop",
+       "label": "Shop & maker",
+       "disabled": false
+      },
+      {
+       "developerName": "sight",
+       "label": "See",
+       "disabled": false
+      },
+      {
+       "developerName": "outdoors",
+       "label": "Outdoors",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "walk_min",
+     "label": "Walk from the house (minutes)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "distance",
+     "label": "Distance",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "address",
+     "label": "Where",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "hours",
+     "label": "Open",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "tip",
+     "label": "Concierge tip",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "About this place",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "places",
+     "label": "Harbour Walks & Places",
+     "description": "",
+     "isPublished": true,
+     "routePath": "neighbourhood",
+     "template": "oh_list_places",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "gatherings",
+   "labelPlural": "Gatherings & Buyouts",
+   "labelSingular": "Gathering Space",
+   "description": "Rooms for small weddings, dinners and retreats, with seated and standing capacities",
+   "defaultRouteTemplate": "gatherings/{PrimaryField}",
+   "primaryField": "name",
+   "fields": [
+    {
+     "developerName": "name",
+     "label": "Space",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "space",
+     "label": "Space key",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "orangery",
+       "label": "The Orangery",
+       "disabled": false
+      },
+      {
+       "developerName": "cellar",
+       "label": "The Chart Cellar",
+       "disabled": false
+      },
+      {
+       "developerName": "library",
+       "label": "The Map Library",
+       "disabled": false
+      },
+      {
+       "developerName": "whole",
+       "label": "Whole house",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "seated",
+     "label": "Seated",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "standing",
+     "label": "Standing",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "best_for",
+     "label": "Best for",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "features",
+     "label": "Included (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "About the space",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "gatherings",
+     "label": "Gatherings & Buyouts",
+     "description": "",
+     "isPublished": true,
+     "routePath": "gatherings",
+     "template": "oh_list_gatherings",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "journal",
+   "labelPlural": "House Journal",
+   "labelSingular": "Journal Entry",
+   "description": "Stories from the house, local guides and seasonal notes",
+   "defaultRouteTemplate": "journal/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "story",
+       "label": "House story",
+       "disabled": false
+      },
+      {
+       "developerName": "guide",
+       "label": "Local guide",
+       "disabled": false
+      },
+      {
+       "developerName": "season",
+       "label": "Seasonal notes",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Published (YYYY-MM-DD)",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "author",
+     "label": "Author",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "read_mins",
+     "label": "Read time (min)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Entry",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "journal",
+     "label": "House Journal",
+     "description": "",
+     "isPublished": true,
+     "routePath": "journal",
+     "template": "oh_list_journal",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "date",
+       "direction": "desc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "offers",
+   "labelPlural": "Circle Offers & Letters",
+   "labelSingular": "Offer",
+   "description": "Lamplighter Circle member offers and letters from the house",
+   "defaultRouteTemplate": "circle/offers/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Offer",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "kind",
+     "label": "Kind",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "stay",
+       "label": "Stay offer",
+       "disabled": false
+      },
+      {
+       "developerName": "season",
+       "label": "Seasonal",
+       "disabled": false
+      },
+      {
+       "developerName": "dining",
+       "label": "Dining",
+       "disabled": false
+      },
+      {
+       "developerName": "experience",
+       "label": "Experience",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "code",
+     "label": "Member code",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "valid",
+     "label": "Valid",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "tier",
+     "label": "From tier",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lamplighter",
+       "label": "Lamplighter",
+       "disabled": false
+      },
+      {
+       "developerName": "harbour",
+       "label": "Harbour",
+       "disabled": false
+      },
+      {
+       "developerName": "founders",
+       "label": "Founders",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Details",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "offers",
+     "label": "Circle Offers & Letters",
+     "description": "",
+     "isPublished": true,
+     "routePath": "circle/offers",
+     "template": "oh_list_offers",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "trade",
+   "labelPlural": "Trade Rate Sheets",
+   "labelSingular": "Trade Sheet",
+   "description": "Travel agent and group planner rate sheets, allotments and familiarisation notes by season",
+   "defaultRouteTemplate": "trade/sheets/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Sheet",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "season",
+     "label": "Season",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "low",
+       "label": "Low season",
+       "disabled": false
+      },
+      {
+       "developerName": "shoulder",
+       "label": "Shoulder season",
+       "disabled": false
+      },
+      {
+       "developerName": "peak",
+       "label": "Peak season",
+       "disabled": false
+      },
+      {
+       "developerName": "festive",
+       "label": "Festive season",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "commission",
+     "label": "Commission",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "allotment",
+     "label": "Allotment",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "release",
+     "label": "Release period",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "valid",
+     "label": "Valid",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Sheet details",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "trade",
+     "label": "Trade Rate Sheets",
+     "description": "",
+     "isPublished": true,
+     "routePath": "trade/sheets",
+     "template": "oh_list_trade",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "housekeeping",
+   "labelPlural": "Housekeeping Board",
+   "labelSingular": "Room Status",
+   "description": "Staff housekeeping board: each guest room with floor, housekeeping status, occupancy and notes",
+   "defaultRouteTemplate": "staff/rooms/{PrimaryField}",
+   "primaryField": "room_no",
+   "fields": [
+    {
+     "developerName": "room_no",
+     "label": "Room number",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "room_name",
+     "label": "Room name",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "floor",
+     "label": "Floor",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "hk",
+     "label": "Housekeeping",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "clean",
+       "label": "Clean & inspected",
+       "disabled": false
+      },
+      {
+       "developerName": "dirty",
+       "label": "Departure, to clean",
+       "disabled": false
+      },
+      {
+       "developerName": "stayover",
+       "label": "Stayover",
+       "disabled": false
+      },
+      {
+       "developerName": "inspect",
+       "label": "Awaiting inspection",
+       "disabled": false
+      },
+      {
+       "developerName": "ooo",
+       "label": "Out of order",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "occ",
+     "label": "Occupancy",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "vacant",
+       "label": "Vacant",
+       "disabled": false
+      },
+      {
+       "developerName": "occupied",
+       "label": "Occupied",
+       "disabled": false
+      },
+      {
+       "developerName": "arrival",
+       "label": "Arrival today",
+       "disabled": false
+      },
+      {
+       "developerName": "departure",
+       "label": "Departure today",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "attendant",
+     "label": "Room attendant",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "note",
+     "label": "Note",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "housekeeping",
+     "label": "Housekeeping Board",
+     "description": "",
+     "isPublished": true,
+     "routePath": "staff/rooms",
+     "template": "oh_list_housekeeping",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  }
+ ]
+}

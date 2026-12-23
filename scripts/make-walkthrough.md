@@ -95,6 +95,7 @@ fields), and link the raytha.com copy from the example's README.
 | Wrenmoor Animal Hospital | [walkthrough.json](../vet-clinic-wrenmoor/walkthrough.json) | [use case page](https://raytha.com/use-cases/wrenmoor-animal-hospital-veterinary-clinic-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/rGtJvVdBk0iTMQjjZsjV-w_wrenmoor_animal_hospital_veterinary_clinic_website_walkthrough.mp4) |
 | The Brindleport Signal | [walkthrough.json](../city-guide-brindleport-signal/walkthrough.json) | [use case page](https://raytha.com/use-cases/brindleport-signal-local-city-guide-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/5SwdfwJMFU2tigKuCpSoxA_brindleport_signal_local_city_guide_website_walkthrough.mp4) |
 | Pellmarrow Plumbing & Drain | [walkthrough.json](../plumbers-pellmarrow/walkthrough.json) | [use case page](https://raytha.com/use-cases/pellmarrow-plumbing-drain-plumbers-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/V-dq6-DaEUWyJB33hV5yMQ_pellmarrow_plumbing_drain_plumbers_website_walkthrough.mp4) |
+| Orrelwick House | [walkthrough.json](../boutique-hotel-orrelwick/walkthrough.json) | [use case page](https://raytha.com/use-cases/orrelwick-house-boutique-hotel-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/AOU9jWUmy0ynXdB_aqm5vw_orrelwick_house_boutique_hotel_website_walkthrough.mp4) |
 
 ## Shot list
 

@@ -1,0 +1,12 @@
+{"room_no": "1", "room_name": "The Net Loft", "floor": "Attic", "hk": "clean", "occ": "arrival", "attendant": "Petra Linde", "note": "Wood laid for the stove", "sort_order": 1}
+{"room_no": "2", "room_name": "Cellar Door Room", "floor": "Ground", "hk": "stayover", "occ": "occupied", "attendant": "Petra Linde", "note": "Extra towels requested", "sort_order": 2}
+{"room_no": "4", "room_name": "Harbourmaster Suite", "floor": "Second", "hk": "dirty", "occ": "departure", "attendant": "Sam Oyelaran", "note": "Sofa bed made up; strip fully", "sort_order": 3}
+{"room_no": "5", "room_name": "Chart Room Suite", "floor": "Second", "hk": "inspect", "occ": "vacant", "attendant": "Sam Oyelaran", "note": "", "sort_order": 4}
+{"room_no": "6", "room_name": "Lantern Room", "floor": "Second", "hk": "clean", "occ": "arrival", "attendant": "Maeve Tarrow", "note": "Anniversary card on desk", "sort_order": 5}
+{"room_no": "7", "room_name": "Sailmaker Room", "floor": "Second", "hk": "stayover", "occ": "occupied", "attendant": "Maeve Tarrow", "note": "Do not disturb until 11", "sort_order": 6}
+{"room_no": "8", "room_name": "Ropewalk Room", "floor": "Second", "hk": "clean", "occ": "vacant", "attendant": "Maeve Tarrow", "note": "Twins joined as a king", "sort_order": 7}
+{"room_no": "9", "room_name": "Quayside Room", "floor": "First", "hk": "dirty", "occ": "departure", "attendant": "Petra Linde", "note": "", "sort_order": 8}
+{"room_no": "10", "room_name": "Chandler Room", "floor": "First", "hk": "clean", "occ": "arrival", "attendant": "Sam Oyelaran", "note": "Feather-free pillows", "sort_order": 9}
+{"room_no": "11", "room_name": "Bosun Room", "floor": "First", "hk": "ooo", "occ": "vacant", "attendant": "Maeve Tarrow", "note": "Bath mixer being replaced; back tomorrow", "sort_order": 10}
+{"room_no": "12", "room_name": "Pilot Room", "floor": "First", "hk": "inspect", "occ": "vacant", "attendant": "Petra Linde", "note": "", "sort_order": 11}
+{"room_no": "C1", "room_name": "Garden Cottage", "floor": "Garden", "hk": "clean", "occ": "arrival", "attendant": "Sam Oyelaran", "note": "Cot in sitting room", "sort_order": 12}

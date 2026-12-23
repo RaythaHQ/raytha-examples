@@ -1,0 +1,34 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Rooms",
+   "link": "/rooms"
+  },
+  {
+   "label": "Rates",
+   "link": "/rates"
+  },
+  {
+   "label": "Harbour Calendar",
+   "link": "/calendar"
+  },
+  {
+   "label": "Neighbourhood",
+   "link": "/neighbourhood"
+  },
+  {
+   "label": "Gatherings",
+   "link": "/gatherings"
+  },
+  {
+   "label": "Journal",
+   "link": "/journal"
+  },
+  {
+   "label": "The House",
+   "link": "/the-house"
+  }
+ ]
+}

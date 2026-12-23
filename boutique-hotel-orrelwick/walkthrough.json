@@ -1,0 +1,162 @@
+{
+  "slug": "orrelwick-house-boutique-hotel-website",
+  "name": "Orrelwick House",
+  "base": "http://localhost:5200",
+  "viewport": [
+    1440,
+    810
+  ],
+  "output": [
+    1920,
+    1080
+  ],
+  "colorScheme": "light",
+  "login": {
+    "path": "/account/login",
+    "emailEnv": "SITE_USER_EMAIL",
+    "passwordEnv": "SITE_USER_PASSWORD"
+  },
+  "title": {
+    "kicker": "Raytha use case",
+    "heading": "Orrelwick House",
+    "subheading": "A self-hosted .NET CMS boutique hotel website: house cutaway, brass-key rooms, seasonal rate card, Harbour Calendar, and members-only Lamplighter Circle, Trade Partner, and staff areas.",
+    "hold": 1.4
+  },
+  "end": {
+    "heading": "Built with Raytha",
+    "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.",
+    "url": "raytha.com/use-cases/orrelwick-house-boutique-hotel-website",
+    "hold": 2.2
+  },
+  "scenes": [
+    {
+      "url": "/",
+      "caption": "Home: a cutaway of the harbour house with every room in its place, and today's tide and light",
+      "actions": [
+        {
+          "hold": 1.6,
+          "poster": true
+        },
+        {
+          "scroll": 880,
+          "dur": 1.4
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/rooms?c=suite",
+      "caption": "Rooms filtered server-side to suites, shown as brass key fobs",
+      "actions": [
+        {
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "url": "/rooms/harbourmaster-suite",
+      "caption": "Harbourmaster Suite with a floor locator and seasonal rates",
+      "actions": [
+        {
+          "hold": 1.2
+        },
+        {
+          "scroll": 450,
+          "dur": 1
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/rates",
+      "caption": "Published seasonal rate card with Lamplighter Circle rates",
+      "actions": [
+        {
+          "hold": 1.4
+        },
+        {
+          "scroll": 420,
+          "dur": 1
+        },
+        {
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "url": "/calendar",
+      "caption": "The Harbour Calendar: tastings, tide walks and sails laid out by day",
+      "actions": [
+        {
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "url": "/circle",
+      "caption": "Signed out, the Lamplighter Circle stays on the server",
+      "actions": [
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/circle",
+      "signin": true,
+      "caption": "Signed in as a Circle member: offers, letters and member rates",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 520,
+          "dur": 1
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/staff",
+      "caption": "Staff-only Housekeeping Board: room status, occupancy and attendants",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 420,
+          "dur": 0.9
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/",
+      "phone": true,
+      "phoneCaption": {
+        "kicker": "Responsive",
+        "text": "The same boutique hotel site on a phone"
+      },
+      "actions": [
+        {
+          "hold": 0.5
+        },
+        {
+          "scroll": 1400,
+          "dur": 2
+        },
+        {
+          "hold": 0.4
+        }
+      ]
+    }
+  ]
+}
