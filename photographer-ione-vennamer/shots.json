@@ -1,0 +1,119 @@
+[
+ {
+  "name": "01-home-hero.png",
+  "path": "/"
+ },
+ {
+  "name": "02-home-full.png",
+  "path": "/",
+  "full_page": true
+ },
+ {
+  "name": "03-home-series.png",
+  "path": "/",
+  "selector": ".spreads"
+ },
+ {
+  "name": "04-series.png",
+  "path": "/series"
+ },
+ {
+  "name": "05-series-detail.png",
+  "path": "/series/open-ground"
+ },
+ {
+  "name": "06-series-sequence.png",
+  "path": "/series/the-water-line",
+  "selector": ".sequence"
+ },
+ {
+  "name": "07-photographs.png",
+  "path": "/photographs"
+ },
+ {
+  "name": "08-photographs-golden.png",
+  "path": "/photographs?light=golden"
+ },
+ {
+  "name": "09-photograph-detail.png",
+  "path": "/photographs/ember-on-the-dunes"
+ },
+ {
+  "name": "10-commissions.png",
+  "path": "/commissions"
+ },
+ {
+  "name": "11-exhibitions.png",
+  "path": "/exhibitions"
+ },
+ {
+  "name": "12-notes.png",
+  "path": "/notes"
+ },
+ {
+  "name": "13-about.png",
+  "path": "/about"
+ },
+ {
+  "name": "14-proofing-locked.png",
+  "path": "/proofing"
+ },
+ {
+  "name": "15-proofing.png",
+  "path": "/proofing",
+  "login": true,
+  "who": "client_marlow"
+ },
+ {
+  "name": "16-proof-gallery.png",
+  "path": "/proofing/galleries/marlow-house-autumn-session",
+  "login": true,
+  "who": "client_marlow"
+ },
+ {
+  "name": "17-studio.png",
+  "path": "/studio",
+  "login": true,
+  "who": "studio_team"
+ },
+ {
+  "name": "18-search.png",
+  "path": "/search?q=light"
+ },
+ {
+  "name": "19-login.png",
+  "path": "/account/login"
+ },
+ {
+  "name": "20-mobile-home.png",
+  "path": "/",
+  "device": "mobile"
+ },
+ {
+  "name": "21-mobile-photographs.png",
+  "path": "/photographs",
+  "device": "mobile"
+ },
+ {
+  "name": "22-mobile-proofing.png",
+  "path": "/proofing/galleries/tidewell-coastal-feature",
+  "device": "mobile",
+  "login": true,
+  "who": "client_tidewell"
+ },
+ {
+  "name": "23-home-contact.png",
+  "path": "/",
+  "selector": ".contactsec"
+ },
+ {
+  "name": "24-note-detail.png",
+  "path": "/notes/leaving-room-at-the-edge"
+ },
+ {
+  "name": "25-proof-detail.png",
+  "path": "/proofing/frames/marlow-proof-01",
+  "login": true,
+  "who": "client_marlow"
+ }
+]

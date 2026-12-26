@@ -1,0 +1,156 @@
+{
+  "slug": "ione-vennamer-photographer-portfolio-website",
+  "name": "Ione Vennamer",
+  "base": "http://localhost:5441",
+  "viewport": [
+    1440,
+    810
+  ],
+  "output": [
+    1920,
+    1080
+  ],
+  "colorScheme": "light",
+  "login": {
+    "path": "/account/login",
+    "emailEnv": "SITE_USER_EMAIL",
+    "passwordEnv": "SITE_USER_PASSWORD"
+  },
+  "title": {
+    "kicker": "Raytha use case",
+    "heading": "Ione Vennamer",
+    "subheading": "A self-hosted CMS photographer portfolio website: a folding-book home page, photographic series, and private client proofing galleries.",
+    "hold": 1.4
+  },
+  "end": {
+    "heading": "Built with Raytha",
+    "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.",
+    "url": "raytha.com/use-cases/ione-vennamer-photographer-portfolio-website",
+    "hold": 2.2
+  },
+  "scenes": [
+    {
+      "url": "/",
+      "caption": "Home: six photographic series arranged as a folding book",
+      "actions": [
+        {
+          "hold": 1.6,
+          "poster": true
+        },
+        {
+          "scroll": 850,
+          "dur": 1.4
+        },
+        {
+          "hold": 1.2
+        }
+      ]
+    },
+    {
+      "url": "/series/the-water-line",
+      "caption": "Each series presents its photographs in a deliberate sequence",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 650,
+          "dur": 1.2
+        },
+        {
+          "hold": 0.8
+        }
+      ]
+    },
+    {
+      "url": "/photographs?light=golden",
+      "caption": "The contact sheet filters photographs by series and quality of light",
+      "actions": [
+        {
+          "hold": 1.4
+        },
+        {
+          "scroll": 350,
+          "dur": 1
+        }
+      ]
+    },
+    {
+      "url": "/photographs/ember-on-the-dunes",
+      "caption": "A single-frame view with series details and image credits",
+      "actions": [
+        {
+          "hold": 1.6
+        }
+      ]
+    },
+    {
+      "url": "/commissions",
+      "caption": "Commission information and the steps from brief to delivery",
+      "actions": [
+        {
+          "hold": 1.3
+        }
+      ]
+    },
+    {
+      "url": "/proofing",
+      "caption": "Signed out, client proofing galleries remain private",
+      "actions": [
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/proofing/galleries/marlow-house-autumn-session",
+      "signin": true,
+      "caption": "Signed in, clients review watermarked proofs and studio notes",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 480,
+          "dur": 1.1
+        },
+        {
+          "hold": 1.1
+        }
+      ]
+    },
+    {
+      "url": "/studio",
+      "caption": "The studio team tracks shoots, editing and delivery",
+      "actions": [
+        {
+          "hold": 1.3
+        },
+        {
+          "scroll": 250,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "url": "/",
+      "phone": true,
+      "phoneCaption": {
+        "kicker": "Responsive",
+        "text": "The same photographer portfolio on a phone"
+      },
+      "actions": [
+        {
+          "hold": 0.5
+        },
+        {
+          "scroll": 1400,
+          "dur": 2
+        },
+        {
+          "hold": 0.4
+        }
+      ]
+    }
+  ]
+}

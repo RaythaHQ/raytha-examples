@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Ione Vennamer",
+  "routePath": "home",
+  "template": "iv_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "About",
+  "routePath": "about",
+  "template": "iv_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "Client Proofing",
+  "routePath": "proofing",
+  "template": "iv_proofing",
+  "sections": "pages/proofing.json"
+ },
+ {
+  "title": "Studio",
+  "routePath": "studio",
+  "template": "iv_studio",
+  "sections": "pages/studio.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "iv_search",
+  "sections": "pages/search.json"
+ },
+ {
+  "title": "Image Credits",
+  "routePath": "credits",
+  "template": "iv_credits",
+  "sections": "pages/credits.json"
+ }
+]

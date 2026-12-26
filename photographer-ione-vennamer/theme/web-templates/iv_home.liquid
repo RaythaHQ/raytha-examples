@@ -1,0 +1,41 @@
+{%- assign HS = get_content_items(ContentType="series", OrderBy="sort_order asc", PageSize=200) -%}{%- assign HP = get_content_items(ContentType="photographs", OrderBy="sort_order asc", PageSize=200) -%}{%- assign HE = get_content_items(ContentType="exhibitions", OrderBy="sort_order asc", PageSize=200) -%}{%- assign HN = get_content_items(ContentType="notes", OrderBy="date desc", PageSize=3) -%}<section class="hero"><div class="w">
+<div class="herohead"><div><p class="mono eyebrow"><span class="dot"></span> Ione Vennamer — photography</p>
+<h1>The world,<br><em>folded</em> into light.</h1></div>
+<div class="heroaside"><p>Landscapes, buildings and small quiet things, photographed for the way light changes them.</p><a class="btn butter" href="{{ PathBase }}/series">Open the series <span aria-hidden="true">↗</span></a></div></div>
+<div class="foldbook" aria-label="Six photographic series">
+{% for s in HS.Items %}<a class="leaf" href="{{ PathBase }}/{{ s.RoutePath }}"><span class="leafimg"><img class="" src="{{ s.PublishedContent.cover.Value | attachment_redirect_url }}" alt="{{ s.PrimaryField }}" ></span><span class="leafshade"></span><span class="leafno mono">0{{ forloop.index }}</span><span class="leafcap"><span>{{ s.PrimaryField }}</span><span aria-hidden="true">↗</span></span></a>{% endfor %}
+</div>
+<div class="herobottom mono"><span>Six series · Thirty-six frames</span><span>Scroll to unfold the portfolio ↓</span><span>Available for commissions</span></div>
+</div></section>
+<section class="lightbar"><div class="w"><p class="mono">Browse by light</p><div class="lights"><a class="light light-dawn" href="{{ PathBase }}/photographs?light=dawn"><span class="swatch"></span><span>Dawn & mist</span><span aria-hidden="true">↗</span></a><a class="light light-daylight" href="{{ PathBase }}/photographs?light=daylight"><span class="swatch"></span><span>Daylight</span><span aria-hidden="true">↗</span></a><a class="light light-golden" href="{{ PathBase }}/photographs?light=golden"><span class="swatch"></span><span>Golden hour</span><span aria-hidden="true">↗</span></a><a class="light light-blue" href="{{ PathBase }}/photographs?light=blue"><span class="swatch"></span><span>Blue hour</span><span aria-hidden="true">↗</span></a><a class="light light-night" href="{{ PathBase }}/photographs?light=night"><span class="swatch"></span><span>Night</span><span aria-hidden="true">↗</span></a></div></div></section>
+
+<section class="sec"><div class="w"><div class="sh"><span class="mono num">01</span><h2>Selected series</h2><a class="more" href="{{ PathBase }}/series">All six series <span aria-hidden="true">↗</span></a></div>
+<div class="spreads">{% for s in HS.Items limit: 3 %}
+<article class="spread">
+<a class="spreadmain" href="{{ PathBase }}/{{ s.RoutePath }}"><img class="" src="{{ s.PublishedContent.cover.Value | attachment_redirect_url }}" alt="{{ s.PrimaryField }}" loading="lazy" ></a>
+<div class="spreadtext"><p class="mono">Series 0{{ forloop.index }} / {{ s.PublishedContent.year }}</p>
+<h3><a href="{{ PathBase }}/{{ s.RoutePath }}">{{ s.PrimaryField }}</a></h3>
+<p>{{ s.PublishedContent.summary }}</p>
+{%- capture hskey -%}{{ s.PublishedContent.key }}{%- endcapture -%}
+<div class="spreadthumbs">{%- assign tc = 0 -%}{% for p in HP.Items %}{%- capture hpkey -%}{{ p.PublishedContent.series }}{%- endcapture -%}{% if hpkey == hskey and tc < 3 and forloop.index > 6 %}{%- assign tc = tc | plus: 1 -%}<a href="{{ PathBase }}/{{ p.RoutePath }}"><img class="" src="{{ p.PublishedContent.image.Value | attachment_redirect_url }}" alt="{{ p.PrimaryField }}" loading="lazy" ></a>{% endif %}{% endfor %}</div>
+<a class="more" href="{{ PathBase }}/{{ s.RoutePath }}">Read the series ↗</a></div>
+</article>{% endfor %}</div></div></section>
+
+<section class="sec contactsec"><div class="w"><div class="sh"><span class="mono num">02</span><h2>From the contact sheet</h2><a class="more" href="{{ PathBase }}/photographs">Every photograph <span aria-hidden="true">↗</span></a></div>
+<p class="sectionintro">A closer look at the archive. Each frame opens into a single-image view with its series, light and original image credit.</p>
+<div class="contact compact">{% for p in HP.Items offset: 18 limit: 8 %}<figure class="slide "><a class="slideimg" href="{{ PathBase }}/{{ p.RoutePath }}"><img class="" src="{{ p.PublishedContent.image.Value | attachment_redirect_url }}" alt="{{ p.PrimaryField }}" loading="lazy" ></a><figcaption><span class="mono">{{ p.PublishedContent.frame }}</span><a href="{{ PathBase }}/{{ p.RoutePath }}">{{ p.PrimaryField }}</a><span class="slidelight">{%- capture lv1 -%}{{ p.PublishedContent.light }}{%- endcapture -%}{% case lv1 %}{% when "dawn" %}Dawn & mist{% when "daylight" %}Daylight{% when "golden" %}Golden hour{% when "blue" %}Blue hour{% when "night" %}Night{% else %}{{ lv1 }}{% endcase %}</span></figcaption></figure>{% endfor %}</div>
+</div></section>
+
+<section class="manifesto"><div class="w manifestogrid"><p class="mono">03 / Behind the camera</p><div><h2>I make pictures slowly, and arrange them so that one <em>leads quietly</em> to the next.</h2><div class="manifestobottom"><p>I'm Ione Vennamer, a photographer working with publishers, cultural spaces and people who care about the places they inhabit.</p><a class="more" href="{{ PathBase }}/about">About my practice ↗</a></div></div></div></section>
+
+<section class="sec"><div class="w twocol">
+<div><div class="sh"><span class="mono num">04</span><h2>Exhibitions</h2><a class="more" href="{{ PathBase }}/exhibitions">All exhibitions <span aria-hidden="true">↗</span></a></div>
+<div class="exlist">{% for e in HE.Items limit: 3 %}<a class="exrow" href="{{ PathBase }}/{{ e.RoutePath }}"><span class="mono">{{ e.PublishedContent.date_label }}</span><h3>{{ e.PrimaryField }}</h3><span>{{ e.PublishedContent.venue }}, {{ e.PublishedContent.city }}</span></a>{% endfor %}</div></div>
+<div><div class="sh"><span class="mono num">05</span><h2>Field notes</h2><a class="more" href="{{ PathBase }}/notes">All notes <span aria-hidden="true">↗</span></a></div>
+<div class="notelist">{% for n in HN.Items %}<a class="noterow" href="{{ PathBase }}/{{ n.RoutePath }}"><span class="mono">{{ n.PublishedContent.read_mins }} min read</span><h3>{{ n.PrimaryField }}</h3><p>{{ n.PublishedContent.summary }}</p></a>{% endfor %}</div></div>
+</div></section>
+
+<section class="w"><div class="dual">
+<div class="duala"><p class="mono">Commissions</p><h2>Have a place or a story in mind?</h2><p>Editorial stories, architecture, hospitality and still life, from the first conversation to the finished files.</p><a class="btn dark" href="{{ PathBase }}/commissions">Working together ↗</a></div>
+<div class="dualb"><p class="mono">For clients</p><h2>Your private proofing room.</h2><p>Review watermarked proofs, see the current selection and read the studio's notes for your session.</p><a class="btn outline" href="{{ PathBase }}/proofing">Enter client proofing ↗</a></div>
+</div></section><div class="spacer"></div>

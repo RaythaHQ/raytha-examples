@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Series",
+   "link": "/series"
+  },
+  {
+   "label": "Photographs",
+   "link": "/photographs"
+  },
+  {
+   "label": "Commissions",
+   "link": "/commissions"
+  },
+  {
+   "label": "Exhibitions",
+   "link": "/exhibitions"
+  },
+  {
+   "label": "Field Notes",
+   "link": "/notes"
+  },
+  {
+   "label": "About",
+   "link": "/about"
+  }
+ ]
+}

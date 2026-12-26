@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Client proofing",
+   "link": "/proofing"
+  },
+  {
+   "label": "Studio team",
+   "link": "/studio"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  },
+  {
+   "label": "Image credits",
+   "link": "/credits"
+  }
+ ]
+}

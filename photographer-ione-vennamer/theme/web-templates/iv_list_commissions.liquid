@@ -1,0 +1,11 @@
+<section class="phead"><div class="w"><div class="pheadtop"><a href="{{ PathBase }}/">Index</a><span>/</span><span>Commissions</span></div><div class="pheadgrid"><h1>Made together, <em>from the first light.</em></h1><div class="pheadside"><p>I work with editors, architects, cultural organisations and independent makers. Each commission below is a starting point; the final scope is agreed in writing.</p></div></div></div></section>
+<section class="sec tight"><div class="w"><div class="commissions">{% for c in Target.Items %}<article class="commission">
+<span class="commissionno">0{{ forloop.index }}</span><div class="commissionmain"><h2><a href="{{ PathBase }}/{{ c.RoutePath }}">{{ c.PrimaryField }}</a></h2><p>{{ c.PublishedContent.summary }}</p><a class="more" href="{{ PathBase }}/{{ c.RoutePath }}">Commission details ↗</a></div>
+<div class="commissionfacts"><dl class="specs"><dt>Time</dt><dd>{{ c.PublishedContent.duration }}</dd><dt>Fee</dt><dd>{{ c.PublishedContent.starting_fee }}</dd></dl></div>
+<div>{%- capture ln9 -%}{{ c.PublishedContent.deliverables }}{%- endcapture -%}{%- assign ln9s = ln9 | newline_to_br | split: "<br />" -%}<ul class="ticks">{% for li in ln9s %}{%- assign lit = li | strip_html | strip -%}{% if lit != "" %}<li>{{ lit }}</li>{% endif %}{% endfor %}</ul></div></article>{% endfor %}</div></div></section>
+<section class="sec process"><div class="w"><div class="sh"><span class="mono num">↳</span><h2>How a commission unfolds</h2></div><ol class="steps">
+<li><span class="mono">01</span><h3>Conversation</h3><p>We discuss the story, location, timing and intended use, then agree on a written brief.</p></li>
+<li><span class="mono">02</span><h3>Photographs</h3><p>I plan around the available light and photograph the agreed subjects.</p></li>
+<li><span class="mono">03</span><h3>Private proofs</h3><p>You receive access to a private gallery and reply with the frame numbers you prefer.</p></li>
+<li><span class="mono">04</span><h3>Finished files</h3><p>Selected photographs are finished and delivered in the sizes and formats we agreed.</p></li>
+</ol><p class="contactline">To discuss a commission, write to <a href="mailto:studio@vennamer.example">studio@vennamer.example</a>.</p></div></section>

@@ -1,0 +1,38 @@
+{
+ "name": "Ione Vennamer",
+ "theme": "vennamer",
+ "types": [
+  "series",
+  "photographs",
+  "commissions",
+  "exhibitions",
+  "notes",
+  "galleries",
+  "proofs",
+  "production"
+ ],
+ "detailTemplates": {
+  "series": "iv_detail_series",
+  "photographs": "iv_detail_photographs",
+  "commissions": "iv_detail_commissions",
+  "exhibitions": "iv_detail_exhibitions",
+  "notes": "iv_detail_notes",
+  "galleries": "iv_detail_galleries",
+  "proofs": "iv_detail_proofs",
+  "production": "iv_detail_production"
+ },
+ "groups": [
+  {
+   "developerName": "client_marlow",
+   "label": "Client: Marlow House"
+  },
+  {
+   "developerName": "client_tidewell",
+   "label": "Client: Tidewell Review"
+  },
+  {
+   "developerName": "studio_team",
+   "label": "Studio Team"
+  }
+ ]
+}
