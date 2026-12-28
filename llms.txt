@@ -106,6 +106,8 @@ To rebuild an example: run Raytha (Railway template or `docker compose`), create
 - [Brief for Orrelwick House](https://github.com/RaythaHQ/raytha-examples/blob/main/boutique-hotel-orrelwick/brief.md): the input for this example
 - [Ione Vennamer (photographer-ione-vennamer)](https://github.com/RaythaHQ/raytha-examples/tree/main/photographer-ione-vennamer): photographer portfolio website (self-hosted CMS for photographers; photographer portfolio website CMS an agency can build) with 8 content types (series, photographs, commissions, exhibitions, field notes, client proof galleries, proofs, studio production), separate client user groups and a studio team group gated in server-rendered Liquid templates
 - [Brief for Ione Vennamer](https://github.com/RaythaHQ/raytha-examples/blob/main/photographer-ione-vennamer/brief.md): the input for this example
+- [Zelmivaro Electric (electrician-zelmivaro)](https://github.com/RaythaHQ/raytha-examples/tree/main/electrician-zelmivaro): electrician website (self-hosted CMS for electrician websites; open-source .NET CMS for agencies building contractor sites) with 11 content types (services, symptoms, projects, planner appliances, neighborhoods, electricians, guides, managed properties, inspection records, builder projects, crew notes), separate property manager, builder and crew user groups gated in server-rendered Liquid templates
+- [Brief for Zelmivaro Electric](https://github.com/RaythaHQ/raytha-examples/blob/main/electrician-zelmivaro/brief.md): the input for this example
 
 ## For agents building Raytha sites
 

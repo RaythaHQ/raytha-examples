@@ -1,0 +1,22 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Property managers",
+   "link": "/portal"
+  },
+  {
+   "label": "General contractors",
+   "link": "/builders"
+  },
+  {
+   "label": "Crew room",
+   "link": "/crew"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

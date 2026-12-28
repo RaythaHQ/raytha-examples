@@ -1,0 +1,169 @@
+{
+  "slug": "zelmivaro-electric-electrician-website",
+  "name": "Zelmivaro Electric",
+  "base": "http://localhost:5442",
+  "viewport": [
+    1440,
+    810
+  ],
+  "output": [
+    1920,
+    1080
+  ],
+  "colorScheme": "light",
+  "login": {
+    "path": "/account/login",
+    "emailEnv": "SITE_USER_EMAIL",
+    "passwordEnv": "SITE_USER_PASSWORD"
+  },
+  "title": {
+    "kicker": "Raytha use case",
+    "heading": "Zelmivaro Electric",
+    "subheading": "A self-hosted CMS for electrician websites: services, a capacity planner, and private portals for property managers and builders.",
+    "hold": 1.4
+  },
+  "end": {
+    "heading": "Built with Raytha",
+    "subheading": "Open-source .NET CMS. Get the brief, screenshots and a one-command rebuild kit.",
+    "url": "raytha.com/use-cases/zelmivaro-electric-electrician-website",
+    "hold": 2.2
+  },
+  "scenes": [
+    {
+      "url": "/",
+      "caption": "Home: an illustrated neighborhood with switches for four scenes",
+      "actions": [
+        {
+          "hold": 1.5,
+          "poster": true
+        },
+        {
+          "scroll": 300,
+          "dur": 1
+        },
+        {
+          "click": "label[for=scene-night]",
+          "navigates": false,
+          "waitMs": 900
+        },
+        {
+          "scroll": 0,
+          "dur": 0.8
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/services",
+      "caption": "Eight electrical services, filtered by the kind of work",
+      "actions": [
+        {
+          "scroll": 480,
+          "dur": 1
+        },
+        {
+          "hold": 1.4
+        }
+      ]
+    },
+    {
+      "url": "/symptoms/a-breaker-that-keeps-tripping",
+      "caption": "Common symptoms with safe first steps and a related service",
+      "actions": [
+        {
+          "hold": 1.2
+        },
+        {
+          "scroll": 450,
+          "dur": 1.1
+        }
+      ]
+    },
+    {
+      "url": "/planner?panel=100&ev=1&induction=1",
+      "caption": "The capacity planner calculates an illustrative demand on the server",
+      "actions": [
+        {
+          "scroll": 480,
+          "dur": 1.1
+        },
+        {
+          "hold": 1.8
+        }
+      ]
+    },
+    {
+      "url": "/projects",
+      "caption": "Completed projects with before and after illustrations",
+      "actions": [
+        {
+          "scroll": 470,
+          "dur": 1
+        },
+        {
+          "click": ".project:first-child .cmpswitch label:first-child",
+          "navigates": false
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/portal",
+      "signin": true,
+      "caption": "Property managers see their buildings and inspection records",
+      "actions": [
+        {
+          "hold": 1.2
+        },
+        {
+          "scroll": 480,
+          "dur": 1.1
+        },
+        {
+          "hold": 0.8
+        }
+      ]
+    },
+    {
+      "url": "/builders",
+      "signin": true,
+      "caption": "General contractors follow construction phases and inspections",
+      "actions": [
+        {
+          "hold": 1
+        },
+        {
+          "scroll": 300,
+          "dur": 1
+        },
+        {
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "url": "/",
+      "phone": true,
+      "phoneCaption": {
+        "kicker": "Responsive",
+        "text": "The same electrician website on a phone"
+      },
+      "actions": [
+        {
+          "hold": 0.5
+        },
+        {
+          "scroll": 1400,
+          "dur": 2
+        },
+        {
+          "hold": 0.4
+        }
+      ]
+    }
+  ]
+}

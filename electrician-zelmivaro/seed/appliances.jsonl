@@ -1,0 +1,7 @@
+{"title": "Electric car charger", "key": "ev", "watts": 7200, "service": "ev", "summary": "A typical Level 2 charger. Lower charging settings can reduce demand.", "sort_order": 1}
+{"title": "Induction range", "key": "induction", "watts": 8000, "service": "induction", "summary": "An estimate that allows for the fact that not every burner runs at full power together.", "sort_order": 2}
+{"title": "Heat pump", "key": "heatpump", "watts": 5000, "service": "induction", "summary": "Central heating and cooling heat pump. Cold-climate backup heat can add demand.", "sort_order": 3}
+{"title": "Heat pump water heater", "key": "water", "watts": 1500, "service": "induction", "summary": "A heat pump water heater in normal operation.", "sort_order": 4}
+{"title": "Electric clothes dryer", "key": "dryer", "watts": 5000, "service": "panel", "summary": "A standard electric dryer circuit.", "sort_order": 5}
+{"title": "Workshop equipment", "key": "workshop", "watts": 3000, "service": "surge", "summary": "Tools or a small kiln used one at a time.", "sort_order": 6}
+{"title": "Hot tub", "key": "hot", "watts": 6000, "service": "panel", "summary": "An outdoor hot tub with heater and pump.", "sort_order": 7}

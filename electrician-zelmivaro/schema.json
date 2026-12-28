@@ -1,0 +1,1602 @@
+{
+ "schemaVersion": 1,
+ "contentTypes": [
+  {
+   "developerName": "services",
+   "labelPlural": "Services",
+   "labelSingular": "Service",
+   "description": "Electrical services offered to homes and small businesses",
+   "defaultRouteTemplate": "services/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "key",
+     "label": "Service key",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "panel",
+       "label": "Panel upgrades",
+       "disabled": false
+      },
+      {
+       "developerName": "ev",
+       "label": "EV charging",
+       "disabled": false
+      },
+      {
+       "developerName": "induction",
+       "label": "Induction & heat pumps",
+       "disabled": false
+      },
+      {
+       "developerName": "battery",
+       "label": "Battery backup",
+       "disabled": false
+      },
+      {
+       "developerName": "rewire",
+       "label": "Rewiring",
+       "disabled": false
+      },
+      {
+       "developerName": "repair",
+       "label": "Fault finding",
+       "disabled": false
+      },
+      {
+       "developerName": "lighting",
+       "label": "Lighting design",
+       "disabled": false
+      },
+      {
+       "developerName": "surge",
+       "label": "Surge protection",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "category",
+     "label": "Category",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "upgrade",
+       "label": "Go electric",
+       "disabled": false
+      },
+      {
+       "developerName": "repair",
+       "label": "Repair & rewire",
+       "disabled": false
+      },
+      {
+       "developerName": "light",
+       "label": "Lighting & protection",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "duration",
+     "label": "Typical duration",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "power_off",
+     "label": "Power interruption",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "includes",
+     "label": "What is included (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "services",
+     "label": "Services",
+     "description": "",
+     "isPublished": true,
+     "routePath": "services",
+     "template": "zv_list_services",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "symptoms",
+   "labelPlural": "Symptoms",
+   "labelSingular": "Symptom",
+   "description": "Common electrical symptoms and safe first steps",
+   "defaultRouteTemplate": "symptoms/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "urgency",
+     "label": "Urgency",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "urgent",
+       "label": "Stop and call",
+       "disabled": false
+      },
+      {
+       "developerName": "soon",
+       "label": "Arrange a visit",
+       "disabled": false
+      },
+      {
+       "developerName": "plan",
+       "label": "Plan an upgrade",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "service",
+     "label": "Related service",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "panel",
+       "label": "Panel upgrades",
+       "disabled": false
+      },
+      {
+       "developerName": "ev",
+       "label": "EV charging",
+       "disabled": false
+      },
+      {
+       "developerName": "induction",
+       "label": "Induction & heat pumps",
+       "disabled": false
+      },
+      {
+       "developerName": "battery",
+       "label": "Battery backup",
+       "disabled": false
+      },
+      {
+       "developerName": "rewire",
+       "label": "Rewiring",
+       "disabled": false
+      },
+      {
+       "developerName": "repair",
+       "label": "Fault finding",
+       "disabled": false
+      },
+      {
+       "developerName": "lighting",
+       "label": "Lighting design",
+       "disabled": false
+      },
+      {
+       "developerName": "surge",
+       "label": "Surge protection",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "steps",
+     "label": "Safe first steps (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "symptoms",
+     "label": "Symptoms",
+     "description": "",
+     "isPublished": true,
+     "routePath": "symptoms",
+     "template": "zv_list_symptoms",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "projects",
+   "labelPlural": "Projects",
+   "labelSingular": "Project",
+   "description": "Completed projects with before and after descriptions",
+   "defaultRouteTemplate": "projects/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "service",
+     "label": "Main service",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "panel",
+       "label": "Panel upgrades",
+       "disabled": false
+      },
+      {
+       "developerName": "ev",
+       "label": "EV charging",
+       "disabled": false
+      },
+      {
+       "developerName": "induction",
+       "label": "Induction & heat pumps",
+       "disabled": false
+      },
+      {
+       "developerName": "battery",
+       "label": "Battery backup",
+       "disabled": false
+      },
+      {
+       "developerName": "rewire",
+       "label": "Rewiring",
+       "disabled": false
+      },
+      {
+       "developerName": "repair",
+       "label": "Fault finding",
+       "disabled": false
+      },
+      {
+       "developerName": "lighting",
+       "label": "Lighting design",
+       "disabled": false
+      },
+      {
+       "developerName": "surge",
+       "label": "Surge protection",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "neighborhood",
+     "label": "Neighborhood",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "kiln",
+       "label": "Kiln Hill",
+       "disabled": false
+      },
+      {
+       "developerName": "orchard",
+       "label": "Orchard Steps",
+       "disabled": false
+      },
+      {
+       "developerName": "canal",
+       "label": "Canal Ward",
+       "disabled": false
+      },
+      {
+       "developerName": "meadow",
+       "label": "Meadow End",
+       "disabled": false
+      },
+      {
+       "developerName": "station",
+       "label": "Station Yards",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "year",
+     "label": "Year",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "duration",
+     "label": "Duration",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "before_state",
+     "label": "Before",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "after_state",
+     "label": "After",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "metric",
+     "label": "Result figure",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "metric_label",
+     "label": "Result label",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "projects",
+     "label": "Projects",
+     "description": "",
+     "isPublished": true,
+     "routePath": "projects",
+     "template": "zv_list_projects",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "appliances",
+   "labelPlural": "Planner Appliances",
+   "labelSingular": "Planner Appliance",
+   "description": "Illustrative loads used by the capacity planner",
+   "defaultRouteTemplate": "planner/appliances/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "key",
+     "label": "Planner key",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "watts",
+     "label": "Illustrative demand (watts)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "service",
+     "label": "Related service",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "panel",
+       "label": "Panel upgrades",
+       "disabled": false
+      },
+      {
+       "developerName": "ev",
+       "label": "EV charging",
+       "disabled": false
+      },
+      {
+       "developerName": "induction",
+       "label": "Induction & heat pumps",
+       "disabled": false
+      },
+      {
+       "developerName": "battery",
+       "label": "Battery backup",
+       "disabled": false
+      },
+      {
+       "developerName": "rewire",
+       "label": "Rewiring",
+       "disabled": false
+      },
+      {
+       "developerName": "repair",
+       "label": "Fault finding",
+       "disabled": false
+      },
+      {
+       "developerName": "lighting",
+       "label": "Lighting design",
+       "disabled": false
+      },
+      {
+       "developerName": "surge",
+       "label": "Surge protection",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "appliances",
+     "label": "Planner Appliances",
+     "description": "",
+     "isPublished": true,
+     "routePath": "planner/appliances",
+     "template": "zv_list_appliances",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "neighborhoods",
+   "labelPlural": "Neighborhoods",
+   "labelSingular": "Neighborhood",
+   "description": "Areas served, with typical building types",
+   "defaultRouteTemplate": "neighborhoods/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "key",
+     "label": "Neighborhood key",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "kiln",
+       "label": "Kiln Hill",
+       "disabled": false
+      },
+      {
+       "developerName": "orchard",
+       "label": "Orchard Steps",
+       "disabled": false
+      },
+      {
+       "developerName": "canal",
+       "label": "Canal Ward",
+       "disabled": false
+      },
+      {
+       "developerName": "meadow",
+       "label": "Meadow End",
+       "disabled": false
+      },
+      {
+       "developerName": "station",
+       "label": "Station Yards",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "housing",
+     "label": "Typical buildings",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "visit_days",
+     "label": "Regular visit days",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "neighborhoods",
+     "label": "Neighborhoods",
+     "description": "",
+     "isPublished": true,
+     "routePath": "neighborhoods",
+     "template": "zv_list_neighborhoods",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "people",
+   "labelPlural": "Electricians",
+   "labelSingular": "Electrician",
+   "description": "Members of the electrician cooperative",
+   "defaultRouteTemplate": "team/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "role",
+     "label": "Role",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "specialty",
+     "label": "Specialty",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "since",
+     "label": "With the cooperative since",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "initials",
+     "label": "Initials",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "people",
+     "label": "Electricians",
+     "description": "",
+     "isPublished": true,
+     "routePath": "team",
+     "template": "zv_list_people",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "guides",
+   "labelPlural": "Guides",
+   "labelSingular": "Guide",
+   "description": "Plain-language guides for customers",
+   "defaultRouteTemplate": "guides/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "service",
+     "label": "Related service",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "panel",
+       "label": "Panel upgrades",
+       "disabled": false
+      },
+      {
+       "developerName": "ev",
+       "label": "EV charging",
+       "disabled": false
+      },
+      {
+       "developerName": "induction",
+       "label": "Induction & heat pumps",
+       "disabled": false
+      },
+      {
+       "developerName": "battery",
+       "label": "Battery backup",
+       "disabled": false
+      },
+      {
+       "developerName": "rewire",
+       "label": "Rewiring",
+       "disabled": false
+      },
+      {
+       "developerName": "repair",
+       "label": "Fault finding",
+       "disabled": false
+      },
+      {
+       "developerName": "lighting",
+       "label": "Lighting design",
+       "disabled": false
+      },
+      {
+       "developerName": "surge",
+       "label": "Surge protection",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "read_mins",
+     "label": "Reading time (minutes)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "guides",
+     "label": "Guides",
+     "description": "",
+     "isPublished": true,
+     "routePath": "guides",
+     "template": "zv_list_guides",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "properties",
+   "labelPlural": "Managed Properties",
+   "labelSingular": "Managed Property",
+   "description": "Private electrical records for property management clients",
+   "defaultRouteTemplate": "portal/properties/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Client access",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "linden",
+       "label": "Linden Court Management",
+       "disabled": false
+      },
+      {
+       "developerName": "harbor",
+       "label": "Harbor Row Properties",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "key",
+     "label": "Property key",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "service_size",
+     "label": "Electrical service",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "status",
+     "label": "Condition",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "good",
+       "label": "In good order",
+       "disabled": false
+      },
+      {
+       "developerName": "action",
+       "label": "Action scheduled",
+       "disabled": false
+      },
+      {
+       "developerName": "monitor",
+       "label": "Monitoring",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "next_visit",
+     "label": "Next visit",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "properties",
+     "label": "Managed Properties",
+     "description": "",
+     "isPublished": true,
+     "routePath": "portal/properties",
+     "template": "zv_list_properties",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "inspections",
+   "labelPlural": "Inspection Records",
+   "labelSingular": "Inspection Record",
+   "description": "Private inspection and maintenance records",
+   "defaultRouteTemplate": "portal/inspections/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Client access",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "linden",
+       "label": "Linden Court Management",
+       "disabled": false
+      },
+      {
+       "developerName": "harbor",
+       "label": "Harbor Row Properties",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "property_key",
+     "label": "Property key",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Date",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "reference",
+     "label": "Reference",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "status",
+     "label": "Result",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "good",
+       "label": "In good order",
+       "disabled": false
+      },
+      {
+       "developerName": "action",
+       "label": "Action scheduled",
+       "disabled": false
+      },
+      {
+       "developerName": "monitor",
+       "label": "Monitoring",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "inspections",
+     "label": "Inspection Records",
+     "description": "",
+     "isPublished": true,
+     "routePath": "portal/inspections",
+     "template": "zv_list_inspections",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "builds",
+   "labelPlural": "Builder Projects",
+   "labelSingular": "Builder Project",
+   "description": "Private construction schedules for general contractors",
+   "defaultRouteTemplate": "builders/projects/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "phase",
+     "label": "Phase",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "design",
+       "label": "Design",
+       "disabled": false
+      },
+      {
+       "developerName": "rough",
+       "label": "Rough-in",
+       "disabled": false
+      },
+      {
+       "developerName": "trim",
+       "label": "Trim & finish",
+       "disabled": false
+      },
+      {
+       "developerName": "handover",
+       "label": "Handover",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "lead",
+     "label": "Lead electrician",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "next_date",
+     "label": "Next milestone date",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "milestone",
+     "label": "Next milestone",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "progress",
+     "label": "Progress (%)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "builds",
+     "label": "Builder Projects",
+     "description": "",
+     "isPublished": true,
+     "routePath": "builders/projects",
+     "template": "zv_list_builds",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "crew_notes",
+   "labelPlural": "Crew Notes",
+   "labelSingular": "Crew Note",
+   "description": "Internal notes for the cooperative's electricians",
+   "defaultRouteTemplate": "crew/notes/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "date",
+     "label": "Date",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "owner",
+     "label": "Owner",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "crew_notes",
+     "label": "Crew Notes",
+     "description": "",
+     "isPublished": true,
+     "routePath": "crew/notes",
+     "template": "zv_list_crew_notes",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  }
+ ]
+}

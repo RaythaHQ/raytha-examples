@@ -1,0 +1,45 @@
+[
+ {
+  "title": "Zelmivaro Electric",
+  "routePath": "home",
+  "template": "zv_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Capacity Planner",
+  "routePath": "planner",
+  "template": "zv_planner",
+  "sections": "pages/planner.json"
+ },
+ {
+  "title": "About the Cooperative",
+  "routePath": "about",
+  "template": "zv_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "Property Portal",
+  "routePath": "portal",
+  "template": "zv_portal",
+  "sections": "pages/portal.json"
+ },
+ {
+  "title": "Builder Portal",
+  "routePath": "builders",
+  "template": "zv_builders",
+  "sections": "pages/builders.json"
+ },
+ {
+  "title": "Crew Room",
+  "routePath": "crew",
+  "template": "zv_crew",
+  "sections": "pages/crew.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "zv_search",
+  "sections": "pages/search.json"
+ }
+]

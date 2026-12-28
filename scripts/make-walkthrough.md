@@ -97,6 +97,7 @@ fields), and link the raytha.com copy from the example's README.
 | Pellmarrow Plumbing & Drain | [walkthrough.json](../plumbers-pellmarrow/walkthrough.json) | [use case page](https://raytha.com/use-cases/pellmarrow-plumbing-drain-plumbers-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/V-dq6-DaEUWyJB33hV5yMQ_pellmarrow_plumbing_drain_plumbers_website_walkthrough.mp4) |
 | Orrelwick House | [walkthrough.json](../boutique-hotel-orrelwick/walkthrough.json) | [use case page](https://raytha.com/use-cases/orrelwick-house-boutique-hotel-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/AOU9jWUmy0ynXdB_aqm5vw_orrelwick_house_boutique_hotel_website_walkthrough.mp4) |
 | Ione Vennamer | [walkthrough.json](../photographer-ione-vennamer/walkthrough.json) | [use case page](https://raytha.com/use-cases/ione-vennamer-photographer-portfolio-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/qkXCvW--6kWrk2X14lk9OQ_ione_vennamer_photographer_portfolio_website_walkthrough.mp4) |
+| Zelmivaro Electric | [walkthrough.json](../electrician-zelmivaro/walkthrough.json) | [use case page](https://raytha.com/use-cases/zelmivaro-electric-electrician-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/qOgig1NEbkOR2FPLLkdxpA_zelmivaro_electric_electrician_website_walkthrough.mp4) |
 
 ## Shot list
 

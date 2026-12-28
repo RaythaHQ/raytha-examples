@@ -1,0 +1,48 @@
+{
+ "name": "Zelmivaro Electric",
+ "theme": "zelmivaro",
+ "types": [
+  "services",
+  "symptoms",
+  "projects",
+  "appliances",
+  "neighborhoods",
+  "people",
+  "guides",
+  "properties",
+  "inspections",
+  "builds",
+  "crew_notes"
+ ],
+ "detailTemplates": {
+  "services": "zv_detail_services",
+  "symptoms": "zv_detail_symptoms",
+  "projects": "zv_detail_projects",
+  "appliances": "zv_detail_appliances",
+  "neighborhoods": "zv_detail_neighborhoods",
+  "people": "zv_detail_people",
+  "guides": "zv_detail_guides",
+  "properties": "zv_detail_properties",
+  "inspections": "zv_detail_inspections",
+  "builds": "zv_detail_builds",
+  "crew_notes": "zv_detail_crew_notes"
+ },
+ "groups": [
+  {
+   "developerName": "pm_linden",
+   "label": "Property managers: Linden Court"
+  },
+  {
+   "developerName": "pm_harbor",
+   "label": "Property managers: Harbor Row"
+  },
+  {
+   "developerName": "builders",
+   "label": "General Contractors"
+  },
+  {
+   "developerName": "crew",
+   "label": "Zelmivaro Crew"
+  }
+ ]
+}

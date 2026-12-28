@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Services",
+   "link": "/services"
+  },
+  {
+   "label": "What's wrong?",
+   "link": "/symptoms"
+  },
+  {
+   "label": "Projects",
+   "link": "/projects"
+  },
+  {
+   "label": "Capacity planner",
+   "link": "/planner"
+  },
+  {
+   "label": "Guides",
+   "link": "/guides"
+  },
+  {
+   "label": "About",
+   "link": "/about"
+  }
+ ]
+}
