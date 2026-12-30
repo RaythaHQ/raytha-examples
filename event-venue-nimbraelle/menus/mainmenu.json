@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Spaces",
+   "link": "/spaces"
+  },
+  {
+   "label": "Occasions",
+   "link": "/occasions"
+  },
+  {
+   "label": "Seating",
+   "link": "/seating"
+  },
+  {
+   "label": "Dates",
+   "link": "/dates"
+  },
+  {
+   "label": "Gatherings",
+   "link": "/gatherings"
+  },
+  {
+   "label": "Visit",
+   "link": "/visit"
+  }
+ ]
+}

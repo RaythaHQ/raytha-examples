@@ -1,0 +1,26 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Client portal",
+   "link": "/portal"
+  },
+  {
+   "label": "Vendor portal",
+   "link": "/vendors"
+  },
+  {
+   "label": "Partners",
+   "link": "/directory"
+  },
+  {
+   "label": "Guides",
+   "link": "/guides"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

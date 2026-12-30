@@ -1,0 +1,133 @@
+[
+ {
+  "name": "01-home-hero.png",
+  "path": "/",
+  "height": 1000
+ },
+ {
+  "name": "02-home-full.png",
+  "path": "/",
+  "full_page": true
+ },
+ {
+  "name": "03-home-occasions.png",
+  "path": "/?occasion=conference",
+  "selector": ".occasionsec"
+ },
+ {
+  "name": "04-home-spaces.png",
+  "path": "/",
+  "selector": ".axis",
+  "height": 1000
+ },
+ {
+  "name": "05-space-detail.png",
+  "path": "/spaces/the-glass-meridian"
+ },
+ {
+  "name": "06-seating.png",
+  "path": "/seating?guests=120&layout=longs",
+  "selector": ".seatform",
+  "height": 1000
+ },
+ {
+  "name": "07-dates.png",
+  "path": "/dates",
+  "selector": ".filters",
+  "height": 1000
+ },
+ {
+  "name": "08-gatherings.png",
+  "path": "/gatherings",
+  "selector": ".gathmosaic"
+ },
+ {
+  "name": "09-occasions.png",
+  "path": "/occasions"
+ },
+ {
+  "name": "10-occasion-detail.png",
+  "path": "/occasions/weddings",
+  "selector": ".threecol"
+ },
+ {
+  "name": "11-partners.png",
+  "path": "/directory"
+ },
+ {
+  "name": "12-about.png",
+  "path": "/about"
+ },
+ {
+  "name": "13-visit.png",
+  "path": "/visit",
+  "selector": ".visitgrid"
+ },
+ {
+  "name": "14-portal.png",
+  "path": "/portal",
+  "login": true,
+  "who": "client_aster",
+  "height": 1000
+ },
+ {
+  "name": "15-client-plan.png",
+  "path": "/portal/plans/aster-and-rowan-wedding",
+  "login": true,
+  "who": "client_aster"
+ },
+ {
+  "name": "16-vendors.png",
+  "path": "/vendors",
+  "login": true,
+  "who": "approved_vendors",
+  "height": 1000
+ },
+ {
+  "name": "17-portal-locked.png",
+  "path": "/portal"
+ },
+ {
+  "name": "18-portal-decisions.png",
+  "path": "/portal",
+  "login": true,
+  "who": "client_juniper",
+  "selector": ".subhead"
+ },
+ {
+  "name": "19-home-seating.png",
+  "path": "/",
+  "selector": ".seatsec"
+ },
+ {
+  "name": "20-mobile-home.png",
+  "path": "/",
+  "device": "mobile"
+ },
+ {
+  "name": "21-mobile-spaces.png",
+  "path": "/spaces/the-silk-rotunda",
+  "device": "mobile"
+ },
+ {
+  "name": "22-mobile-seating.png",
+  "path": "/seating?guests=80&layout=rounds",
+  "device": "mobile",
+  "selector": ".seatresult"
+ },
+ {
+  "name": "23-search.png",
+  "path": "/search?q=dome"
+ },
+ {
+  "name": "24-login.png",
+  "path": "/account/login"
+ },
+ {
+  "name": "25-mobile-portal.png",
+  "path": "/portal",
+  "device": "mobile",
+  "login": true,
+  "who": "client_aster"
+ }
+]

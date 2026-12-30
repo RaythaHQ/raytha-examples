@@ -1,0 +1,42 @@
+{
+ "name": "Nimbraelle",
+ "theme": "nimbraelle",
+ "types": [
+  "spaces",
+  "occasions",
+  "gatherings",
+  "directory",
+  "dates",
+  "guides",
+  "hosts",
+  "client_plans",
+  "decisions",
+  "loadins"
+ ],
+ "detailTemplates": {
+  "spaces": "nm_detail_spaces",
+  "occasions": "nm_detail_occasions",
+  "gatherings": "nm_detail_gatherings",
+  "directory": "nm_detail_directory",
+  "dates": "nm_detail_dates",
+  "guides": "nm_detail_guides",
+  "hosts": "nm_detail_hosts",
+  "client_plans": "nm_detail_client_plans",
+  "decisions": "nm_detail_decisions",
+  "loadins": "nm_detail_loadins"
+ },
+ "groups": [
+  {
+   "developerName": "client_aster",
+   "label": "Clients: Aster and Rowan"
+  },
+  {
+   "developerName": "client_juniper",
+   "label": "Planners: Juniper Assembly"
+  },
+  {
+   "developerName": "approved_vendors",
+   "label": "Approved Vendors"
+  }
+ ]
+}

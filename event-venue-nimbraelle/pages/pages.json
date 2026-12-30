@@ -1,0 +1,45 @@
+[
+ {
+  "title": "Nimbraelle",
+  "routePath": "home",
+  "template": "nm_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Seating Studio",
+  "routePath": "seating",
+  "template": "nm_seating",
+  "sections": "pages/seating.json"
+ },
+ {
+  "title": "About Nimbraelle",
+  "routePath": "about",
+  "template": "nm_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "Visit",
+  "routePath": "visit",
+  "template": "nm_visit",
+  "sections": "pages/visit.json"
+ },
+ {
+  "title": "Client Portal",
+  "routePath": "portal",
+  "template": "nm_portal",
+  "sections": "pages/portal.json"
+ },
+ {
+  "title": "Vendor Portal",
+  "routePath": "vendors",
+  "template": "nm_vendors",
+  "sections": "pages/vendors.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "nm_search",
+  "sections": "pages/search.json"
+ }
+]
