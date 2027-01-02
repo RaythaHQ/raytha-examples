@@ -1,0 +1,1687 @@
+{
+ "schemaVersion": 1,
+ "contentTypes": [
+  {
+   "developerName": "classes",
+   "labelPlural": "Classes",
+   "labelSingular": "Class",
+   "description": "Coached classes and open training offered by the studio",
+   "defaultRouteTemplate": "classes/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "key",
+     "label": "Class key",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "barbell",
+       "label": "Barbell Foundations",
+       "disabled": false
+      },
+      {
+       "developerName": "kettlebell",
+       "label": "Kettlebell Lab",
+       "disabled": false
+      },
+      {
+       "developerName": "boxing",
+       "label": "Rhythm Boxing",
+       "disabled": false
+      },
+      {
+       "developerName": "intervals",
+       "label": "Sprint Circuit",
+       "disabled": false
+      },
+      {
+       "developerName": "mobility",
+       "label": "Long Mobility",
+       "disabled": false
+      },
+      {
+       "developerName": "pilates",
+       "label": "Mat Pilates",
+       "disabled": false
+      },
+      {
+       "developerName": "dance",
+       "label": "Swing Dance Fitness",
+       "disabled": false
+      },
+      {
+       "developerName": "open",
+       "label": "Open Gym",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "strand",
+     "label": "Training strand",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lift",
+       "label": "Lift",
+       "disabled": false
+      },
+      {
+       "developerName": "drive",
+       "label": "Drive",
+       "disabled": false
+      },
+      {
+       "developerName": "ease",
+       "label": "Ease",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "duration",
+     "label": "Duration (minutes)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "capacity",
+     "label": "Class size",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "level",
+     "label": "Experience",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "all",
+       "label": "All levels",
+       "disabled": false
+      },
+      {
+       "developerName": "beginner",
+       "label": "Beginner friendly",
+       "disabled": false
+      },
+      {
+       "developerName": "experienced",
+       "label": "Some experience",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "impact",
+     "label": "Impact feel",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "low",
+       "label": "Low impact",
+       "disabled": false
+      },
+      {
+       "developerName": "mixed",
+       "label": "Adjustable impact",
+       "disabled": false
+      },
+      {
+       "developerName": "high",
+       "label": "High energy",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "headline",
+     "label": "Headline",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sequence",
+     "label": "What happens in class (time | activity, one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "bring",
+     "label": "What to bring",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "classes",
+     "label": "Classes",
+     "description": "",
+     "isPublished": true,
+     "routePath": "classes",
+     "template": "qv_list_classes",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "timetable",
+   "labelPlural": "Public Timetable",
+   "labelSingular": "Timetable Entry",
+   "description": "Recurring weekly public class timetable",
+   "defaultRouteTemplate": "timetable/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "day",
+     "label": "Day",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "mon",
+       "label": "Monday",
+       "disabled": false
+      },
+      {
+       "developerName": "tue",
+       "label": "Tuesday",
+       "disabled": false
+      },
+      {
+       "developerName": "wed",
+       "label": "Wednesday",
+       "disabled": false
+      },
+      {
+       "developerName": "thu",
+       "label": "Thursday",
+       "disabled": false
+      },
+      {
+       "developerName": "fri",
+       "label": "Friday",
+       "disabled": false
+      },
+      {
+       "developerName": "sat",
+       "label": "Saturday",
+       "disabled": false
+      },
+      {
+       "developerName": "sun",
+       "label": "Sunday",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "time",
+     "label": "Start time",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "period",
+     "label": "Time of day",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "morning",
+       "label": "Morning",
+       "disabled": false
+      },
+      {
+       "developerName": "midday",
+       "label": "Midday",
+       "disabled": false
+      },
+      {
+       "developerName": "evening",
+       "label": "Evening",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "class_key",
+     "label": "Class",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "barbell",
+       "label": "Barbell Foundations",
+       "disabled": false
+      },
+      {
+       "developerName": "kettlebell",
+       "label": "Kettlebell Lab",
+       "disabled": false
+      },
+      {
+       "developerName": "boxing",
+       "label": "Rhythm Boxing",
+       "disabled": false
+      },
+      {
+       "developerName": "intervals",
+       "label": "Sprint Circuit",
+       "disabled": false
+      },
+      {
+       "developerName": "mobility",
+       "label": "Long Mobility",
+       "disabled": false
+      },
+      {
+       "developerName": "pilates",
+       "label": "Mat Pilates",
+       "disabled": false
+      },
+      {
+       "developerName": "dance",
+       "label": "Swing Dance Fitness",
+       "disabled": false
+      },
+      {
+       "developerName": "open",
+       "label": "Open Gym",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "strand",
+     "label": "Training strand",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lift",
+       "label": "Lift",
+       "disabled": false
+      },
+      {
+       "developerName": "drive",
+       "label": "Drive",
+       "disabled": false
+      },
+      {
+       "developerName": "ease",
+       "label": "Ease",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "coach",
+     "label": "Coach",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "amara",
+       "label": "Amara Voss",
+       "disabled": false
+      },
+      {
+       "developerName": "leon",
+       "label": "Leon Hart",
+       "disabled": false
+      },
+      {
+       "developerName": "priya",
+       "label": "Priya Solen",
+       "disabled": false
+      },
+      {
+       "developerName": "diego",
+       "label": "Diego Marr",
+       "disabled": false
+      },
+      {
+       "developerName": "noor",
+       "label": "Noor Ellis",
+       "disabled": false
+      },
+      {
+       "developerName": "tomas",
+       "label": "Tomas Reed",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "room",
+     "label": "Room",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "timetable",
+     "label": "Public Timetable",
+     "description": "",
+     "isPublished": true,
+     "routePath": "timetable",
+     "template": "qv_list_timetable",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "coaches",
+   "labelPlural": "Coaches",
+   "labelSingular": "Coach",
+   "description": "Coaches who teach at the studio",
+   "defaultRouteTemplate": "coaches/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "key",
+     "label": "Coach key",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "amara",
+       "label": "Amara Voss",
+       "disabled": false
+      },
+      {
+       "developerName": "leon",
+       "label": "Leon Hart",
+       "disabled": false
+      },
+      {
+       "developerName": "priya",
+       "label": "Priya Solen",
+       "disabled": false
+      },
+      {
+       "developerName": "diego",
+       "label": "Diego Marr",
+       "disabled": false
+      },
+      {
+       "developerName": "noor",
+       "label": "Noor Ellis",
+       "disabled": false
+      },
+      {
+       "developerName": "tomas",
+       "label": "Tomas Reed",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "role",
+     "label": "Role",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "initials",
+     "label": "Initials",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "strand",
+     "label": "Main training strand",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lift",
+       "label": "Lift",
+       "disabled": false
+      },
+      {
+       "developerName": "drive",
+       "label": "Drive",
+       "disabled": false
+      },
+      {
+       "developerName": "ease",
+       "label": "Ease",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "qualification",
+     "label": "Qualifications",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "favorite",
+     "label": "Favorite cue",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "coaches",
+     "label": "Coaches",
+     "description": "",
+     "isPublished": true,
+     "routePath": "coaches",
+     "template": "qv_list_coaches",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "movements",
+   "labelPlural": "Movement Library",
+   "labelSingular": "Movement",
+   "description": "Public introductions to common movements",
+   "defaultRouteTemplate": "movements/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "strand",
+     "label": "Training strand",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lift",
+       "label": "Lift",
+       "disabled": false
+      },
+      {
+       "developerName": "drive",
+       "label": "Drive",
+       "disabled": false
+      },
+      {
+       "developerName": "ease",
+       "label": "Ease",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "area",
+     "label": "Body area",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lower",
+       "label": "Legs and hips",
+       "disabled": false
+      },
+      {
+       "developerName": "upper",
+       "label": "Upper body",
+       "disabled": false
+      },
+      {
+       "developerName": "core",
+       "label": "Core",
+       "disabled": false
+      },
+      {
+       "developerName": "whole",
+       "label": "Whole body",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "reps",
+     "label": "Suggested repetitions",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "cues",
+     "label": "Technique cues (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "easier",
+     "label": "Gentler option",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "harder",
+     "label": "Progression",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "movements",
+     "label": "Movement Library",
+     "description": "",
+     "isPublished": true,
+     "routePath": "movements",
+     "template": "qv_list_movements",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "memberships",
+   "labelPlural": "Membership Options",
+   "labelSingular": "Membership Option",
+   "description": "Informational membership options; no online payments",
+   "defaultRouteTemplate": "memberships/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "price",
+     "label": "Price in US dollars",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "billing",
+     "label": "Billing period",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "includes",
+     "label": "Included features (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "best_for",
+     "label": "Best for",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "memberships",
+     "label": "Membership Options",
+     "description": "",
+     "isPublished": true,
+     "routePath": "memberships",
+     "template": "qv_list_memberships",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "programs",
+   "labelPlural": "Member Programs",
+   "labelSingular": "Member Program",
+   "description": "Private training programs for members and the Strength Squad",
+   "defaultRouteTemplate": "portal/programs/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "audience",
+     "label": "Member access",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "member",
+       "label": "All gym members",
+       "disabled": false
+      },
+      {
+       "developerName": "squad",
+       "label": "Strength Squad",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "strand",
+     "label": "Training strand",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lift",
+       "label": "Lift",
+       "disabled": false
+      },
+      {
+       "developerName": "drive",
+       "label": "Drive",
+       "disabled": false
+      },
+      {
+       "developerName": "ease",
+       "label": "Ease",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "weeks",
+     "label": "Length (weeks)",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sessions",
+     "label": "Sessions per week",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "coach",
+     "label": "Coach",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "amara",
+       "label": "Amara Voss",
+       "disabled": false
+      },
+      {
+       "developerName": "leon",
+       "label": "Leon Hart",
+       "disabled": false
+      },
+      {
+       "developerName": "priya",
+       "label": "Priya Solen",
+       "disabled": false
+      },
+      {
+       "developerName": "diego",
+       "label": "Diego Marr",
+       "disabled": false
+      },
+      {
+       "developerName": "noor",
+       "label": "Noor Ellis",
+       "disabled": false
+      },
+      {
+       "developerName": "tomas",
+       "label": "Tomas Reed",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "reference",
+     "label": "Program reference",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "plan",
+     "label": "Training plan (session | exercises, one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "programs",
+     "label": "Member Programs",
+     "description": "",
+     "isPublished": true,
+     "routePath": "portal/programs",
+     "template": "qv_list_programs",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "session_notes",
+   "labelPlural": "Member Session Details",
+   "labelSingular": "Member Session Detail",
+   "description": "Private session details for members",
+   "defaultRouteTemplate": "portal/schedule/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "day",
+     "label": "Day",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "mon",
+       "label": "Monday",
+       "disabled": false
+      },
+      {
+       "developerName": "tue",
+       "label": "Tuesday",
+       "disabled": false
+      },
+      {
+       "developerName": "wed",
+       "label": "Wednesday",
+       "disabled": false
+      },
+      {
+       "developerName": "thu",
+       "label": "Thursday",
+       "disabled": false
+      },
+      {
+       "developerName": "fri",
+       "label": "Friday",
+       "disabled": false
+      },
+      {
+       "developerName": "sat",
+       "label": "Saturday",
+       "disabled": false
+      },
+      {
+       "developerName": "sun",
+       "label": "Sunday",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "time",
+     "label": "Start time",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "class_key",
+     "label": "Class",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "barbell",
+       "label": "Barbell Foundations",
+       "disabled": false
+      },
+      {
+       "developerName": "kettlebell",
+       "label": "Kettlebell Lab",
+       "disabled": false
+      },
+      {
+       "developerName": "boxing",
+       "label": "Rhythm Boxing",
+       "disabled": false
+      },
+      {
+       "developerName": "intervals",
+       "label": "Sprint Circuit",
+       "disabled": false
+      },
+      {
+       "developerName": "mobility",
+       "label": "Long Mobility",
+       "disabled": false
+      },
+      {
+       "developerName": "pilates",
+       "label": "Mat Pilates",
+       "disabled": false
+      },
+      {
+       "developerName": "dance",
+       "label": "Swing Dance Fitness",
+       "disabled": false
+      },
+      {
+       "developerName": "open",
+       "label": "Open Gym",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "strand",
+     "label": "Training strand",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "lift",
+       "label": "Lift",
+       "disabled": false
+      },
+      {
+       "developerName": "drive",
+       "label": "Drive",
+       "disabled": false
+      },
+      {
+       "developerName": "ease",
+       "label": "Ease",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "coach",
+     "label": "Coach",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "amara",
+       "label": "Amara Voss",
+       "disabled": false
+      },
+      {
+       "developerName": "leon",
+       "label": "Leon Hart",
+       "disabled": false
+      },
+      {
+       "developerName": "priya",
+       "label": "Priya Solen",
+       "disabled": false
+      },
+      {
+       "developerName": "diego",
+       "label": "Diego Marr",
+       "disabled": false
+      },
+      {
+       "developerName": "noor",
+       "label": "Noor Ellis",
+       "disabled": false
+      },
+      {
+       "developerName": "tomas",
+       "label": "Tomas Reed",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "state",
+     "label": "Status",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "available",
+       "label": "Places open",
+       "disabled": false
+      },
+      {
+       "developerName": "limited",
+       "label": "Few places",
+       "disabled": false
+      },
+      {
+       "developerName": "changed",
+       "label": "Schedule change",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "places",
+     "label": "Places remaining",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "room",
+     "label": "Room",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "session_notes",
+     "label": "Member Session Details",
+     "description": "",
+     "isPublished": true,
+     "routePath": "portal/schedule",
+     "template": "qv_list_session_notes",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  },
+  {
+   "developerName": "coach_briefs",
+   "labelPlural": "Coach Briefs",
+   "labelSingular": "Coach Brief",
+   "description": "Private preparation notes for studio coaches",
+   "defaultRouteTemplate": "coaching/briefs/{PrimaryField}",
+   "primaryField": "title",
+   "fields": [
+    {
+     "developerName": "title",
+     "label": "Title",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": true,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "reference",
+     "label": "Brief reference",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "day",
+     "label": "Day",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "mon",
+       "label": "Monday",
+       "disabled": false
+      },
+      {
+       "developerName": "tue",
+       "label": "Tuesday",
+       "disabled": false
+      },
+      {
+       "developerName": "wed",
+       "label": "Wednesday",
+       "disabled": false
+      },
+      {
+       "developerName": "thu",
+       "label": "Thursday",
+       "disabled": false
+      },
+      {
+       "developerName": "fri",
+       "label": "Friday",
+       "disabled": false
+      },
+      {
+       "developerName": "sat",
+       "label": "Saturday",
+       "disabled": false
+      },
+      {
+       "developerName": "sun",
+       "label": "Sunday",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "time",
+     "label": "Time",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "coach",
+     "label": "Coach",
+     "description": "",
+     "fieldType": "dropdown",
+     "isRequired": false,
+     "choices": [
+      {
+       "developerName": "amara",
+       "label": "Amara Voss",
+       "disabled": false
+      },
+      {
+       "developerName": "leon",
+       "label": "Leon Hart",
+       "disabled": false
+      },
+      {
+       "developerName": "priya",
+       "label": "Priya Solen",
+       "disabled": false
+      },
+      {
+       "developerName": "diego",
+       "label": "Diego Marr",
+       "disabled": false
+      },
+      {
+       "developerName": "noor",
+       "label": "Noor Ellis",
+       "disabled": false
+      },
+      {
+       "developerName": "tomas",
+       "label": "Tomas Reed",
+       "disabled": false
+      }
+     ],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "room",
+     "label": "Room",
+     "description": "",
+     "fieldType": "single_line_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "checklist",
+     "label": "Setup checklist (one per line)",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "summary",
+     "label": "Short summary",
+     "description": "",
+     "fieldType": "long_text",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "body",
+     "label": "Description",
+     "description": "",
+     "fieldType": "wysiwyg",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    },
+    {
+     "developerName": "sort_order",
+     "label": "Sort order",
+     "description": "",
+     "fieldType": "number",
+     "isRequired": false,
+     "choices": [],
+     "relatedContentType": null,
+     "subFields": []
+    }
+   ],
+   "views": [
+    {
+     "developerName": "coach_briefs",
+     "label": "Coach Briefs",
+     "description": "",
+     "isPublished": true,
+     "routePath": "coaching/briefs",
+     "template": "qv_list_coach_briefs",
+     "columns": [
+      "PrimaryField"
+     ],
+     "sort": [
+      {
+       "developerName": "sort_order",
+       "direction": "asc"
+      }
+     ],
+     "filter": [],
+     "defaultNumberOfItemsPerPage": 200,
+     "maxNumberOfItemsPerPage": 1000,
+     "ignoreClientFilterAndSortQueryParams": false
+    }
+   ]
+  }
+ ]
+}

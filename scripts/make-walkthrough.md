@@ -99,6 +99,7 @@ fields), and link the raytha.com copy from the example's README.
 | Ione Vennamer | [walkthrough.json](../photographer-ione-vennamer/walkthrough.json) | [use case page](https://raytha.com/use-cases/ione-vennamer-photographer-portfolio-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/qkXCvW--6kWrk2X14lk9OQ_ione_vennamer_photographer_portfolio_website_walkthrough.mp4) |
 | Zelmivaro Electric | [walkthrough.json](../electrician-zelmivaro/walkthrough.json) | [use case page](https://raytha.com/use-cases/zelmivaro-electric-electrician-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/qOgig1NEbkOR2FPLLkdxpA_zelmivaro_electric_electrician_website_walkthrough.mp4) |
 | Nimbraelle | [walkthrough.json](../event-venue-nimbraelle/walkthrough.json) | [use case page](https://raytha.com/use-cases/nimbraelle-event-venue-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/gXcNgkDxY0CGmMqUI5svWw_nimbraelle_event_venue_website_walkthrough.mp4) |
+| Quenroval | [walkthrough.json](../gym-fitness-quenroval/walkthrough.json) | [use case page](https://raytha.com/use-cases/quenroval-gym-fitness-studio-website#walkthrough) · [MP4](https://raytha.com/raytha/media-items/objectkey/b1x3EEGHske263g0oiIM-A_quenroval_gym_fitness_studio_website_walkthrough.mp4) |
 
 ## Shot list
 

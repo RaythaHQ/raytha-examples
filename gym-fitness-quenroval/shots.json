@@ -1,0 +1,128 @@
+[
+ {
+  "name": "01-home.png",
+  "path": "/",
+  "height": 1000
+ },
+ {
+  "name": "02-home-threads.png",
+  "path": "/?strand=drive",
+  "selector": "#threads"
+ },
+ {
+  "name": "03-home-week.png",
+  "path": "/",
+  "selector": ".weekhome"
+ },
+ {
+  "name": "04-classes.png",
+  "path": "/classes"
+ },
+ {
+  "name": "05-class-detail.png",
+  "path": "/classes/rhythm-boxing"
+ },
+ {
+  "name": "06-timetable.png",
+  "path": "/timetable?strand=lift",
+  "selector": ".timetable",
+  "height": 1000
+ },
+ {
+  "name": "07-find.png",
+  "path": "/find?goal=lift&time=60&exp=new",
+  "selector": "#results"
+ },
+ {
+  "name": "08-week-plan.png",
+  "path": "/find?goal=any&days=3&when=morning",
+  "selector": "#weaveplan"
+ },
+ {
+  "name": "09-coaches.png",
+  "path": "/coaches"
+ },
+ {
+  "name": "10-coach-detail.png",
+  "path": "/coaches/amara-voss"
+ },
+ {
+  "name": "11-movements.png",
+  "path": "/movements",
+  "selector": ".movgrid"
+ },
+ {
+  "name": "12-movement-detail.png",
+  "path": "/movements/goblet-squat"
+ },
+ {
+  "name": "13-memberships.png",
+  "path": "/memberships",
+  "selector": ".prices",
+  "height": 1050
+ },
+ {
+  "name": "14-portal.png",
+  "path": "/portal",
+  "login": true,
+  "who": "gym_members",
+  "height": 1050
+ },
+ {
+  "name": "15-programs.png",
+  "path": "/portal/programs",
+  "login": true,
+  "who": "gym_members,strength_squad"
+ },
+ {
+  "name": "16-program-detail.png",
+  "path": "/portal/programs/first-four-weeks",
+  "login": true,
+  "who": "gym_members"
+ },
+ {
+  "name": "17-schedule.png",
+  "path": "/portal/schedule?day=tue",
+  "login": true,
+  "who": "gym_members"
+ },
+ {
+  "name": "18-coaching.png",
+  "path": "/coaching",
+  "login": true,
+  "who": "gym_coaches"
+ },
+ {
+  "name": "19-visit.png",
+  "path": "/visit"
+ },
+ {
+  "name": "20-mobile-home.png",
+  "path": "/",
+  "device": "mobile"
+ },
+ {
+  "name": "21-mobile-portal.png",
+  "path": "/portal",
+  "device": "mobile",
+  "login": true,
+  "who": "gym_members"
+ },
+ {
+  "name": "22-mobile-classes.png",
+  "path": "/classes",
+  "device": "mobile"
+ },
+ {
+  "name": "23-locked.png",
+  "path": "/portal"
+ },
+ {
+  "name": "24-login.png",
+  "path": "/account/login"
+ },
+ {
+  "name": "25-about.png",
+  "path": "/about"
+ }
+]

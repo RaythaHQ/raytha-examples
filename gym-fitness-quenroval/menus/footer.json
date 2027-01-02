@@ -1,0 +1,26 @@
+{
+ "developerName": "footer",
+ "label": "Footer",
+ "items": [
+  {
+   "label": "Member portal",
+   "link": "/portal"
+  },
+  {
+   "label": "Coach room",
+   "link": "/coaching"
+  },
+  {
+   "label": "Movement library",
+   "link": "/movements"
+  },
+  {
+   "label": "About the studio",
+   "link": "/about"
+  },
+  {
+   "label": "Search",
+   "link": "/search"
+  }
+ ]
+}

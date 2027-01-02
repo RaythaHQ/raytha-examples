@@ -1,0 +1,30 @@
+{
+ "developerName": "mainmenu",
+ "label": "Main",
+ "items": [
+  {
+   "label": "Classes",
+   "link": "/classes"
+  },
+  {
+   "label": "Timetable",
+   "link": "/timetable"
+  },
+  {
+   "label": "Class finder",
+   "link": "/find"
+  },
+  {
+   "label": "Coaches",
+   "link": "/coaches"
+  },
+  {
+   "label": "Membership",
+   "link": "/memberships"
+  },
+  {
+   "label": "First visit",
+   "link": "/visit"
+  }
+ ]
+}

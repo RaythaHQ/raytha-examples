@@ -70,6 +70,7 @@ These examples go with the weekly [use cases on raytha.com](https://raytha.com/u
 | [<img src="https://raytha.com/raytha/media-items/objectkey/BXPAdcCOUUW4ocSmODnefA_iv_01_home_hero.webp" width="360" alt="Ione Vennamer">](photographer-ione-vennamer/) | **[Ione Vennamer](photographer-ione-vennamer/)**: a photographer portfolio website presented as a folding book: a home page with six photographic series, a contact sheet filtered by series and quality of light, single-frame photograph views, commissions, exhibitions, field notes, separate private client proofing galleries, and a studio production board. 8 content types, 3 user groups. |
 | [<img src="https://raytha.com/raytha/media-items/objectkey/mfXkQbi7NkqdrsRrtDaDOQ_zv_01_home_hero.webp" width="360" alt="Zelmivaro Electric">](electrician-zelmivaro/) | **[Zelmivaro Electric](electrician-zelmivaro/)**: an electrician website whose illustrated neighborhood changes between afternoon, dusk, night, and storm backup, with electrical services, a symptom finder, a server-rendered capacity planner, projects, and private portals for property managers, general contractors, and the crew. 11 content types, 4 user groups. |
 | [<img src="https://raytha.com/raytha/media-items/objectkey/dti_Ux8gY0Kz7_n8hlhRww_nm_01_home_hero.webp" width="360" alt="Nimbraelle">](event-venue-nimbraelle/) | **[Nimbraelle](event-venue-nimbraelle/)**: an event venue website set in a restored planetarium, illustrated with views of its ceilings, with event spaces, occasions, a server-rendered seating studio, available dates, and private portals for clients and vendors. 10 content types, 3 user groups. |
+| [<img src="https://raytha.com/raytha/media-items/objectkey/1ysfoQKwPEqf3fypS44H6Q_qv_01_home.webp" width="360" alt="Quenroval">](gym-fitness-quenroval/) | **[Quenroval](gym-fitness-quenroval/)**: a gym and fitness studio website whose design weaves together strength, conditioning and mobility, with coached classes, a filterable weekly timetable, a class finder, a movement library, and private areas for members and coaches. 8 content types, 3 user groups. |
 
 ## Quickstart
 
@@ -192,6 +193,7 @@ The examples were built from a short brief with no human help. To do the same fo
 ├── photographer-ione-vennamer/
 ├── electrician-zelmivaro/
 ├── event-venue-nimbraelle/
+├── gym-fitness-quenroval/
 ├── skills/raytha-site-builder/  # agent skill: brief -> finished Raytha site
 ├── templates/brief-template.md  # fill-in brief
 ├── scripts/                     # shared build script, scaffold, screenshots, walkthroughs, export, secret scan

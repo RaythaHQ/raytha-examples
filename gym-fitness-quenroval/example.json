@@ -1,0 +1,38 @@
+{
+ "name": "Quenroval",
+ "theme": "quenroval",
+ "types": [
+  "classes",
+  "timetable",
+  "coaches",
+  "movements",
+  "memberships",
+  "programs",
+  "session_notes",
+  "coach_briefs"
+ ],
+ "detailTemplates": {
+  "classes": "qv_detail_classes",
+  "timetable": "qv_detail_timetable",
+  "coaches": "qv_detail_coaches",
+  "movements": "qv_detail_movements",
+  "memberships": "qv_detail_memberships",
+  "programs": "qv_detail_programs",
+  "session_notes": "qv_detail_session_notes",
+  "coach_briefs": "qv_detail_coach_briefs"
+ },
+ "groups": [
+  {
+   "developerName": "gym_members",
+   "label": "Gym Members"
+  },
+  {
+   "developerName": "strength_squad",
+   "label": "Strength Squad"
+  },
+  {
+   "developerName": "gym_coaches",
+   "label": "Gym Coaches"
+  }
+ ]
+}

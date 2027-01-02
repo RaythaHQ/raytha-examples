@@ -1,0 +1,45 @@
+[
+ {
+  "title": "Quenroval",
+  "routePath": "home",
+  "template": "qv_home",
+  "sections": "pages/home.json",
+  "home": true
+ },
+ {
+  "title": "Find Your Class",
+  "routePath": "find",
+  "template": "qv_find",
+  "sections": "pages/find.json"
+ },
+ {
+  "title": "About Quenroval",
+  "routePath": "about",
+  "template": "qv_about",
+  "sections": "pages/about.json"
+ },
+ {
+  "title": "First Visit",
+  "routePath": "visit",
+  "template": "qv_visit",
+  "sections": "pages/visit.json"
+ },
+ {
+  "title": "Member Portal",
+  "routePath": "portal",
+  "template": "qv_portal",
+  "sections": "pages/portal.json"
+ },
+ {
+  "title": "Coach Room",
+  "routePath": "coaching",
+  "template": "qv_coaching",
+  "sections": "pages/coaching.json"
+ },
+ {
+  "title": "Search",
+  "routePath": "search",
+  "template": "qv_search",
+  "sections": "pages/search.json"
+ }
+]
